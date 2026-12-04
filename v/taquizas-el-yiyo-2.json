@@ -1,0 +1,195 @@
+{
+ "slug": "taquizas-el-yiyo-2",
+ "hub": "taquizas",
+ "name": "Taquizas El Yiyo 2",
+ "category": "Restaurante mexicano",
+ "address": "550 S 11th St, Beaumont, TX 77701",
+ "phone": "+1561-788-0901",
+ "website": null,
+ "rating": 4.7,
+ "reviews": 173,
+ "lat": 30.0725724,
+ "lng": -94.1299399,
+ "place_id": "ChIJEceMJQDLPoYRga1uG5pSsVc",
+ "n_answers": 8,
+ "answers": [
+  {
+   "id": "caliente",
+   "q_es": "¿La comida llega caliente y fresca?",
+   "q_en": "Does the food arrive hot and fresh?",
+   "answer_es": "Hay clientes que dicen que les sirvieron la comida caliente y fresca. En otra reseña, un cliente cuenta que la comida le pareció desabrida o vieja.",
+   "answer_en": "Several customers describe the food as fresh, and two say it was served hot and fresh. One reviewer thought their food tasted bland or old.",
+   "stance": "mixto",
+   "mentions": 8,
+   "quotes": [
+    {
+     "text": "LA comida esta desabrida o bieja",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-10-11"
+    },
+    {
+     "text": "The food was hot, fresh and absolutely delicious.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-26"
+    }
+   ]
+  },
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "answer_es": "Los clientes mencionan rollitos de birria de res, rollitos de brisket y un plato de tacos al pastor.",
+   "answer_en": "Reviewers mention beef birria egg rolls, brisket egg rolls, and a pastor taco plate.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Amazing Beef Birria Egg Rolls with lime, onions, cilantro",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-01"
+    },
+    {
+     "text": "We got the birria quesadilla and pastor taco plate.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-02-08"
+    }
+   ]
+  },
+  {
+   "id": "salsas",
+   "q_es": "¿Qué salsas traen y pican?",
+   "q_en": "What salsas do they bring, and are they spicy?",
+   "answer_es": "Un cliente dice que sus rollitos de birria venían con tres salsas picantes. Otra persona probó la roja y la verde y quería que la verde picara un poquito más. Una reseña reporta que le tocó salsa echada a perder.",
+   "answer_en": "One customer got three hot sauces with their birria egg rolls, and another liked the red and green sauces but wished the green had more heat. One reviewer said their salsa had gone bad.",
+   "stance": "mixto",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "la salsa estaba echa a perder",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-07-15"
+    },
+    {
+     "text": "The red and green sauces are great too. Only complaint was I wish the green sauce was slightly spicier.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-26"
+    }
+   ]
+  },
+  {
+   "id": "incluye",
+   "q_es": "¿Qué viene incluido (frijoles, arroz, bebidas)?",
+   "q_en": "What's included (beans, rice, drinks)?",
+   "answer_es": "Los clientes mencionan arroz y frijoles como acompañamientos. A una persona le dieron sus rollitos de birria con limón, cebolla, cilantro, consomé y tres salsas.",
+   "answer_en": "One customer got beans and rice with a birria taco plate. Another said their beef birria egg rolls came with lime, onions, cilantro, consomé, and three hot sauces.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "a baria taco plate, with the side of beans and rice",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-19"
+    },
+    {
+     "text": "with lime, onions, cilantro, a side of consomé, and three wonderful hot sauces on the side.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-01"
+    }
+   ]
+  },
+  {
+   "id": "porciones",
+   "q_es": "¿Las porciones alcanzan para todos?",
+   "q_en": "Is there enough food for everyone?",
+   "answer_es": "Varios clientes dicen que sirven porciones generosas y que las quesabirrias vienen bien llenas de carne y queso. A otro cliente le dieron un solo taco por plato en dos órdenes de birria.",
+   "answer_en": "Several reviewers say you get plenty of food, and one couple had enough birria pizza to keep eating it the rest of the day. Another customer ordered two birria taco plates and got just one taco on each plate.",
+   "stance": "mixto",
+   "mentions": 8,
+   "quotes": [
+    {
+     "text": "Las mejores quesabirrias con mucha carne y queso",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-03-24"
+    },
+    {
+     "text": "They gave me only 1 taco on each plate!",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-25"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta por persona o por paquete?",
+   "q_en": "How much per person or per package?",
+   "answer_es": "Un cliente menciona $4.80 por una orden de rollitos de brisket y sugiere que el paquete de tres cueste entre $11.50 y $12. Otro dice que pagó $24 por dos órdenes de tacos de birria y recibió un taco por plato.",
+   "answer_en": "One reviewer listed a single brisket egg roll order at $4.80 and suggested $11.50 to $12 for a three-pack. Another said they were charged $24 for two birria taco orders that came with one taco each.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "since 1 order is 4.80 that Taquizas should sell the bundle between 11.50 -12 bucks.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-02-23"
+    },
+    {
+     "text": "they charged me 24 dollars for just that!!!",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-25"
+    }
+   ]
+  },
+  {
+   "id": "cotizar",
+   "q_es": "¿Se puede pedir o cotizar por teléfono?",
+   "q_en": "Can I order or get a quote by phone?",
+   "answer_es": "Sí, un cliente cuenta que llama para hacer su pedido y luego pasa a recogerlo.",
+   "answer_en": "Yes, a reviewer says you can call in an order for pickup.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "ppl are nice when you call to order and pick up food.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-03"
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "q_es": "¿El lugar es limpio e higiénico?",
+   "q_en": "Is the place clean?",
+   "answer_es": "Varios clientes dicen que el local está limpio. Otros mencionan una mesa que necesitaba limpiarse, un piso sucio o un olor a drenaje adentro.",
+   "answer_en": "Some customers describe the dining area as clean, while others mention a dirty floor, a table that needed wiping, or a sewer smell inside.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "adentro del restaurant olia feo como a drenaje",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-07-15"
+    },
+    {
+     "text": "Exceptionally clean, calm atmosphere, very friendly staff",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-26"
+    }
+   ]
+  }
+ ]
+}

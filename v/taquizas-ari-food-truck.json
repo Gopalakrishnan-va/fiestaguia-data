@@ -1,0 +1,212 @@
+{
+ "slug": "taquizas-ari-food-truck",
+ "hub": "taquizas",
+ "name": "Taquizas Ari (Food Truck)",
+ "category": "Taquería",
+ "address": "2706 W Sam Houston Pkwy S, Houston, TX 77042",
+ "phone": null,
+ "website": null,
+ "rating": 4.3,
+ "reviews": 111,
+ "lat": 29.736537499999997,
+ "lng": -95.5588341,
+ "place_id": "ChIJj4a9AgDDQIYRfLlSMo4tpYc",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "caliente",
+   "q_es": "¿La comida llega caliente y fresca?",
+   "q_en": "Does the food arrive hot and fresh?",
+   "answer_es": "Un cliente dijo que los tacos estaban frescos y otro comentó que la carne de las quesadillas se veía fresca.",
+   "answer_en": "One customer said the tacos tasted fresh, and another said the meat in the quesadillas looked fresh.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "la carne se mira bastante fresca",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-04-29"
+    },
+    {
+     "text": "Tacos are fresh and really good!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-16"
+    }
+   ]
+  },
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "answer_es": "Los clientes mencionan fajita, pollo y pastor. También han pedido tacos de birria.",
+   "answer_en": "Reviewers mention fajita, chicken, and al pastor. One customer also liked the birria tacos.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Tacos a $1 dólar solo son los de fajita, pollo , pastor",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-07-30"
+    },
+    {
+     "text": "the birria tacos are really good as well as the quesadillas",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-29"
+    }
+   ]
+  },
+  {
+   "id": "tortillas",
+   "q_es": "¿Las tortillas son caseras? ¿Maíz o harina?",
+   "q_en": "Are the tortillas homemade? Corn or flour?",
+   "answer_es": "Hay tortillas de maíz y de harina. Un cliente probó las dos y dijo que eran chiquitas.",
+   "answer_en": "They serve both corn and flour tortillas. A customer who tried both said the tacos were about two bites each.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I tried both corn and flour, they're all tiny size, 2 bites per taco",
+     "lang": "en",
+     "rating": 3,
+     "date": "2025-08-20"
+    }
+   ]
+  },
+  {
+   "id": "salsas",
+   "q_es": "¿Qué salsas traen y pican?",
+   "q_en": "What salsas do they bring, and are they spicy?",
+   "answer_es": "A un cliente le gustó lo fresca que sabía la salsa. Otro dijo que la salsa para remojar la birria le sabía a aceite.",
+   "answer_en": "One reviewer liked the fresh salsa. Another said the birria dipping sauce tasted oily.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "the salsa sings with freshness",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-05-20"
+    },
+    {
+     "text": "The dipping sauce taste like oil.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-02-02"
+    }
+   ]
+  },
+  {
+   "id": "incluye",
+   "q_es": "¿Qué viene incluido (frijoles, arroz, bebidas)?",
+   "q_en": "What's included (beans, rice, drinks)?",
+   "answer_es": "Varios clientes cuentan que les dieron un vasito de frijoles gratis con sus tacos. Uno los describe como frijoles charros.",
+   "answer_en": "Customers mention a free cup of beans with their tacos. One reviewer calls them charro beans.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "And don’t forget to get your free cup ’o’ beans!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-03"
+    },
+    {
+     "text": "Best tacos ever they are so good for$1 plus free charro beans",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-11-02"
+    }
+   ]
+  },
+  {
+   "id": "porciones",
+   "q_es": "¿Las porciones alcanzan para todos?",
+   "q_en": "Is there enough food for everyone?",
+   "answer_es": "Un cliente dijo que le dieron suficiente comida para compartir. Sobre los tacos, algunos los describen como mini o de dos mordidas, y otro dice que tienen buen tamaño para ser de troca.",
+   "answer_en": "One customer got enough food to share. Reviews vary on taco size, from two-bite minis to a decent size for a taco truck.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Y son mini tacos ❤️❤️❤️❤️❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-07-30"
+    },
+    {
+     "text": "Love the food here and the price plus they give you enough food to share",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-14"
+    }
+   ]
+  },
+  {
+   "id": "pago",
+   "q_es": "¿Aceptan tarjeta o solo efectivo?",
+   "q_en": "Do they take cards or cash only?",
+   "answer_es": "Un cliente recomienda llevar efectivo si no tienes Zelle, pero otro cuenta que no le aceptaron efectivo.",
+   "answer_en": "One reviewer says to bring cash if you don’t use Zelle. Another says the truck didn’t take cash.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "But unless you have Zelle make sure to bring cash!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-03"
+    },
+    {
+     "text": "great food🌮 Unfortunately didnt take cash.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-07-30"
+    }
+   ]
+  },
+  {
+   "id": "cotizar",
+   "q_es": "¿Se puede pedir o cotizar por teléfono?",
+   "q_en": "Can I order or get a quote by phone?",
+   "answer_es": "Sí, hay clientes que hablan de pedir por teléfono. A uno le dieron su pedido correcto y otro dice que se lo prepararon mal.",
+   "answer_en": "Reviewers mention calling in orders. One got exactly what they ordered, while another said their order came out wrong.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "called in, as you can imagine $1 tacos is popular. Got the order right",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-21"
+    },
+    {
+     "text": "Don’t call in, order will be wrong as hell",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-05-03"
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "q_es": "¿El lugar es limpio e higiénico?",
+   "q_en": "Is the place clean?",
+   "answer_es": "Un cliente reportó que vio al cocinero usar el teléfono y luego seguir preparando comida sin lavarse las manos.",
+   "answer_en": "One reviewer said they saw the cook handle his phone, then go back to cooking without washing his hands.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "looking at the phone then put it away a proceeded to cook with out washing his hands",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-10-26"
+    }
+   ]
+  }
+ ]
+}

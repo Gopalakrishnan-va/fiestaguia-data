@@ -1,0 +1,200 @@
+{
+ "slug": "alegrias-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Alegrias Reception Hall",
+ "category": "Salón para eventos",
+ "address": "513 S Allen-Genoa Rd, South Houston, TX 77587",
+ "phone": "+1832-206-9380",
+ "website": null,
+ "rating": 4.2,
+ "reviews": 34,
+ "lat": 29.6617978,
+ "lng": -95.21262949999999,
+ "place_id": "ChIJVVMSgZqZQIYR4e9yMY6Qtmk",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Un cliente dice que hay buen estacionamiento.",
+   "answer_en": "One guest said the parking was good.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Great places for parties. Good parking.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-01-04"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una clienta dice que el salón le pareció perfecto para una fiesta de 80 invitados. Otros clientes también lo recomiendan para fiestas pequeñas.",
+   "answer_en": "One reviewer said the hall was just right for a party of 80. Several others described it as a good spot for a small gathering.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "El salón está perfecto para una fiesta pequeña de 80 invitados.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-04-04"
+    },
+    {
+     "text": "Is kind of small but we like it for a small party is ok",
+     "lang": "en",
+     "rating": 3,
+     "date": "2021-04-11"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Un cliente se quejó de que hacía muchísimo calor en el salón.",
+   "answer_en": "One reviewer said it was unbearably hot inside.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "aparte el calor horrible muy malo el todo",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-12-21"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una reseña menciona que el salón tiene sillas tipo Tiffany.",
+   "answer_en": "One reviewer liked the look of the hall with its Tiffany-style chairs.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "con las sillas tipo Tiffany el lugar luce muy bien",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-03-28"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una reseña cuenta que Raquel se encarga de la decoración, y otra dice que les encantó cómo quedó.",
+   "answer_en": "One guest praised Raquel’s decorating, and another said they loved the decorations at their party.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "nos encantó el show muy familiar nos encantó la decoración",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-09-26"
+    },
+    {
+     "text": "Ms.Raquel goes above and beyond with all her decorations and shows!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-07"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, el salón tiene una cocina chiquita donde puedes guardar la comida, según una reseña.",
+   "answer_en": "Yes. A reviewer said there’s a small kitchen where you can keep your food.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "cuenta con una pequeña cocina para meter y conservar tu comida",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-03-28"
+    },
+    {
+     "text": "que la cocina queda sucia y allí ni se cocina",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-07-30"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Una reseña dice que puedes guardar tu propia comida en la cocina del salón.",
+   "answer_en": "A reviewer mentioned that you can store your own food in the hall’s small kitchen.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "cuenta con una pequeña cocina para meter y conservar tu comida",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-03-28"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "Tres reseñas cuentan que no les devolvieron el depósito. Una menciona que eran $100.",
+   "answer_en": "Three reviewers reported that they didn’t get their deposits back. One put the amount at $100.",
+   "stance": "no",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "que la cocina queda sucia y allí ni se cocina que mal se da a conocer por $100",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-07-30"
+    },
+    {
+     "text": "neither do they give u your deposit back makes excuses for anything",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-07-30"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que Raquel es amable, está al pendiente y les ayuda con la fiesta. Otros se quejan del servicio y del trato que recibieron.",
+   "answer_en": "Guests often describe Raquel as kind, responsive, and hands-on during their events. A few reviewers had a poor experience with the service.",
+   "stance": "mixto",
+   "mentions": 15,
+   "quotes": [
+    {
+     "text": "no se los recomiendo la señora es una pedante",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-07-30"
+    },
+    {
+     "text": "Mrs. Raquel is so sweet and kind. Best service I have received from a hall. Great communication.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-12-06"
+    }
+   ]
+  }
+ ]
+}

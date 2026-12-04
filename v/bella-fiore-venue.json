@@ -1,0 +1,258 @@
+{
+ "slug": "bella-fiore-venue",
+ "hub": "salones-de-fiestas",
+ "name": "Bella Fiore Venue",
+ "category": "Recinto para eventos",
+ "address": "723 Tidwell Rd Ste A, Houston, TX 77022",
+ "phone": "+1832-466-8263",
+ "website": null,
+ "rating": 4.9,
+ "reviews": 84,
+ "lat": 29.846564299999997,
+ "lng": -95.3655234,
+ "place_id": "ChIJP4wint65QIYRDLxWzWHU_q8",
+ "n_answers": 11,
+ "answers": [
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una familia cuenta que sus 200 invitados estuvieron cómodos, y una empresa dice que el salón les funcionó bien para unas 200 personas. Las reseñas no dan el cupo máximo.",
+   "answer_en": "One family had room for all 200 guests, and a company said the space worked well for a party of about the same size. Neither review gives the venue’s maximum capacity.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "The venue accommodated all of our 200 guests comfortably.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-30"
+    },
+    {
+     "text": "The venue was perfect for our event of around 200 people",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-17"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Dos reseñas dicen que los baños estaban limpios o bien cuidados. No dicen cuántos hay ni si son suficientes para una fiesta grande.",
+   "answer_en": "Two reviewers said the restrooms were clean or well kept. They didn’t say how many there are or how well they handle a big crowd.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "todo bien en orden, los baños, súper limpios",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-26"
+    },
+    {
+     "text": "The restrooms were beautiful and well-kept",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-30"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Sí hubo seguridad en algunos eventos, y dos reseñas la mencionan favorablemente. Otra dice que cobraron por un guardia que estaba en el celular y reporta robos, y una más cuenta que abrieron seis carros.",
+   "answer_en": "Some events had security, and two reviewers spoke positively about it. Another said they were charged for a guard who stayed on his phone and reported thefts, while a separate review reported six car break-ins.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "cobran por un \"security \" que solo esta en su celular sin hace nada",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-10-23"
+    },
+    {
+     "text": "The Music was good and the bar and security were good.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-10-26"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una familia describe la opción que eligió como todo incluido, y otra dice que el salón le ofreció decoración, banquete y servicio de meseros. Lo que viene en cada paquete no se detalla.",
+   "answer_en": "One customer described their booking as all-inclusive, and another said the venue offered decorations, catering, and waitstaff for their graduation party. The reviews don’t spell out what comes with each package.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "un salón que traiga todo incluido y que además esté elegante.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-27"
+    },
+    {
+     "text": "todo el servicio que nos ofrecieron desde la decoración, banquete y servicio de meseros.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-20"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "En una quinceañera, el dueño puso mesas extra cuando llegaron más invitados de los esperados, y en una boda el equipo ayudó con fundas para las sillas. Las reseñas no dicen si las mesas, las sillas y la mantelería van incluidas al rentar el salón.",
+   "answer_en": "The owner set out extra tables for one quinceañera, and the staff helped with chair covers at a wedding. Neither review says whether tables, chairs, and linens come with the rental.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "going as far as to put out extra tables so everyone could sit down comfortably.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-27"
+    },
+    {
+     "text": "They helped us with so many extra details like chargers, plates, chair covers, and more",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-26"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "El equipo del salón ofrece decoración y ha acomodado pedidos, como un diseño de cortinas. Las reseñas no dicen si viene incluida en todas las rentas ni si puedes llevar tu propia decoración.",
+   "answer_en": "The venue’s team can decorate the hall, and one family said Edgar accommodated their curtain design requests. The reviews don’t say whether decorating is included in every rental or whether you can bring your own.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Le pedí unos diseños de cortinas y me complació en todo.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-08"
+    },
+    {
+     "text": "Edgar and his team decorated the hall so beautifully and were on top of everything.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-30"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, una familia que celebró un baby shower dice que el salón tiene un área de cocina.",
+   "answer_en": "Yes. A family who held a baby shower there mentioned a kitchen area.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "having a kitchen area and a private dressing room was such a great added convenience.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-30"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Tres reseñas mencionan que hubo DJ en sus fiestas. No dicen si viene incluido al rentar el salón ni qué equipo de sonido ofrecen.",
+   "answer_en": "Three reviewers mention having a DJ at their events. They don’t say whether a DJ comes with the rental or what sound equipment is available.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "el DJ tiene una excelente vos para animar y su selección de músicas muy bueno",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-25"
+    },
+    {
+     "text": "los meseros,el DJ música de acuerdo al evento",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-12-20"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, una persona que celebró ahí su quinceañera menciona que el salón tiene patio.",
+   "answer_en": "Yes. Someone who had their quinceañera there said the venue has a patio.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the patio is to die for, and the layout is convenient.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-27"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que Edgar y su equipo estuvieron al pendiente y que los meseros atendieron rápido. También hubo quejas sobre el trato del encargado y del dueño después de robos reportados, y las reseñas no dan una cantidad fija de personal por evento.",
+   "answer_en": "Many guests said Edgar and his team stayed on top of things and that the servers were quick and helpful. Two reviewers were unhappy with how management responded to reported thefts, and the reviews don’t give a standard staffing count.",
+   "stance": "mixto",
+   "mentions": 63,
+   "quotes": [
+    {
+     "text": "la atención de los meseros fue de primer nivel: amables, rápidos y súper serviciales.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-10"
+    },
+    {
+     "text": "nobody is responsible owner only said his not responsible and call the police to do a report",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-10-12"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varios clientes dicen que el precio se les hizo accesible y que los paquetes valen la pena por los servicios que ofrecen. Ninguna reseña da una cantidad en dólares.",
+   "answer_en": "Several customers found the pricing reasonable for what they got. None of the reviews gives a dollar amount.",
+   "stance": "dato",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "Los paquetes están muy rasonables para la cantidad de servicios que ofrecen.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-27"
+    },
+    {
+     "text": "What makes it even better is how affordable the pricing is for the level of elegance you receive.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-01"
+    }
+   ]
+  }
+ ]
+}

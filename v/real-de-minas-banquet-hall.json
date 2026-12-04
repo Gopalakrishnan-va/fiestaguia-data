@@ -1,0 +1,194 @@
+{
+ "slug": "real-de-minas-banquet-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Real De Minas Banquet Hall",
+ "category": "Recinto para eventos",
+ "address": "8107 Airline Dr, Houston, TX 77037",
+ "phone": "+1281-389-8925",
+ "website": null,
+ "rating": 4.6,
+ "reviews": 93,
+ "lat": 29.8786994,
+ "lng": -95.3891699,
+ "place_id": "ChIJAQCQeOO3QIYRBI4y2eVXNR4",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que hay amplio estacionamiento.",
+   "answer_en": "One reviewer said there was plenty of parking.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Buena ubicación,amplio estacionamiento,muy elegante💯👍",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-28"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "En una fiesta de 200 invitados, una persona contó que faltaron asientos.",
+   "answer_en": "One reviewer attended an event with 200 guests and said there weren’t enough seats for everyone.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "For 200 guests, there were only three waiters. Terrible food and slow service. There were not enough seats and many guests didn’t get accomodated.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2020-11-07"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una persona contó que un oficial revisó su mesa porque el encargado del bar pensó que traían una botella.",
+   "answer_en": "One guest said an officer checked their table after the bartender suspected they had brought a bottle.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Bartender rudely accused us of having a bottle and had an officer inspect our table for it, eventhough we had assured him we did not.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2019-10-31"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una clienta dice que el salón ofrece paquetes. En otras reseñas, los clientes cuentan que en sus fiestas hubo comida, DJ, meseros y pastel.",
+   "answer_en": "One reviewer mentioned event packages. Other guests described having food, cake, waitstaff, and a DJ at their celebrations.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Nunca imagine encontrar un lugar asì con excelentes paquetes para poder celebrar y tener recuerdos gratos.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-03-21"
+    },
+    {
+     "text": "both the food and cake were amazing! The waitresses were also very attentive, especially as our guests were arriving.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-08-20"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Hay clientes que cuentan que Gaby les decoró el salón. Una familia dijo que pudo escoger la decoración para su quinceañera.",
+   "answer_en": "Reviewers said Gaby decorated the hall for their parties. One family said they got to pick the decorations for their daughter’s quinceañera.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "we as the clients were the ones to choose the food,the drinks ,decorations everything",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-10-21"
+    },
+    {
+     "text": "the owner Gaby was so awesome she decorated the place and turned out really beautiful",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-10-04"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Una reseña menciona la cocina del salón y el buen servicio.",
+   "answer_en": "One reviewer mentioned the kitchen when praising the hall’s service.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "personal amable todo excelente desde la cocina ,el bar los meseros",
+     "lang": "es",
+     "rating": 5,
+     "date": "2020-11-29"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "Una familia contó que canceló una quinceañera por la pandemia y que el salón se negó a devolverle el dinero que había pagado, según lo que decía el contrato.",
+   "answer_en": "One family said they canceled a quinceañera during the pandemic and were told their contract didn’t allow a refund.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "So we asked for a refund, but the company stated that the contract doesn't do refunds.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2020-09-17"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Varias reseñas cuentan que hubo DJ en sus fiestas, y dos mencionan a DJ Jasso por nombre.",
+   "answer_en": "Several reviewers mentioned a DJ at their events, with two calling out DJ Jasso by name.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "no sediga de ese Dj Jasso si anima a la gente",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-10-19"
+    },
+    {
+     "text": "Dj Jasso was a good entertainer for the night. I highly recommend booking him.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2019-10-31"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que el personal y los meseros fueron atentos. También hubo quejas por el servicio lento y la falta de meseros, incluida una fiesta con solo 3 meseros para 200 invitados.",
+   "answer_en": "Many guests praised the staff for being attentive. Others reported staffing or service problems, including one event with just three waiters for 200 guests.",
+   "stance": "mixto",
+   "mentions": 27,
+   "quotes": [
+    {
+     "text": "Excelente servicio, los meseros muy atentos a su trabajo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-02-05"
+    },
+    {
+     "text": "For 200 guests, there were only three waiters. Terrible food and slow service.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2020-11-07"
+    }
+   ]
+  }
+ ]
+}

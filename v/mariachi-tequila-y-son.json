@@ -1,0 +1,252 @@
+{
+ "slug": "mariachi-tequila-y-son",
+ "hub": "mariachis",
+ "name": "Mariachi Tequila y Son",
+ "category": "Musician",
+ "address": null,
+ "phone": "+1832-794-5051",
+ "website": "http://mariachitequilayson.com/",
+ "rating": 4.6,
+ "reviews": 40,
+ "lat": 29.836095,
+ "lng": -95.4503354,
+ "place_id": "ChIJV1QS07GZQIYRSMwWg6ZjIPc",
+ "n_answers": 11,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Varios clientes dicen que llegaron a tiempo, y uno cuenta que hasta llegaron temprano.",
+   "answer_en": "Several customers say the group showed up on time. One says they even got there early.",
+   "stance": "si",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "Llegaron temprano y tocaron excelentes canciones.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-11-29"
+    },
+    {
+     "text": "They were on time, great musical talent.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-07-28"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Un cliente dice que hubo buena comunicación. Otro llamó el día de su fiesta para saber qué pasaba y no le regresaron la llamada.",
+   "answer_en": "One customer says the group communicated well. Another says they called on the day of the party and never heard back.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "pero no me regresó la llamada",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-06-09"
+    },
+    {
+     "text": "Very communicative and punctual. Not to mention I sent the songs we wanted and they did amazing with all.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-03"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Un cliente los describe como responsables, pero dos dicen que les quedaron mal. Uno tenía su fiesta confirmada y el otro tuvo que buscar mariachi de emergencia para una quinceañera.",
+   "answer_en": "One reviewer calls them reliable, but two say the group let them down. One party had already been confirmed, and the other customer had to scramble for a mariachi for a quinceañera.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "excelente mariachi buen ambiente y responsables me encanta mariachi tequila y son",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-07-17"
+    },
+    {
+     "text": "Me quedaron mal en un evento muy importante una xv para hoy y ahora tengo que buscar un mariachi de emergencia!",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-04-25"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Los clientes cuentan que tocaron en una boda, en cumpleaños y en otras fiestas. También hubo una contratación para una quinceañera, pero la persona dice que el grupo le quedó mal.",
+   "answer_en": "Reviewers had them play at a wedding, birthday celebrations, and other parties. One quinceañera booking fell through, and the customer had to look for another group.",
+   "stance": "dato",
+   "mentions": 13,
+   "quotes": [
+    {
+     "text": "nos encantó que formaran parte de la boda de nuestro hijo..",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-16"
+    },
+    {
+     "text": "I hired these Mariachis for my moms 69th birthday.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-07-28"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, varios clientes dicen que les tocaron las canciones que pidieron. Uno les mandó su lista y tocaron todas.",
+   "answer_en": "Yes. Several reviewers say the band played their requests, including one customer who sent over a song list ahead of time.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Super recomendados 100% complacen las peticiones que pidas y muy amenos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-02-15"
+    },
+    {
+     "text": "I sent the songs we wanted and they did amazing with all.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-03"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "answer_es": "A un cliente le dijeron que no necesitaba dejar depósito porque solo los iba a contratar por una hora. Ninguna reseña cuenta si devuelven el depósito cuando cancela el cliente.",
+   "answer_en": "One reviewer was told there was no deposit for a one-hour booking. The reviews don’t describe any deposit refunds after a customer canceled.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "me respondió que no había necesidad de depósito ya que era por una hora nada más",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-06-09"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Sí, un cliente los contrató con 2 días de anticipación para el cumpleaños de su esposa en un restaurante.",
+   "answer_en": "One customer booked them just two days before his wife’s birthday dinner at a restaurant.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Just booked 2 days prior for my wife’s birthday dinner at a restaurant.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-03"
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "answer_es": "Dos reseñas mencionan una hora. Un cliente cuenta que tocaron durante una hora y otro dice que eso fue lo que acordó con el grupo.",
+   "answer_en": "One reviewer says the group played for an hour. Another says they agreed to a one-hour booking.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "ya que era por una hora nada más",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-06-09"
+    },
+    {
+     "text": "Thank you all for a fabulous hour of beautiful music.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-06"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Sí, una persona cuenta que sorprendieron a su mamá en su cumpleaños tocándole sus canciones favoritas. Otro cliente dice que le dieron una serenata a la persona que cumplía años.",
+   "answer_en": "One reviewer surprised their mom on her birthday with the mariachi playing her favorite songs. Another says the group serenaded the birthday guest.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "La mejor sorpresa pa mi mamá en su cumpleaños que nunca se le va olvidar.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-06-06"
+    },
+    {
+     "text": "they played everything you ask, they serenade the birthday person and very reasonable rates",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-03-13"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Qué traje o vestuario usan?",
+   "q_en": "What do they wear?",
+   "answer_es": "Un cliente dice que iban vestidos de mariachi y que se veían muy profesionales.",
+   "answer_en": "One reviewer says they wore mariachi attire and looked very professional.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "dressed very professional Mariachi style. The BEST!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-02-26"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "Nadie dice cuánto pagó. Un cliente dice que el precio le pareció razonable y otro comenta que casi todos los grupos que comparó cobraban lo mismo.",
+   "answer_en": "Nobody gives a dollar amount. One reviewer calls the rates reasonable, and another says most of the groups they checked charged about the same.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Uno paga por lo que deveras valen.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-04-25"
+    },
+    {
+     "text": "pretty much every group was the same price.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-03"
+    }
+   ]
+  }
+ ]
+}

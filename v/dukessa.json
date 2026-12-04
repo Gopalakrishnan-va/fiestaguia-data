@@ -1,0 +1,223 @@
+{
+ "slug": "dukessa",
+ "hub": "salones-de-fiestas",
+ "name": "Dukessa",
+ "category": "Recinto para eventos",
+ "address": "2840 Chimney Rock Rd, Houston, TX 77056",
+ "phone": "+1832-982-4852",
+ "website": "http://www.dukessahouston.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+ "rating": 4.5,
+ "reviews": 94,
+ "lat": 29.7357931,
+ "lng": -95.4769049,
+ "place_id": "ChIJh7akkWLBQIYR8turV5YMVro",
+ "n_answers": 10,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Tres reseñas dicen que había estacionamiento de sobra y otra dice que era limitado. En una boda, el valet venía incluido para los invitados, pero las reseñas no aclaran si el estacionamiento es gratis.",
+   "answer_en": "Three reviewers found plenty of parking, while one said spots were limited. One wedding had valet included for guests, and none of the reviews say whether parking itself is free.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "There was plenty of parking with valet included for our guests.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-01-21"
+    },
+    {
+     "text": "Parking is limited though",
+     "lang": "en",
+     "rating": 4,
+     "date": "2018-09-09"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una pareja hizo su boda con 50 personas, y otra reseña recomienda el salón para bodas chicas o medianas. No se menciona el cupo máximo.",
+   "answer_en": "One couple had 50 people at their wedding, and another reviewer said it worked well for a small to midsize wedding. The reviews don’t give a maximum guest count.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "my wedding was 50 people and we easily met this based on our selections.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-16"
+    },
+    {
+     "text": "Dukessa is a wonderful venue for a small to medium size wedding.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-01"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una persona comentó que el estacionamiento para sus invitados era seguro. No se menciona si hay guardias ni cómo es la seguridad en los alrededores.",
+   "answer_en": "One wedding reviewer described the guest parking as safe. The reviews don’t say whether there are security guards or describe safety in the surrounding area.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "there was ample (and safe!) parking for guests.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-16"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una pareja cuenta que Dukessa les puso la comida, el bar, los vasos y los cubiertos, y que en su boda hubo meseros y bartenders. También menciona un consumo mínimo de comida y bebida, sin decir si el DJ o el pastel venían incluidos.",
+   "answer_en": "One couple says Dukessa provided catering, bar service, glassware and silverware, with bartenders and dinner staff at their wedding. They also mention a food and beverage minimum, and the reviews don’t confirm whether a DJ or cake comes with the package.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "For the venue they provide tables and chairs, glass/silverware, catering, and bar.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-16"
+    },
+    {
+     "text": "bartenders and dinner staff were great and the food was delicious!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-16"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Para una boda, Dukessa puso las mesas y las sillas. La pareja consiguió su propia mantelería.",
+   "answer_en": "Dukessa supplied the tables and chairs for one reviewer’s wedding. The couple had to get their own linens.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "For the venue they provide tables and chairs, glass/silverware, catering, and bar.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-16"
+    },
+    {
+     "text": "All you really need to get yourself is linens and your own décor/florals",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-16"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una pareja cuenta que consiguió su propia decoración y flores para la boda. El salón les dio una lista de proveedores recomendados.",
+   "answer_en": "One couple says they arranged their own décor and flowers. Dukessa gave them a list of vendors they could use.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "All you really need to get yourself is linens and your own décor/florals and they have a recommended supplier list you can use.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-16"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Una pareja cuenta que consiguió por su cuenta la decoración y las flores, y que Dukessa tenía una lista de proveedores recomendados. Las reseñas no aclaran si puedes traer comida o bebida de fuera.",
+   "answer_en": "One wedding reviewer says couples can get their own décor and flowers and use Dukessa’s recommended vendor list. Outside food and drinks aren’t addressed in the reviews.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "All you really need to get yourself is linens and your own décor/florals and they have a recommended supplier list you can use.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-16"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, hay un patio al aire libre. Lo han usado para la hora del cóctel y para tomar fotos de boda.",
+   "answer_en": "Yes, there’s an outdoor courtyard. Reviewers liked it for cocktail hour and wedding photos.",
+   "stance": "si",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "The courtyard area is perfect for cocktail hour",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-16"
+    },
+    {
+     "text": "The courtyard was beautiful and it was a perfect place to take pictures.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-02-21"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que el personal fue atento y les ayudó con la planeación y el servicio. Otros cuentan que los atendieron de mala gana por teléfono o que cerraban el bar cuando había fila.",
+   "answer_en": "Many reviewers found the staff helpful and attentive, from planning through dinner service. Others reported rude phone service or said the bar kept closing when the line got long.",
+   "stance": "mixto",
+   "mentions": 38,
+   "quotes": [
+    {
+     "text": "the food and bar serving staff were very attentive, polite, made everything go smoothly",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-01-11"
+    },
+    {
+     "text": "Keeps closing the bar when the line is long, very poor service",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-04-10"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una pareja dice que Dukessa les salía un poco más barato que otros dos salones que vieron. No dio una cifra.",
+   "answer_en": "One couple said Dukessa was priced slightly below the other two venues they looked at. They didn’t share a dollar amount.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Dukessa was slightly below the price of the previous 2 venues we checked out.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2018-04-08"
+    }
+   ]
+  }
+ ]
+}

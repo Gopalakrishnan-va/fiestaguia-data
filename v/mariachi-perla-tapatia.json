@@ -1,0 +1,137 @@
+{
+ "slug": "mariachi-perla-tapatia",
+ "hub": "mariachis",
+ "name": "Mariachi Perla Tapatía",
+ "category": "Banda de música",
+ "address": null,
+ "phone": "+1832-483-4004",
+ "website": "https://mariachiperlatapatiatx.com/",
+ "rating": 5,
+ "reviews": 113,
+ "lat": 29.836095,
+ "lng": -95.46119,
+ "place_id": "ChIJ-eLmjbADTA0RG2ZN3JiCPuw",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí, cinco reseñas dicen que son puntuales. Una lo cuenta de la serenata sorpresa que organizaron para su mamá.",
+   "answer_en": "Yes. Five reviewers say the group was on time, including one who booked a surprise serenade.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "100% recomendado muy puntuales y sobretodo súper amables",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-27"
+    },
+    {
+     "text": "fueron puntuales, muy amables y atentos en todo momento",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-20"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Una persona cuenta que José le respondió rápido desde el primer contacto y siguió al pendiente hasta el día del servicio.",
+   "answer_en": "One reviewer says José got back to them quickly and kept in touch right up to the funeral.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "From the initial contact, Jose responded quickly and stayed in contact up until day of services.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-01"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Los han contratado para cumpleaños, quinceañeras, un aniversario de bodas, un evento de empresa y reuniones familiares, incluida una serenata sorpresa. También tocaron en una iglesia durante el velorio y antes del rosario.",
+   "answer_en": "People have hired them for birthdays, quinceañeras, a 25th wedding anniversary, a company event, and family celebrations. They also played at a church viewing and before the rosary.",
+   "stance": "dato",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "todos los disfrutamos en los quince de mi hija",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-04-19"
+    },
+    {
+     "text": "to play during viewing and before the rosary at our church for our mother’s funeral services.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-01"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, cuatro clientes cuentan que les tocaron las canciones que pidieron. En una quinceañera se sabían todas las que les pidieron.",
+   "answer_en": "Yes. Four reviews say the band took song requests, and one family says they knew every song requested at their daughter’s quinceañera.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Tocaron muy bonito, atendieron las peticiones de canciones y animaron mucho el ambiente.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-17"
+    },
+    {
+     "text": "Todas las canciones que les pedían se las sabían",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-04-19"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Sí, una persona cuenta que los encontró por internet de último momento y los pudo contratar para el funeral de su mamá.",
+   "answer_en": "One reviewer found them online at the last minute and was able to book them for their mother’s funeral.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I was not expecting the performance they gave, as I found them online last minute.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-01"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Sí, una persona los contrató para darle una serenata sorpresa a su mamá y cuenta que ella quedó encantada.",
+   "answer_en": "Yes. One reviewer booked them for a surprise serenade for their mom, and she loved it.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "para una serenata sorpresa a mi mamá, y fue una experiencia inolvidable.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-20"
+    }
+   ]
+  }
+ ]
+}

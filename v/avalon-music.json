@@ -1,0 +1,201 @@
+{
+ "slug": "avalon-music",
+ "hub": "mariachis",
+ "name": "Avalon Music",
+ "category": "Musician",
+ "address": "Houston, TX 77008",
+ "phone": "+1832-723-8886",
+ "website": "http://theavalonmusic.com/",
+ "rating": 5,
+ "reviews": 22,
+ "lat": 29.802450399999998,
+ "lng": -95.4054369,
+ "place_id": "ChIJQV5md2_HQIYRfLOLhvNpOKQ",
+ "n_answers": 8,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí. Dos clientes cuentan que los músicos llegaron a tiempo a sus bodas, y una coordinadora dice que siempre llegan puntuales.",
+   "answer_en": "Yes. Couples say their musicians showed up on time, and a wedding planner says that’s been consistent across her events.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "They were on time, professional and played beautifully.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-25"
+    },
+    {
+     "text": "the musicians are always on time, well prepared, and execute the event perfectly.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-11"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Sí, varios clientes dicen que Ángela contesta rápido y que es fácil ponerse de acuerdo con ella.",
+   "answer_en": "Yes. A wedding coordinator says Angela is quick to reply, and clients who booked her for weddings and company events also describe her as responsive.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Angela is always quick to respond, makes the booking process so easy",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-11"
+    },
+    {
+     "text": "She is very responsive and thorough, and the musicians have always been precisely what we're looking for!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-12"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Los clientes los han contratado para bodas, desde la ceremonia en iglesia hasta la cena de la recepción, y para eventos de empresas. También cuentan que DJ London puso la música en un aniversario de 50 años de casados.",
+   "answer_en": "Reviewers booked Avalon for wedding ceremonies and receptions, including a Catholic church wedding, and for company events. One family hired DJ London for their parents’ 50th anniversary party.",
+   "stance": "dato",
+   "mentions": 17,
+   "quotes": [
+    {
+     "text": "We had the best experience with DJ London at my parents' 50th anniversary celebration!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-28"
+    },
+    {
+     "text": "Angela has helped secure musicians for two of our corporate events in the Houston area.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-12"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí. Hay clientes que dicen que tocaron todas las canciones que les pidieron. A una persona hasta le ayudaron a encontrar a alguien que hiciera un arreglo para cuarteto de una canción que no tenían en su repertorio.",
+   "answer_en": "Yes. One couple says the quartet played every song they asked for. Another reviewer says Avalon helped find someone to arrange a song the quartet didn’t usually play.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "They played every song we requested, including a fun nod to our railroad theme.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-12"
+    },
+    {
+     "text": "Avalon even helped me find someone to arrange a quartet version of a song that I wanted which was not in their regular repertoire!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-10"
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "answer_es": "Una pareja contrató al cuarteto para la entrada de la ceremonia y la primera parte de la recepción. Otra familia tuvo música en vivo durante la cena.",
+   "answer_en": "One couple booked a quartet for the processional and the start of the reception. Another reviewer had live musicians play during dinner.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "They provided a string quartet for our ceremony processional and the first part of our reception, and they were incredible.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-12"
+    },
+    {
+     "text": "I had the harp, flute and a violin played during dinner.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-12"
+    }
+   ]
+  },
+  {
+   "id": "musicos",
+   "q_es": "¿Cuántos músicos vienen?",
+   "q_en": "How many musicians come?",
+   "answer_es": "Depende de lo que contrates. Las reseñas mencionan desde una sola arpista hasta bandas de 10 músicos, con opciones como dúos de guitarra, tríos y cuartetos de cuerdas, y un cuarteto con dos cantantes.",
+   "answer_en": "It depends on the group you book. Reviewers mention a solo harpist, guitar duos, string trios and quartets, a quartet with two singers, and bands as large as 10 players.",
+   "stance": "dato",
+   "mentions": 8,
+   "quotes": [
+    {
+     "text": "So many different music options to select from, everything from 10 piece bands to acoustic guitar duos!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-13"
+    },
+    {
+     "text": "the string quartet and the two singers who sang our First Dance song.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-12"
+    }
+   ]
+  },
+  {
+   "id": "ingles",
+   "q_es": "¿Pueden cantar en inglés o tocar música que no sea mariachi?",
+   "q_en": "Can they sing in English or play non-mariachi music?",
+   "answer_es": "Sí tienen opciones aparte del mariachi. Los clientes mencionan DJ, grupos de cuerdas, arpa y dúos de guitarra acústica.",
+   "answer_en": "Yes, reviewers describe several other music options, including a DJ, string ensembles, a harpist, and acoustic guitar duos.",
+   "stance": "si",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "We had the best experience with DJ London at my parents' 50th anniversary celebration!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-28"
+    },
+    {
+     "text": "So many different music options to select from, everything from 10 piece bands to acoustic guitar duos!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-13"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "Dos reseñas hablan bien del precio. Una coordinadora de bodas dice que lo que cobran le parece justo para la calidad de la música.",
+   "answer_en": "Two reviewers liked the pricing. One wedding planning team felt the price was fair for the quality of the performance.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Pricing is right on point for the incredible quality they deliver.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-10"
+    },
+    {
+     "text": "Communication and price are very strong.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-11"
+    }
+   ]
+  }
+ ]
+}

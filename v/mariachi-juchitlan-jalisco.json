@@ -1,0 +1,252 @@
+{
+ "slug": "mariachi-juchitlan-jalisco",
+ "hub": "mariachis",
+ "name": "Mariachi Juchitlan Jalisco",
+ "category": "Musician",
+ "address": "9735 Cargill St, Houston, TX 77029",
+ "phone": "+1832-272-9893",
+ "website": "https://mariachijuchitlanjalisco.com/",
+ "rating": 4.4,
+ "reviews": 52,
+ "lat": 29.758360999999997,
+ "lng": -95.2565042,
+ "place_id": "ChIJX-UL0HO9QIYRRzZC7MD0kmo",
+ "n_answers": 11,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Varios clientes dicen que llegaron a tiempo. En una fiesta de graduación avisaron con una hora de anticipación que iban a llegar tarde, y otros clientes cuentan que nunca llegaron.",
+   "answer_en": "Plenty of reviewers say the band showed up on time. One says they called an hour ahead to warn they were running late, and others say the band never showed.",
+   "stance": "mixto",
+   "mentions": 18,
+   "quotes": [
+    {
+     "text": "El mariachi fue puntual, muy profesional y talentoso.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-24"
+    },
+    {
+     "text": "We hired u and u didn’t show up",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-02-06"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Hay clientes que batallaron para que les contestaran. Una persona dice que no le tomaron las llamadas y que tardaron mucho en responderle los mensajes.",
+   "answer_en": "Reviewers describe trouble getting a reply. One says their calls went unanswered and it took a long time to get a text back.",
+   "stance": "no",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "nunca me contestó mis llamadas hasta después de mucho tiempo me contestó los mensajes",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-06-06"
+    },
+    {
+     "text": "but it’s hard to get a text back from him.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2021-06-13"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Hay clientes que dicen que sí cumplieron, incluso en una fiesta a la que llegaron tarde después de avisar. Otros reportan que nunca llegaron o que cancelaron con 1 o 2 horas de aviso.",
+   "answer_en": "Experiences vary. One customer says the band called about a delay and still made it, while others report no-shows or cancellations one or two hours before the scheduled performance.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "Y LLEGARON!! y puso chidongongo como dice el perro bermudez jaja.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-12-23"
+    },
+    {
+     "text": "This mariachi CANCELLED 2 hours before they were scheduled to perform at our venue & provided no reason.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2021-04-07"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Las reseñas mencionan cumpleaños, bodas, quinceañeras, un funeral y una fiesta de graduación. También cuentan de un cumpleaños en un asilo y una boda de 150 personas.",
+   "answer_en": "Customers mention birthdays, weddings, quinceañeras, a funeral, and a graduation party. The band played at a nursing home for one birthday and at a wedding with 150 guests.",
+   "stance": "dato",
+   "mentions": 11,
+   "quotes": [
+    {
+     "text": "No importa la ovación fiestas de cumpleaños o quinceañera o boda son muy buenos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-04-03"
+    },
+    {
+     "text": "Highly recommend, hired for my brothers funeral service.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-10"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Varios clientes dicen que sí les tocaron las canciones que pidieron, incluso cuando traían una lista larga. Otra persona cuenta que algunos músicos no se sabían las canciones y que el repertorio le pareció reducido.",
+   "answer_en": "One customer says the band played everything on a long playlist, and another says they said yes to every request. A different reviewer says some of the musicians didn't know the songs and found the repertoire limited.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "algunos del grupo no se saben las canciones.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2023-06-21"
+    },
+    {
+     "text": "Fulfilled my extensive play list given",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-04-12"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "answer_es": "Una persona cuenta que le pidieron depósito al hablar por teléfono. No hay reseñas que digan si lo devuelven cuando el cliente cancela.",
+   "answer_en": "One reviewer says the person on the phone asked for a deposit. The reviews don't say whether you'd get it back if you canceled.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Whoever was on the phone gave me inconsistent times of availability and wanted a deposit.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-08-03"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Sí, una clienta cuenta que los contactó al último minuto, pudieron acomodarse a su horario y llegaron a tiempo.",
+   "answer_en": "One customer says the band fit her in on short notice and showed up right on time.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "los contacté al último minuto pero gracias a Dios pudieron acomodar a mi agenda y llegaron a justo a tiempo.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-10-20"
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "answer_es": "Una clienta contrató una hora para una quinceañera y terminó aceptando 30 minutos. Otra persona dice que le extendieron la presentación, y una más comenta que se tomaban un descanso después de cada hora.",
+   "answer_en": "One reviewer booked an hour and ended up with a 30-minute set. Another says the band agreed to play longer, and a third reports that they took breaks after each hour.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "they would only perform for 30mins, but requested almost the same amount of money for the full hour.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2021-04-07"
+    },
+    {
+     "text": "they take a break after every hour they play",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-05-25"
+    }
+   ]
+  },
+  {
+   "id": "viajan",
+   "q_es": "¿Viajan fuera de Houston?",
+   "q_en": "Do they travel outside Houston?",
+   "answer_es": "Sí, un cliente cuenta que fueron hasta The Woodlands y llegaron a tiempo.",
+   "answer_en": "Yes. One customer says the band came out to The Woodlands and arrived on time.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They came up all the way to the Woodlands and arrived on time",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-12-05"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Dos clientes cuentan que el mariachi fue parte de una sorpresa. Una persona los contrató como regalo para su mamá y otra dice que le cantaron sus canciones favoritas en su cumpleaños.",
+   "answer_en": "Two reviewers mention surprise performances. One booked the band as a gift for her mom, and the other got to hear their favorite songs as a birthday surprise.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "A mi mamá le encanto su regalo sorpresa",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-10-20"
+    },
+    {
+     "text": "This was a great birthday surprise.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-12-04"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "Varios clientes dicen que el precio fue razonable, aunque las reseñas no dan una tarifa exacta. Una persona cuenta que le pidieron casi lo mismo por 30 minutos que por la hora completa.",
+   "answer_en": "Several customers describe the band as affordable, but the reviews don't give an exact rate. One customer says they were asked to pay nearly the full-hour price for a 30-minute set.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "son muy razonables con el precio",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-10-20"
+    },
+    {
+     "text": "requested almost the same amount of money for the full hour.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2021-04-07"
+    }
+   ]
+  }
+ ]
+}

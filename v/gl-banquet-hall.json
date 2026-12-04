@@ -1,0 +1,246 @@
+{
+ "slug": "gl-banquet-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Gl Banquet Hall",
+ "category": "Sala de banquetes",
+ "address": "3801 Telephone Rd Suit D, Houston, TX 77023",
+ "phone": "+1832-518-0475",
+ "website": "https://glbanquethall.com/",
+ "rating": 4.7,
+ "reviews": 226,
+ "lat": 29.707866799999998,
+ "lng": -95.3106049,
+ "place_id": "ChIJb_0jZnW-QIYRzGB1KmSSCTE",
+ "n_answers": 11,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Un cliente agradeció que le ayudaran con el estacionamiento.",
+   "answer_en": "One reviewer thanked the hall for making parking arrangements.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Thank you for making accommodations for parking.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-03-08"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Un cliente comentó que todos los aires acondicionados estaban funcionando.",
+   "answer_en": "One guest said all the AC units were working.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Place is clean and nicely decorated all ac units working",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-14"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una reseña cuenta que los baños están limpios y que los limpian seguido.",
+   "answer_en": "One reviewer said the restrooms were clean and were cleaned regularly.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "always clean the restrooms always cleaning",
+     "lang": "en",
+     "rating": 4,
+     "date": "2026-01-01"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Sí hay personal de seguridad. Un cliente vio que daban rondines afuera para cuidar los carros, y otro contó que un guardia abrió la puerta de su carro y lo agredió.",
+   "answer_en": "The hall has security guards. One guest saw them patrolling outside and keeping an eye on cars, while another said a guard opened their car door and attacked them.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "banquete, mesa de fruta, pastel, DJ, fotografía, bartender, seguridad, limpieza durante y después de la cena",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-10"
+    },
+    {
+     "text": "He opened the door of my car and attacked me",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-11-30"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Los clientes describen paquetes con comida, meseros, pastel y DJ. También mencionan decoración, fotos y video, servicio de barra y autobús para la fiesta.",
+   "answer_en": "Reviewers describe packages with catering, servers, cake, and a DJ. Some also mention decorations, photography and video, bartenders, and a party bus.",
+   "stance": "dato",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "El salon te ofrece todo; banquete, mesa de fruta, pastel, DJ, fotografía, bartender, seguridad",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-10"
+    },
+    {
+     "text": "catering with waiters, Baker, DJ, Party Bus, Photographer and videographer, Photo Booth, and decorations.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-03-03"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "En una graduación, el salón puso los manteles en los colores que pidió la clienta.",
+   "answer_en": "A graduation host said the tablecloths came in exactly the colors they wanted.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Los colores de los manteles eran exactamente como quise.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-01-19"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Hay paquetes que incluyen la decoración y el montaje. Varias familias cuentan que el equipo decoró el salón como se lo pidieron.",
+   "answer_en": "Reviewers say their packages covered setup and decorations. One family said the room looked just the way they had pictured it.",
+   "stance": "si",
+   "mentions": 11,
+   "quotes": [
+    {
+     "text": "La decoración excelente todo muy hermoso que le quedó a Elizabeth",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-15"
+    },
+    {
+     "text": "From set up and decorations to food, dj, video and photos, party bus, etc.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-23"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una clienta contó que pudo escoger su platillo sin pagar extra. Otra reseña menciona opciones adicionales, como la mesa de postres y la barra de Maruchan.",
+   "answer_en": "One reviewer said their entrée choice was covered by the package. Another listed optional add-ons, including a pastry table and a Maruchan bar.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "el platillo que elijas va dentro del paquete, sin costo extra.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-03"
+    },
+    {
+     "text": "They also have other add ons like The LED robot, pastry table, shot cart, Maruchan bar.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-03-03"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Hay paquetes que incluyen DJ. Una pareja también contó que el sistema de sonido funcionó muy bien en su boda.",
+   "answer_en": "Customers have booked packages that come with a DJ, and one couple praised the sound system at their wedding.",
+   "stance": "si",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "El sistema de sonido fue impecable, permitiendo que cada momento se sintiera especial.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-11-21"
+    },
+    {
+     "text": "From set up and decorations to food, dj, video and photos, party bus, etc.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-23"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Los clientes dicen que el equipo es atento y servicial desde los preparativos hasta el día de la fiesta. Varias familias destacan cómo los meseros estuvieron al pendiente de sus invitados.",
+   "answer_en": "Guests say the staff is easy to reach during planning and checks in throughout the party. Several reviewers singled out the servers for taking good care of their guests.",
+   "stance": "si",
+   "mentions": 60,
+   "quotes": [
+    {
+     "text": "todo el personal es super atento, cualquier duda que teníamos ellos la resolvían y ayudaban.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-13"
+    },
+    {
+     "text": "The servers were attentive and ensured our guests were well-cared for throughout the evening.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-12-12"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varios clientes dicen que los paquetes están a buen precio y que les dieron facilidades para pagar.",
+   "answer_en": "Reviewers describe the packages as affordable, and several say the hall offers flexible payment plans.",
+   "stance": "dato",
+   "mentions": 18,
+   "quotes": [
+    {
+     "text": "precios justos, pagos flexibles y siempre te ayudan en todo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-01-23"
+    },
+    {
+     "text": "What drew us into this place and convinced us, was the total package they offer at reasonable price.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-23"
+    }
+   ]
+  }
+ ]
+}

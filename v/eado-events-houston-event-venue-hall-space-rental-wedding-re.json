@@ -1,0 +1,229 @@
+{
+ "slug": "eado-events-houston-event-venue-hall-space-rental-wedding-re",
+ "hub": "salones-de-fiestas",
+ "name": "EADO Events- Houston Event Venue Hall Space Rental, Wedding Reception Venue, & Small Party Venue",
+ "category": "Recinto para eventos",
+ "address": "3420 Rusk St B, Houston, TX 77003",
+ "phone": "+1832-470-2871",
+ "website": "https://www.eadoeventvenue.com/",
+ "rating": 4.7,
+ "reviews": 59,
+ "lat": 29.7453711,
+ "lng": -95.3433213,
+ "place_id": "ChIJ-xJEPy6_QIYRBGPUnS45DKw",
+ "n_answers": 10,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Varias personas dicen que hay bastante estacionamiento en el salón y en los alrededores. Una comentó que le habría gustado que hubiera más espacios pavimentados, y ninguna dice si estacionarse es gratis.",
+   "answer_en": "Reviewers found plenty of parking at and around the venue, though one wished more of the lot was paved. No one mentions whether parking is free.",
+   "stance": "si",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "with parking galore at and around the venue",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-23"
+    },
+    {
+     "text": "Wish parking lot had more pavement slots as opposed to loose rock",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-19"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una persona cuenta que pasaron cientos de asistentes por un evento comunitario. La reseña no dice cuántos invitados caben al mismo tiempo.",
+   "answer_en": "One reviewer saw hundreds of people come through during a community event. They didn’t give a headcount for how many guests can fit at once.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "For the event I attended, hundreds of community members came through and it was a glorious day!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-23"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una persona que hizo su fiesta ahí dice que el aire acondicionado funcionó muy bien.",
+   "answer_en": "One party host said the AC was great.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the venue was extremely clean!! Also great AC!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-18"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una persona que dio una clase de arte ahí describe los baños como limpios y amplios. No dice si hay suficientes para una fiesta grande.",
+   "answer_en": "A reviewer who hosted an art class found the restrooms clean, roomy, and easy to find. They didn’t say how many there are.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Good side restrooms, clean, spacious and easy to find.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-18"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una persona dice que la dueña le pidió pagar directo por una comisión de Peerspace. También cuenta que primero le ofrecieron incluir el cercado y después le dijeron que se lo cotizarían por separado.",
+   "answer_en": "One customer says the owner asked for direct payment because Peerspace charged a fee. The customer also says the owner initially offered to include fencing, then said she’d quote it separately.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "She asked me to pay her directly versus through Peerspace because they charged a fee.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-09-18"
+    },
+    {
+     "text": "She told me she would include fencing later to tell me I’ll give you a quote for it.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-09-18"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "Una clienta dice que pagó $1,000 de depósito para apartar una quinceañera y que seguía sin recuperar el dinero cuando escribió la reseña.",
+   "answer_en": "One customer reported paying a $1,000 deposit to hold a quinceañera date and said they still hadn’t gotten the money back when they posted.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I signed the contract to hold the date and gave the required deposit of $1000.00.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-06-12"
+    },
+    {
+     "text": "I have been completely GHOSTED and ROBBED of a thousand dollars",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-06-12"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Para una fecha en particular, una persona dice que el salón quedaba libre después de la 1 p. m., así que recorrió su fiesta de 11 a. m.–3 p. m. a 1–4 p. m. La reseña no da un horario general para montar o salir.",
+   "answer_en": "One customer says the venue was only available after 1 p.m. on the date they discussed, so they moved their party from 11 a.m.–3 p.m. to 1–4 p.m. They didn’t give standard setup or closing times.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "there is church in there so it wouldn’t be free until after 1",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-09-18"
+    },
+    {
+     "text": "The time for the party was 11-3 but I still was trying to work with you so I pushed the party back to 1-4.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-09-18"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, dos personas mencionan que el salón tiene un área al aire libre. Una cuenta que su evento se repartió entre adentro y afuera.",
+   "answer_en": "Yes, two reviewers mention outdoor space. One liked how the event flowed between the indoor and outdoor areas.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Beautiful location and has outdoor as well.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-19"
+    },
+    {
+     "text": "the indoor/outdoor split keeps things engaging",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-19"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchas personas dicen que Mariam y el equipo estuvieron al pendiente y ayudaron con los preparativos o durante el evento. Otras cuentan que les costó comunicarse con la dueña al intentar reservar o dar seguimiento.",
+   "answer_en": "Many reviewers found Mariam and the team responsive and hands-on, from planning through the event itself. A few customers reported poor communication or calls and messages that went unanswered.",
+   "stance": "mixto",
+   "mentions": 38,
+   "quotes": [
+    {
+     "text": "The staff was extremely helpful and attentive, ensuring everything ran smoothly.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-19"
+    },
+    {
+     "text": "I called and texted plenty of times. No response or answer.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-06-29"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varias personas dicen que el precio les pareció accesible o justo, y dos cuentan que Mariam les ayudó a ajustarse a su presupuesto. La única cifra que aparece es un depósito de $1,000 para apartar una quinceañera.",
+   "answer_en": "Reviewers describe the venue as affordable, and two say Mariam helped them work within their budgets. One customer reported a $1,000 booking deposit for a quinceañera, but no reviewer gave the full rental price.",
+   "stance": "dato",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "The pricing was very fair, and she was always readily available.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-08-28"
+    },
+    {
+     "text": "I signed the contract to hold the date and gave the required deposit of $1000.00.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-06-12"
+    }
+   ]
+  }
+ ]
+}

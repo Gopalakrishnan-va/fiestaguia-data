@@ -1,0 +1,303 @@
+{
+ "slug": "paraiso-maravilla",
+ "hub": "salones-de-fiestas",
+ "name": "Paraiso Maravilla",
+ "category": "Recinto para eventos",
+ "address": "5714 Fairdale Ln, Houston, TX 77057",
+ "phone": "+1713-977-5773",
+ "website": "http://www.paraisohtx.com/",
+ "rating": 4.5,
+ "reviews": 226,
+ "lat": 29.733444499999997,
+ "lng": -95.4795656,
+ "place_id": "ChIJhYoDidfDQIYR_l_QCA7vkCY",
+ "n_answers": 14,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Hay estacionamiento cruzando la calle. En un evento cobraron $5 y a un cliente se le hizo cómodo, pero a otro le resultó un dolor de cabeza estacionarse.",
+   "answer_en": "There’s parking across the street. One guest found it convenient and paid $5, while another said parking was a nightmare.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Parking outside was very convenient just across the street and reasonably priced at $5.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-01-12"
+    },
+    {
+     "text": "Service was good but omg the parking was a nightmare",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-10-28"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una clienta cuenta que el salón anuncia espacio para 200 invitados.",
+   "answer_en": "A wedding reviewer says the venue lists its capacity at 200 guests.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "This venue says it can hold 200 people",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-08-15"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una reseña dice que el salón tiene aire central. Otra cuenta que no prendieron el aire durante una sesión de fotos.",
+   "answer_en": "One reviewer mentions central air, but another says the AC wasn’t turned on for their photo session.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "tienen aire central, el trato fue perfecto",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-24"
+    },
+    {
+     "text": "Ladies expect to sweat your makeup off as they will not turn on the A/C",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-04-04"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "A un invitado el baño le pareció algo raro.",
+   "answer_en": "One guest described the bathroom as a little funky.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Bathroom was little funky but the interior just spectacular!!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-09-12"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Un invitado dice que había un guardia en el estacionamiento y que, aun así, le rompieron dos vidrios a su troca y le robaron sus pertenencias.",
+   "answer_en": "A wedding guest says there was a parking lot guard nearby when someone smashed two windows on their truck and stole valuables.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the “security guard “ for the parking lot was 20’ from my truck that was broken into",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-11-12"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una novia cuenta que en el paquete para llevar sus propias bebidas le prometieron refrescos, limones, limas, popotes, servilletas y meseros de esmoquin. Dice que después el encargado negó que eso viniera incluido y que los meseros de esmoquin no se presentaron.",
+   "answer_en": "A bride says the bring-your-own-bar package was supposed to come with soda, lemons, limes, straws, napkins, and tuxedoed servers. She says the venue later disputed what was included and the tuxedoed servers never showed.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "When we signed, we were told that the venue would provide sodas, lemons, limes, straws, napkins, and tuxedo waitstaff.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-08-15"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, hay cocina. Una novia cuenta que su equipo de comida encontró cucarachas y suciedad, y que tardó horas en limpiarla para poder servir.",
+   "answer_en": "There’s a kitchen on site. One bride says her caterers found roaches and grime and spent hours cleaning before they could plate the food.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "And let’s talk about the kitchen — disgusting doesn’t even cover it.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-08-15"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Una novia cuenta que contrató por su cuenta el servicio de comida y eligió el paquete que le permitía llevar sus propias bebidas para la barra.",
+   "answer_en": "One couple brought in an outside caterer and booked the venue’s bring-your-own-bar package.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We chose the bring-your-own-bar package.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-08-15"
+    },
+    {
+     "text": "We used outside catering and our chef was absolutely appalled.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-08-15"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Para las fotos, una familia pagó dos extensiones de $100 cada una y a otra persona le pidieron $200 por cinco minutos más. Otra reseña menciona que le habrían cobrado una hora completa por quedarse a tomar las últimas fotos, y una novia dice que pagó una hora extra de limpieza.",
+   "answer_en": "One family paid $100 twice to extend a photo shoot, and another reviewer says they were asked for $200 for five more minutes. A photographer was told that staying for a few final shots would cost a full additional hour, and a wedding customer paid for an extra cleanup hour.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "I understand it’s a business but the extra $200 was just a lot.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2024-08-12"
+    },
+    {
+     "text": "he said no and that she would be charged for an entire additional hour.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-11"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Para una boda, les dieron las 9 a. m. para entrar a montar, pero encontraron cerrado. Su contrato terminaba a las 11:30 p. m. y pagaron una hora extra de limpieza. Para una sesión de quinceañera de una hora, les pidieron llegar a las 2:40 p. m. para cambiarse y, cerca de las 4 p. m., les dijeron que ya se tenían que ir.",
+   "answer_en": "One wedding party had a 9 a.m. setup time but found the doors locked, and their contract ran until 11:30 p.m. with an extra cleanup hour paid for. For a one-hour quinceañera shoot, the client was told to arrive at 2:40 p.m. to change and was asked to leave around 4 p.m.",
+   "stance": "dato",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "We were told we could get into the venue at 9 a.m. to start setup.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-08-15"
+    },
+    {
+     "text": "Around 4 PM, the man approached us and told us our time was up and we needed to leave.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-11"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una reseña menciona que el salón tiene equipo de sonido e iluminación.",
+   "answer_en": "One reviewer says the venue has its own sound and lighting system.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The venue's state-of-the-art sound and lighting system is a great addition",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-01-13"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, hay jardín y patio al aire libre. Una reseña menciona vegetación y un elemento de agua en el área exterior.",
+   "answer_en": "Yes, there’s an outdoor courtyard and garden space. One reviewer mentions greenery and a water feature.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "el área de el jardín hermoso",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-24"
+    },
+    {
+     "text": "The venue's outdoor space is beautiful and well-maintained, with lush greenery and a stunning water feature",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-01-13"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "A varios clientes los atendieron muy bien, incluso para organizar una sesión de fotos de último momento. Otros cuentan que nadie los recibió, que les hablaron de mala manera o que hubo meseras sentadas con el celular.",
+   "answer_en": "Some guests and photographers found the staff friendly and willing to go out of their way to help. Others describe rude treatment, no one there to greet them, or servers sitting on their phones.",
+   "stance": "mixto",
+   "mentions": 22,
+   "quotes": [
+    {
+     "text": "meseras sentadas y con sus celulares",
+     "lang": "es",
+     "rating": 1,
+     "date": "2023-09-26"
+    },
+    {
+     "text": "The staff worked with my couple last minute to plan their photoshoot here and went out of their way to do so.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-04-29"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Para fotos, una reseña menciona $250 por hora y otra dice que pagó $300 por una hora. Una clienta cuenta que le cotizaron $22,000 para su quinceañera.",
+   "answer_en": "One reviewer lists photo sessions at $250 an hour, and another says they paid $300 for an hour. A parent shopping for a quinceañera venue mentions a $22,000 quote.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "You pay $250 an hour to use the venue for photos.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-04-04"
+    },
+    {
+     "text": "For 22,000? Bye, I’ll have my every need accommodated elsewhere for 22,000.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-09-24"
+    }
+   ]
+  }
+ ]
+}

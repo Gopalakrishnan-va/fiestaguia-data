@@ -1,0 +1,131 @@
+{
+ "slug": "mariachi-fiesta-en-jalisco-con-acordeon",
+ "hub": "mariachis",
+ "name": "Mariachi Fiesta En Jalisco Con Acordeon",
+ "category": "Musician",
+ "address": null,
+ "phone": "+1832-715-4170",
+ "website": null,
+ "rating": 4.7,
+ "reviews": 14,
+ "lat": 29.836095,
+ "lng": -95.46119,
+ "place_id": "ChIJ1UuK2JG9QIYR56EFF-zN3hs",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí, un cliente cuenta que llegaron a tiempo y dieron buen servicio.",
+   "answer_en": "One reviewer says the group was on time and gave good service.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Good service and on time.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-09-25"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Un cliente dice que llegaron a tiempo. Otro cuenta que el mariachi nunca se presentó.",
+   "answer_en": "One customer said the group showed up on time, while another reported a no-show.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "no se presentó pedí mi depósito y no lo devolvió",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-02-15"
+    },
+    {
+     "text": "Good service and on time.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-09-25"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Los clientes cuentan que los contrataron para una fiesta y para el cumpleaños de una mamá.",
+   "answer_en": "One reviewer booked them for their mom’s birthday, and another said they brought a lot of joy to a party.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Me Encanto todo muy amable tragieron alegria a la fiesta!!!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-02-04"
+    },
+    {
+     "text": "I hired them for my mom's birthday and they made her feel very special.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-28"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, un cliente preguntó por una canción un día antes del evento y el grupo se la aprendió de último momento.",
+   "answer_en": "One customer asked about a song the day before the event, and the group took the time to learn it.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "and they went above and beyond by learning the song last minute.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-28"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "answer_es": "Un cliente dice que pagó un depósito y que, cuando el mariachi no se presentó, pidió que se lo devolvieran, pero no se lo regresaron.",
+   "answer_en": "One reviewer said they asked for their deposit back after the group failed to show up and never got it back.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "no se presentó pedí mi depósito y no lo devolvió",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-02-15"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Llevan sonido y micrófono?",
+   "q_en": "Do they bring a sound system and mic?",
+   "answer_es": "Sí, un cliente cuenta que llevaron su propio equipo de sonido y que la música se escuchó mejor.",
+   "answer_en": "One customer said the group brought its own sound system, which made the music sound even better.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They also has their own sound system which made the music sound even better!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-09-29"
+    }
+   ]
+  }
+ ]
+}

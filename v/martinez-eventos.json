@@ -1,0 +1,298 @@
+{
+ "slug": "martinez-eventos",
+ "hub": "salones-de-fiestas",
+ "name": "Martinez Eventos",
+ "category": "Recinto para eventos",
+ "address": "5502 Hopper Rd, Houston, TX 77016",
+ "phone": "+1281-702-3410",
+ "website": null,
+ "rating": 4.6,
+ "reviews": 81,
+ "lat": 29.8793388,
+ "lng": -95.3087487,
+ "place_id": "ChIJgyNxATixQIYRwvvvrnNRRqU",
+ "n_answers": 13,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Dos clientes dicen que hay suficiente estacionamiento.",
+   "answer_en": "Two reviewers say there’s plenty of room to park.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Muy divertido iliminado y el suficiente estacionamiento",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-08-07"
+    },
+    {
+     "text": "Plenty of parking space and lots of activities to do.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-09-01"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una clienta dice que el lugar se veía bien asegurado y que el portón se cerraba rápido después de que la gente descargaba sus cosas para la fiesta.",
+   "answer_en": "One reviewer described the venue as secure and noticed the gate was already shut by the time she turned around after seeing people unload party supplies.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the gate is closed by the time I turned around",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-06-27"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "En un baby shower, el salón preparó la comida y hubo DJ. También mencionan que el lugar ofrece servicio de tacos y que en una quinceañera y graduación hubo comida y música.",
+   "answer_en": "The venue made the food for one baby shower that also had a DJ, and another guest said they had paid for taco catering through the venue. A family who celebrated a quinceañera and graduation there praised the food and music.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "todo quedó Perfecto, la comida, música, todos los detalles excelentes.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-05-29"
+    },
+    {
+     "text": "We had a mechanical bull swiming pool Dj and they made the food",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-20"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una clienta cuenta que ya había mesas y sillas cuando llegó, pero que a ella y a su grupo les tocó limpiarlas.",
+   "answer_en": "One renter found tables and chairs already there and said their group had to clean them.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "when I arrived we had to clean all the tables and chairs",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-06-09"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Sí puedes poner tu propia decoración, según una reseña. En un baby shower, los dueños se encargaron de decorar el lugar.",
+   "answer_en": "One reviewer says you can bring your own decorations and set them up yourself. Another says the owners decorated the venue for their baby shower.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "you are able to set up the decoration and really make it your style",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-11-25"
+    },
+    {
+     "text": "The Owners even had the place decorated so pretty 😍 for us.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-20"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Un cliente dice que le exigieron usar el DJ del lugar. En otra fiesta, una clienta cuenta que iban a tener una banda y que el dueño le quiso cobrar por agregarle un escenario.",
+   "answer_en": "One renter says the venue required them to use its DJ. Another had a band planned and says the owner tried to charge extra to add a stage for it.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "they make you use their DJ who does not speak much English.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-08-27"
+    },
+    {
+     "text": "the owner trying to charge me more for him adding a stage for the band",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-06-09"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una clienta dice que el dueño le quiso cobrar $500 extra por un escenario para la banda y que también le estaban cobrando por una carpa. A otra la dejaron entrar a preparar la fiesta desde la noche anterior sin cobrarle extra.",
+   "answer_en": "One renter says the owner asked for another $500 for a band stage after she’d paid in full and was also charging her for a tent. Another renter got in the evening before her party to set up at no extra cost.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "he wanted to charge and extra $500 after everything was paid off.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-06-09"
+    },
+    {
+     "text": "the owner allowed me to come in Thursday evening and get set up without any extra charge",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-06-27"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "Una reseña dice que si cancelas no te devuelven nada de lo que hayas pagado, incluido el depósito.",
+   "answer_en": "One reviewer says you lose whatever you’ve paid if you cancel, including the deposit.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "If for any sad reason you decide to cancel you will lose all your money entirely.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-07-02"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "A una clienta le dijeron que podía llegar a las 9 de la mañana. A otra la dejaron entrar el jueves por la tarde-noche para preparar su fiesta del viernes.",
+   "answer_en": "One renter was told she could get in at 9 a.m. Another got permission to set up Thursday evening for a Friday party.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Was told I could arrive by 9 am and everything would be ready",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-06-09"
+    },
+    {
+     "text": "the owner allowed me to come in Thursday evening and get set up",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-06-27"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una reseña dice que el lugar exige usar su propio DJ. Otra cuenta que sí tuvieron DJ en su baby shower.",
+   "answer_en": "One reviewer says they were required to use the venue’s DJ, and another says they had a DJ at their baby shower.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "they make you use their DJ who does not speak much English.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-08-27"
+    },
+    {
+     "text": "We had a mechanical bull swiming pool Dj and they made the food",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-20"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, hay espacio al aire libre para fiestas. Lo describen como un patio trasero con alberca, tirolesa y espacio para jugar voleibol.",
+   "answer_en": "Yes, reviewers describe a backyard-style space for outdoor parties, with a pool, a zip line, and volleyball.",
+   "stance": "si",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "El mejor lugar al aire libre para celebrar cualquier tipo de evento social",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-05-07"
+    },
+    {
+     "text": "This venue is like the ultimate back yard, there's a pool, mechanical bull, rock climbing, and also a zip line attraction everyone can use.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-09-11"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varios clientes dicen que los dueños y el personal fueron atentos y que hasta ayudaron a montar la fiesta y a recoger. Otros se quejan del trato en el servicio de tacos, de que les tocó limpiar mesas y sillas, o de que el dueño interrumpía la fiesta.",
+   "answer_en": "Several guests say the owners were friendly and hands-on, helping with everything from setup to cleanup. Others describe rude taco service, having to clean the furniture themselves, or repeated interruptions from an owner.",
+   "stance": "mixto",
+   "mentions": 17,
+   "quotes": [
+    {
+     "text": "Excelente lugar, muy atentos en todo momento.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-05-29"
+    },
+    {
+     "text": "The taco lady was so rude to guests.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2024-09-03"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una reseña dice que el dueño hablaba de subir la renta de $1,500 a $2,000. Hay opiniones divididas sobre el precio: un cliente lo vio caro y otro dijo que era muy bueno.",
+   "answer_en": "One reviewer heard the owner talk about raising the rental price from $1,500 to $2,000. One customer felt it was overpriced, while another thought it was a great value.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "how he's gonna start charging 2000$ instead of 1500$.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2020-06-17"
+    },
+    {
+     "text": "Beautiful venue. Best pricing and value.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-27"
+    }
+   ]
+  }
+ ]
+}

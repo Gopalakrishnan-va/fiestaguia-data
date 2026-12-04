@@ -1,0 +1,74 @@
+{
+ "slug": "luxe-noir-venue",
+ "hub": "salones-de-fiestas",
+ "name": "Luxe Noir Venue",
+ "category": "Recinto para eventos",
+ "address": "6920 Cook Rd #111, Houston, TX 77072",
+ "phone": "+1281-780-7651",
+ "website": "https://luxenoirvenue.my.canva.site/luxe-noir-website",
+ "rating": 5,
+ "reviews": 4,
+ "lat": 29.702124599999998,
+ "lng": -95.5967661,
+ "place_id": "ChIJkfECL-LDQIYRCE95IU3IVmw",
+ "n_answers": 3,
+ "answers": [
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una clienta cuenta que el salón se mantuvo bien frío y cómodo durante su evento.",
+   "answer_en": "One reviewer said the room was nice and cold, and guests were comfortable during the event.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The space was nice, cool, and comfortable despite the unpredictable Texas weather",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Las tres reseñas dicen que recibieron un trato amable y atento. Una clienta cuenta que la dueña estuvo al pendiente de sus preguntas y de lo que necesitaba durante la renta.",
+   "answer_en": "All three reviewers described the service as friendly and helpful. One said Mrs. Jas made sure everything was taken care of even on short notice.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "She's always open to answering questions and making sure you have what you need throughout your time at the rental.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-19"
+    },
+    {
+     "text": "She was kind, helpful, and very accommodating, especially with the short notice.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-02"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una clienta dice que la renta para su fiesta de cumpleaños le salió a un precio accesible. No menciona cuánto pagó.",
+   "answer_en": "One reviewer found the venue affordable for a birthday party, though they didn’t give a dollar amount.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I was able to throw the best birthday party without having to stress over the details all for an affordable price.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-19"
+    }
+   ]
+  }
+ ]
+}

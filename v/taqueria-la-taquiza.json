@@ -1,0 +1,126 @@
+{
+ "slug": "taqueria-la-taquiza",
+ "hub": "taquizas",
+ "name": "Taqueria La Taquiza",
+ "category": "Restaurante mexicano",
+ "address": "23294 FM1314, Porter, TX 77365",
+ "phone": "+1713-231-8391",
+ "website": null,
+ "rating": 4.3,
+ "reviews": 137,
+ "lat": 30.1095829,
+ "lng": -95.26303899999999,
+ "place_id": "ChIJDWZpxqFNR4YRerzb1jCYTi0",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "answer_es": "Los clientes mencionan pollo y pollo asado, bistec, fajita de res, carne asada, al pastor, chicharrón, cabeza y tripa.",
+   "answer_en": "Reviewers mention steak, beef fajita, carne asada, al pastor, chicharrón, cabeza, and tripe. They also ordered chicken tacos and grilled chicken.",
+   "stance": "dato",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "Pedí una gordita de fajita y un taco de pollo.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-09-15"
+    },
+    {
+     "text": "love Gorditas de Chicharon and tacos de Cabeza. Family Loves eating there Grill Chickens.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-09-28"
+    }
+   ]
+  },
+  {
+   "id": "tortillas",
+   "q_es": "¿Las tortillas son caseras? ¿Maíz o harina?",
+   "q_en": "Are the tortillas homemade? Corn or flour?",
+   "answer_es": "Hay tortillas de maíz y de harina. Un cliente pidió tres tacos de cada tipo.",
+   "answer_en": "You can get corn or flour tortillas. One reviewer ordered three tacos on each kind.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "got 6 tacos ( 3 flour & 3 corn chicken and fajita )",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-01-11"
+    }
+   ]
+  },
+  {
+   "id": "salsas",
+   "q_es": "¿Qué salsas traen y pican?",
+   "q_en": "What salsas do they bring, and are they spicy?",
+   "answer_es": "Los clientes mencionan salsa verde y salsa roja. Una persona dijo que la salsa que probó no picaba, sin decir de cuál era.",
+   "answer_en": "Reviewers mention both red and green salsa. One customer said their salsa wasn't spicy and didn't specify which one they had.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "la carne esta desabrida la salsa no pica",
+     "lang": "es",
+     "rating": 1,
+     "date": "2023-09-19"
+    },
+    {
+     "text": "Don’t forget the salsa verde and a tip, these guys deserve it.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-04-13"
+    }
+   ]
+  },
+  {
+   "id": "pago",
+   "q_es": "¿Aceptan tarjeta o solo efectivo?",
+   "q_en": "Do they take cards or cash only?",
+   "answer_es": "Dos clientes mencionan que solo aceptan efectivo. Uno lo dijo con la salvedad de que era hasta donde sabía.",
+   "answer_en": "Two reviewers mentioned cash-only payment, though one said that was just as far as they knew.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "cash only so just be prepared for that",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-04-13"
+    },
+    {
+     "text": "Cash only as far as I know.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-02-07"
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "q_es": "¿El lugar es limpio e higiénico?",
+   "q_en": "Is the place clean?",
+   "answer_es": "Las opiniones están divididas. Una persona encontró el lugar limpio y con pocas moscas, otra dijo que había moscas por todos lados y otra se quejó del mal olor.",
+   "answer_en": "One reviewer found the place clean and saw very few flies. Another reported flies everywhere, and a third complained about the smell.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Ambiente limpio y mínimo de moscas.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-08-22"
+    },
+    {
+     "text": "Disgusting place flies everywhere Would not recommend anyone to eat at this place",
+     "lang": "en",
+     "rating": 1,
+     "date": "2020-01-07"
+    }
+   ]
+  }
+ ]
+}

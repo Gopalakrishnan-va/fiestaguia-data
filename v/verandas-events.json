@@ -1,0 +1,206 @@
+{
+ "slug": "verandas-events",
+ "hub": "salones-de-fiestas",
+ "name": "Verandas Events",
+ "category": "Recinto para eventos",
+ "address": "3101 Airline Dr, Houston, TX 77022",
+ "phone": null,
+ "website": "https://www.verandasevents.com/",
+ "rating": 4.4,
+ "reviews": 9,
+ "lat": 29.8146573,
+ "lng": -95.3829789,
+ "place_id": "ChIJs5Jbk3G5QIYRwqj6exMQR38",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que hay bastante estacionamiento. Otra calcula que caben entre 10 y 15 carros y que después se complica encontrar lugar.",
+   "answer_en": "One guest found plenty of parking. Another said it worked fine for about 10 to 15 cars but got tricky after that.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Parking is okay for about 10-15 cars. Gets tricky after that.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-16"
+    },
+    {
+     "text": "lots of Seating- many activities- plenty of Parking",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-03"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una persona que rentó el salón para una graduación contó que hay dos baños y que estaban limpios.",
+   "answer_en": "A graduation party reviewer counted two restrooms and said both were clean.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "two nicely decorated restrooms, and a kitchen—all clean and spacious enough to allow guests to move around comfortably.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-05-13"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Para un baby shower al aire libre, el salón puso mesas y sillas en el área de afuera.",
+   "answer_en": "A baby shower host said the venue provided tables and chairs outdoors.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Tables and chairs were provided outside.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-16"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una persona dijo que el área de afuera ya estaba decorada. Otra contó que agregó sus propios detalles en los dos eventos que hizo ahí.",
+   "answer_en": "One renter liked the decor already in the outdoor area. Another added their own decorations for both events they held there.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "We added some personal touches to both events.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-27"
+    },
+    {
+     "text": "The outdoor area was especially stunning, with tasteful decor and comfortable furniture",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-05-13"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, hay cocina y tiene una mesa para poner la comida. Una persona contó que el microondas no calentaba y que el triturador del fregadero fallaba.",
+   "answer_en": "The venue has a kitchen with a table for setting out food. One renter said the microwave didn’t heat their food and the garbage disposal wasn’t working properly.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The kitchen had a table that worked well for setting out food.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-05-13"
+    },
+    {
+     "text": "the microwave appeared to be working but didn’t heat the food, and the garbage disposal wasn’t functioning properly.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-05-13"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una persona contó que, seis días después de su evento, el encargado intentó agregar varios cargos que no habían hablado antes.",
+   "answer_en": "One renter said the host tried to add several charges they hadn’t discussed, six days after the event.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Six days after our event, the host attempted to add multiple additional charges that were never discussed beforehand",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-06-02"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "A una persona la dejaron entrar solo 10 minutos antes de que empezara su renta. Otra dijo que le habían ofrecido una hora extra sin costo para limpiar.",
+   "answer_en": "One renter got just 10 minutes to set up before their booking started. Another said the host promised them an extra hour for cleanup at no charge.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "we were only allowed in 10 minutes before our rental started.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-05-13"
+    },
+    {
+     "text": "they’d give us an extra hour for cleanup at no cost",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-06-02"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, hay un área al aire libre. Una persona hizo ahí un baby shower y otra destacó la decoración y los muebles de afuera.",
+   "answer_en": "Yes, there’s an outdoor area. One guest used it for a baby shower, and another liked the outdoor decor and comfortable furniture.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Helped host an outdoor garden themed baby shower.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-16"
+    },
+    {
+     "text": "The outdoor area was especially stunning, with tasteful decor and comfortable furniture",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-05-13"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varias personas dijeron que los encargados fueron atentos, contestaron sus preguntas y les echaron la mano. Una persona describió al encargado como arrogante y contó que tuvo una disputa por cargos extra.",
+   "answer_en": "Several reviewers found the hosts and staff responsive and accommodating, with one saying the owner even helped move furniture. One renter called the host arrogant and described a dispute over extra charges.",
+   "stance": "mixto",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "Owner was available and friendly, answered all questions and helped move furniture as needed.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-16"
+    },
+    {
+     "text": "yet those circumstances were ignored when the charges were disputed.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-06-02"
+    }
+   ]
+  }
+ ]
+}

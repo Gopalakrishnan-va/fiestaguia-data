@@ -1,0 +1,280 @@
+{
+ "slug": "eden-events",
+ "hub": "salones-de-fiestas",
+ "name": "Eden Events",
+ "category": "Recinto para eventos",
+ "address": "5802 Holly St, Houston, TX 77074",
+ "phone": "+1832-834-5188",
+ "website": "http://www.edeneventshouston.com/",
+ "rating": 4.7,
+ "reviews": 174,
+ "lat": 29.6923328,
+ "lng": -95.49475299999999,
+ "place_id": "ChIJ31U69RPCQIYRfXW3N8qKHok",
+ "n_answers": 13,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una persona dice que hay mucho estacionamiento, pero otras batallaron para encontrar dónde dejar el carro o dijeron que no había. En una fiesta les indicaron dónde estacionarse. Las reseñas no dicen si es gratis.",
+   "answer_en": "Parking experiences were mixed. One guest found plenty of parking, while others reported limited or no parking. One guest was directed to a spot, and nobody said whether parking was free.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Nada Recomendable no estacionamiento mal servicio en todo",
+     "lang": "es",
+     "rating": 1,
+     "date": "2023-06-23"
+    },
+    {
+     "text": "It has lots of parking.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-01-11"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una pareja cuenta que subió su lista de 100 a 150 invitados y tuvo problemas para que le pusieran las 150 sillas. Otra reseña habla de cientos de personas en su evento, pero ninguna da el cupo máximo.",
+   "answer_en": "One wedding party raised its head count from 100 to 150 and had trouble getting enough chairs set out. Another reviewer described hundreds of people at their event, but no review gives an official capacity.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "our head count was 100 initially and we increased it to 150",
+     "lang": "en",
+     "rating": 2,
+     "date": "2022-05-27"
+    },
+    {
+     "text": "One tiny bar for 100's of people.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2022-03-15"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Varias personas dicen que los baños estaban limpios y dos reseñas los describen como amplios. Las reseñas no dicen cuántos hay ni si alcanzan cuando se llena el salón.",
+   "answer_en": "Guests describe the restrooms as clean and roomy. The reviews don’t give a restroom count or say how well they handle a full house.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "la limpieza ni sw diga desde la cocina hasta los baños y muy amplios",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-05-14"
+    },
+    {
+     "text": "Clean bathrooms. Well lit. Friendly staff",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-01-05"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Dos personas mencionan guardias en sus visitas y otra dice que su paquete de quinceañera incluía un oficial de seguridad. Las reseñas no dicen si la zona es segura.",
+   "answer_en": "Guests reported seeing security guards, and one quinceañera package included a courtesy officer. The reviews don’t say how safe the surrounding area is.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "event coodrinator, courtesy officer and cleaning staff",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-03-21"
+    },
+    {
+     "text": "gaurd was curtious and helpful!!!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-09-07"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "El paquete de quinceañera que describe una clienta incluía comida, DJ, meseros y pastel, además de decoración, servicio de barra, foto y video. Ella cambió la limusina por 4 meseros más para servir la cena en las mesas.",
+   "answer_en": "One quinceañera package covered catering, a DJ, servers, and cake, along with décor, bar service, photography, and video. The customer swapped the limo for four extra servers so they could have a sit-down dinner.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "DJ, uplighting system, full wall projects, bar access (1 bartender /100 guests, garnishes and mixers), servers, catering, cake, fruit table",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-03-21"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Sí, una clienta dice que su paquete de quinceañera incluía mesas, sillas y mantelería. También venían mesas para los regalos y el pastel.",
+   "answer_en": "The quinceañera package one customer booked came with tables, chairs, and linens. It also included separate tables for gifts and cake.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "everything, tables, chairs, linens, quince table, flowerwall or red carpet, centerpieces, table settings",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-03-21"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una clienta dice que su paquete traía centros de mesa y un muro de flores o alfombra roja. Ella diseñó su propia proyección, y otra familia cuenta que la decoración quedó justo como la quería.",
+   "answer_en": "One quinceañera package included centerpieces and a choice of a flower wall or red carpet. A customer designed her own projection, but the reviews don’t say whether you can bring your own decorations.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "la decoración justo como lo queríamos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-05-07"
+    },
+    {
+     "text": "quince table, flowerwall or red carpet, centerpieces, table settings",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-03-21"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, una mamá que festejó ahí los quince de su hija menciona que la cocina estaba limpia.",
+   "answer_en": "Yes. A mom who held her daughter’s quinceañera there mentioned that the kitchen was clean.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "la limpieza ni sw diga desde la cocina hasta los baños",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-05-14"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una pareja que se casó ahí en 2019 dice que, al acercarse la boda, les querían cobrar más cosas. Cuenta que hubo confusión sobre lo acordado al subir de 100 a 150 invitados y no dice cuánto más les querían cobrar.",
+   "answer_en": "A couple who got married there in 2019 said the venue tried to charge them for more items as the wedding got closer. They described a dispute over the agreement after raising the guest count from 100 to 150 and didn’t give a dollar amount.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "as we got closer to the big day she kept wanting to charge me for more things",
+     "lang": "en",
+     "rating": 2,
+     "date": "2022-05-27"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Sí, una clienta dice que su paquete de quinceañera incluía DJ y que el salón tenía bocinas a las que se conectaba directamente.",
+   "answer_en": "One quinceañera package came with a DJ, and the venue had its own speaker system that the DJ could plug into.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The DJ just hooks up to their speaker system and that's it.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-03-21"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, una clienta dice que su paquete de quinceañera incluía acceso a un patio al aire libre.",
+   "answer_en": "Yes. A customer who booked a quinceañera package said it included outdoor patio space.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "outdoor patio space, event coodrinator, courtesy officer and cleaning staff",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-03-21"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchas familias dicen que el personal fue atento y que sus coordinadores estuvieron al pendiente durante la fiesta. Otras cuentan que seguían acomodando y limpiando al empezar el evento o que su coordinadora no estuvo el día de la boda. Una clienta cambió la limusina por 4 meseros más para servir la cena en las mesas.",
+   "answer_en": "Many guests found the staff friendly and attentive, though a few reported service or coordination problems. One quinceañera package listed one bartender per 100 guests, and the family swapped the limo for four more servers for a seated dinner.",
+   "stance": "mixto",
+   "mentions": 38,
+   "quotes": [
+    {
+     "text": "Me sentí muy apoyada de mi contacto principal que fué la señorita Jesenia.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-10-05"
+    },
+    {
+     "text": "we actually swapped out limo for 4 additional servers so we could have a sit down dinner instead of buffet style",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-03-21"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Dos personas que hicieron su boda ahí dicen que el salón o sus paquetes tenían buen precio. Ninguna dice cuánto pagó.",
+   "answer_en": "Two wedding customers described the venue or its packages as affordable. Neither gave a dollar amount.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "their package prices incredibly reasonable",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-03"
+    },
+    {
+     "text": "It is a very affordable place and gorgeous place.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-01-11"
+    }
+   ]
+  }
+ ]
+}

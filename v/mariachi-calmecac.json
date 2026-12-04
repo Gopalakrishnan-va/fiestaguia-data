@@ -1,0 +1,148 @@
+{
+ "slug": "mariachi-calmecac",
+ "hub": "mariachis",
+ "name": "Mariachi Calmecac",
+ "category": "Banda de música",
+ "address": null,
+ "phone": "+1281-272-1546",
+ "website": null,
+ "rating": 4.8,
+ "reviews": 222,
+ "lat": 30.145874199999998,
+ "lng": -95.365743,
+ "place_id": "ChIJQw2v_i_IQIYRuH6vlbUQmpI",
+ "n_answers": 7,
+ "answers": [
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Un cliente cuenta que le contestaron rápido.",
+   "answer_en": "One customer said the group got back to them quickly.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Exceptional service, reliable and quick response!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Un cliente dice que son de confianza y otro cuenta que sí fueron a tocar para el cumpleaños de su mamá, aunque fue de último momento.",
+   "answer_en": "One reviewer called them reliable, and another said they came through for a last-minute birthday.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Exceptional service, reliable and quick response!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-13"
+    },
+    {
+     "text": "It was my mom's birthday and it was kinda last minute and they came through.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Han tocado en cumpleaños, bodas, una quinceañera, una fiesta de jubilación y la inauguración de Cochinita.",
+   "answer_en": "Reviewers have heard them play at weddings, birthdays, a quinceañera, a retirement party, and Cochinita’s grand opening.",
+   "stance": "dato",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "fue un cumpleańos de mi esposa.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-14"
+    },
+    {
+     "text": "These people did amazing at my friends quince,",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí. Un cliente cuenta que tocaron las canciones que les pidió y hasta se aprendieron las que no se sabían.",
+   "answer_en": "Yes. One reviewer said the group took requests and even learned songs they didn’t already know.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Took requests, learned them if they didn’t know them and they sounds beautiful.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-18"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Sí. Un cliente cuenta que los contrató casi de último momento para el cumpleaños de su mamá y sí fueron a tocar.",
+   "answer_en": "They came through for one customer who booked them at the last minute for their mom’s birthday.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "It was my mom's birthday and it was kinda last minute and they came through.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "viajan",
+   "q_es": "¿Viajan fuera de Houston?",
+   "q_en": "Do they travel outside Houston?",
+   "answer_es": "Sí. Una persona cuenta que viajaron desde Houston hasta Lake Charles para tocar en la boda de su familiar.",
+   "answer_en": "Yes. One reviewer said they made the trip from Houston to Lake Charles for a wedding.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They traveled all the way from Houston to my cousin’s wedding in Lake Charles and were so great!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-07"
+    }
+   ]
+  },
+  {
+   "id": "musicos",
+   "q_es": "¿Cuántos músicos vienen?",
+   "q_en": "How many musicians come?",
+   "answer_es": "En una fiesta de jubilación, el cliente menciona por nombre a cuatro músicos que tocaron: Pablo, Aileen, Chabelo y Héctor.",
+   "answer_en": "One customer named four musicians who played at their retirement party: Pablo, Aileen, Chabelo, and Héctor.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Pablo, Aileen, Chabelo, and Héctor did an amazing job playing for our retirement party!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-03"
+    }
+   ]
+  }
+ ]
+}

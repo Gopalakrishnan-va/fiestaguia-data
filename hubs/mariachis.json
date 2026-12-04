@@ -1,0 +1,940 @@
+{
+ "slug": "mariachis",
+ "title_es": "Mariachis en Houston",
+ "title_en": "Mariachis in Houston",
+ "n_vendors": 25,
+ "quick_answers": [
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "vendors_answered": 24,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 24
+   },
+   "examples": [
+    {
+     "slug": "avalon-music",
+     "name": "Avalon Music",
+     "answer_es": "Los clientes los han contratado para bodas, desde la ceremonia en iglesia hasta la cena de la recepción, y para eventos de empresas. También cuentan que DJ London puso la música en un aniversario de 50 años de casados.",
+     "answer_en": "Reviewers booked Avalon for wedding ceremonies and receptions, including a Catholic church wedding, and for company events. One family hired DJ London for their parents’ 50th anniversary party."
+    },
+    {
+     "slug": "mariachi-mi-mexico-en-houston",
+     "name": "Mariachi Mi Mexico en Houston",
+     "answer_es": "Han tocado en cumpleaños, bodas y recepciones, velorios y funerales. También los contrataron para Nochebuena y el Día del Padre.",
+     "answer_en": "People have hired them for birthdays, weddings and receptions, viewings, and funeral services. They’ve also played at family gatherings on Christmas Eve and Father’s Day."
+    },
+    {
+     "slug": "mariachi-mensajeros-de-mi-tierra-mariachi-en-houston-hired-m",
+     "name": "Mariachi Mensajeros de Mi Tierra,Mariachi en Houston, Hired Mariachi Band,Mariachi para Evento,Mariachi in Houston Tx",
+     "answer_es": "Los han contratado para cumpleaños, una recepción de boda, un aniversario de bodas de 50 años, una pedida de mano y una celebración de vida. También han tocado en fiestas privadas y en una serenata sorpresa.",
+     "answer_en": "Customers have booked them for birthday parties, a wedding reception, a 50th wedding anniversary, a proposal, and a celebration of life. They've also played private parties and a surprise serenade."
+    }
+   ]
+  },
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "vendors_answered": 23,
+   "stance": {
+    "si": 15,
+    "no": 4,
+    "mixto": 4,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "mariachi-juarez-de-houston",
+     "name": "Mariachi Juarez de Houston",
+     "answer_es": "Varios clientes dicen que llegaron a tiempo. Otros reportan retrasos de 1 hora y 15 minutos a más de 3 horas, y algunos dicen que el grupo contratado nunca llegó.",
+     "answer_en": "Several customers say the band was right on time. Others waited anywhere from 1 hour and 15 minutes to over 3 hours, and some say the band they booked never showed up."
+    },
+    {
+     "slug": "mariachi-juchitlan-jalisco",
+     "name": "Mariachi Juchitlan Jalisco",
+     "answer_es": "Varios clientes dicen que llegaron a tiempo. En una fiesta de graduación avisaron con una hora de anticipación que iban a llegar tarde, y otros clientes cuentan que nunca llegaron.",
+     "answer_en": "Plenty of reviewers say the band showed up on time. One says they called an hour ahead to warn they were running late, and others say the band never showed."
+    },
+    {
+     "slug": "mariachi-mensajeros-de-mi-tierra-mariachi-en-houston-hired-m",
+     "name": "Mariachi Mensajeros de Mi Tierra,Mariachi en Houston, Hired Mariachi Band,Mariachi para Evento,Mariachi in Houston Tx",
+     "answer_es": "Sí, los clientes cuentan que llegaron a tiempo. Para una serenata sorpresa, hasta llegaron temprano.",
+     "answer_en": "Yes, reviewers say the band showed up on time. They even got there early for a surprise serenade."
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "vendors_answered": 18,
+   "stance": {
+    "si": 7,
+    "no": 8,
+    "mixto": 3,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "mariachi-tradicion-de-jalisco",
+     "name": "Mariachi Tradición de Jalisco",
+     "answer_es": "Depende de cómo los contactes y de a quién le preguntes. Un cliente dice que le contestaron rápido por correo, pero otros cuentan que no les contestaron las llamadas o los mensajes.",
+     "answer_en": "One customer got quick replies by email, and others said the group was easy to reach. Some callers never heard back, and one reviewer said their texts went unanswered too."
+    },
+    {
+     "slug": "avalon-music",
+     "name": "Avalon Music",
+     "answer_es": "Sí, varios clientes dicen que Ángela contesta rápido y que es fácil ponerse de acuerdo con ella.",
+     "answer_en": "Yes. A wedding coordinator says Angela is quick to reply, and clients who booked her for weddings and company events also describe her as responsive."
+    },
+    {
+     "slug": "mariachi-juchitlan-jalisco",
+     "name": "Mariachi Juchitlan Jalisco",
+     "answer_es": "Hay clientes que batallaron para que les contestaran. Una persona dice que no le tomaron las llamadas y que tardaron mucho en responderle los mensajes.",
+     "answer_en": "Reviewers describe trouble getting a reply. One says their calls went unanswered and it took a long time to get a text back."
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "vendors_answered": 18,
+   "stance": {
+    "si": 3,
+    "no": 5,
+    "mixto": 10,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "mariachi-juarez-de-houston",
+     "name": "Mariachi Juarez de Houston",
+     "answer_es": "Un cliente cuenta que el grupo cumplió con todo lo acordado y hasta hizo más. Otros dicen que les mandaron otro mariachi, que el grupo no llegó o que faltaron los detalles incluidos en el paquete.",
+     "answer_en": "One reviewer says they did everything they were supposed to and more. Others report that the booked band never showed up, a different group was sent, or items promised in the package were missing."
+    },
+    {
+     "slug": "mariachi-los-galleros",
+     "name": "Mariachi los galleros",
+     "answer_es": "Hay clientes que dicen que sí llegaron a la hora acordada, pero otros cuentan que no se presentaron, que mandaron a otro mariachi o que llegaron fuera del horario previsto. En dos bodas avisaron que cancelaban: en una con dos semanas de anticipación y en la otra con dos días.",
+     "answer_en": "Some customers said the band showed up on time. Others reported no-shows, a substitute band, arrivals outside the expected time, and two wedding cancellations, one two weeks out and the other two days before the wedding."
+    },
+    {
+     "slug": "mariachi-juchitlan-jalisco",
+     "name": "Mariachi Juchitlan Jalisco",
+     "answer_es": "Hay clientes que dicen que sí cumplieron, incluso en una fiesta a la que llegaron tarde después de avisar. Otros reportan que nunca llegaron o que cancelaron con 1 o 2 horas de aviso.",
+     "answer_en": "Experiences vary. One customer says the band called about a delay and still made it, while others report no-shows or cancellations one or two hours before the scheduled performance."
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "vendors_answered": 18,
+   "stance": {
+    "si": 15,
+    "no": 1,
+    "mixto": 2,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "mariachi-mi-mexico-en-houston",
+     "name": "Mariachi Mi Mexico en Houston",
+     "answer_es": "Sí, han tocado canciones que les piden los invitados. Una persona les mandó su lista por mensaje y tocaron todas, y en un velorio volvieron a tocar una canción a petición de la familia.",
+     "answer_en": "Customers say they take requests. One person texted a list and heard every song on it, and a family at a viewing asked them to play a favorite song again and they did."
+    },
+    {
+     "slug": "mariachi-juarez-de-houston",
+     "name": "Mariachi Juarez de Houston",
+     "answer_es": "Una persona cuenta que pudo elegir sus canciones favoritas. Otra dice que empezaron una canción que pidió y se pasaron a otra, y hay clientes que dicen que el grupo de reemplazo no se sabía varias de las que pidieron.",
+     "answer_en": "One customer got to pick their favorite songs. Another says the band switched partway through a song they chose, and some reviewers say the fill-in musicians didn’t know the songs people requested."
+    },
+    {
+     "slug": "avalon-music",
+     "name": "Avalon Music",
+     "answer_es": "Sí. Hay clientes que dicen que tocaron todas las canciones que les pidieron. A una persona hasta le ayudaron a encontrar a alguien que hiciera un arreglo para cuarteto de una canción que no tenían en su repertorio.",
+     "answer_en": "Yes. One couple says the quartet played every song they asked for. Another reviewer says Avalon helped find someone to arrange a song the quartet didn’t usually play."
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "vendors_answered": 11,
+   "stance": {
+    "si": 9,
+    "no": 0,
+    "mixto": 0,
+    "dato": 2
+   },
+   "examples": [
+    {
+     "slug": "mariachi-mi-mexico-en-houston",
+     "name": "Mariachi Mi Mexico en Houston",
+     "answer_es": "Sí, los han contratado para darle una sorpresa de cumpleaños a una mamá y para sorprender a toda la familia en Nochebuena.",
+     "answer_en": "Yes. One family brought them in to surprise their mom on her birthday, and another booked them as a Christmas Eve surprise."
+    },
+    {
+     "slug": "mariachi-tequila-y-son",
+     "name": "Mariachi Tequila y Son",
+     "answer_es": "Sí, una persona cuenta que sorprendieron a su mamá en su cumpleaños tocándole sus canciones favoritas. Otro cliente dice que le dieron una serenata a la persona que cumplía años.",
+     "answer_en": "One reviewer surprised their mom on her birthday with the mariachi playing her favorite songs. Another says the group serenaded the birthday guest."
+    },
+    {
+     "slug": "mariachi-juchitlan-jalisco",
+     "name": "Mariachi Juchitlan Jalisco",
+     "answer_es": "Dos clientes cuentan que el mariachi fue parte de una sorpresa. Una persona los contrató como regalo para su mamá y otra dice que le cantaron sus canciones favoritas en su cumpleaños.",
+     "answer_en": "Two reviewers mention surprise performances. One booked the band as a gift for her mom, and the other got to hear their favorite songs as a birthday surprise."
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "vendors_answered": 10,
+   "stance": {
+    "si": 10,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "mariachi-tradicion-de-jalisco",
+     "name": "Mariachi Tradición de Jalisco",
+     "answer_es": "Sí, varios clientes lograron contratarlos con poco aviso. En un cumpleaños hasta entraron al quite cuando otro mariachi no llegó.",
+     "answer_en": "Several reviewers booked them on short notice. They even stepped in for a 60th birthday party after another mariachi group didn’t show."
+    },
+    {
+     "slug": "mariachi-mi-mexico-en-houston",
+     "name": "Mariachi Mi Mexico en Houston",
+     "answer_es": "Sí, dos parejas los contrataron para su boda con poco aviso. Otra persona los contactó apenas una hora antes y llegaron a tiempo para la sorpresa.",
+     "answer_en": "They’ve taken short-notice wedding bookings, including one after another mariachi canceled. One customer reached out just an hour before a surprise, and the group still made it in time."
+    },
+    {
+     "slug": "mariachi-mensajeros-de-mi-tierra-mariachi-en-houston-hired-m",
+     "name": "Mariachi Mensajeros de Mi Tierra,Mariachi en Houston, Hired Mariachi Band,Mariachi para Evento,Mariachi in Houston Tx",
+     "answer_es": "Sí, los han contratado con poco aviso. Una persona reservó una serenata de cumpleaños en menos de 24 horas.",
+     "answer_en": "Yes, customers have booked them on short notice. One reviewer booked a birthday serenade less than 24 hours after reaching out."
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "vendors_answered": 10,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 10
+   },
+   "examples": [
+    {
+     "slug": "mariachi-tradicion-de-jalisco",
+     "name": "Mariachi Tradición de Jalisco",
+     "answer_es": "Varios clientes dicen que el precio les pareció razonable y que hay opciones según el tipo de presentación. Las reseñas no dan una cantidad en dólares.",
+     "answer_en": "Reviewers describe the rates as fair and say the group offers flexible pricing. None of them gives a dollar amount."
+    },
+    {
+     "slug": "mariachi-juchitlan-jalisco",
+     "name": "Mariachi Juchitlan Jalisco",
+     "answer_es": "Varios clientes dicen que el precio fue razonable, aunque las reseñas no dan una tarifa exacta. Una persona cuenta que le pidieron casi lo mismo por 30 minutos que por la hora completa.",
+     "answer_en": "Several customers describe the band as affordable, but the reviews don't give an exact rate. One customer says they were asked to pay nearly the full-hour price for a 30-minute set."
+    },
+    {
+     "slug": "mariachi-tequila-y-son",
+     "name": "Mariachi Tequila y Son",
+     "answer_es": "Nadie dice cuánto pagó. Un cliente dice que el precio le pareció razonable y otro comenta que casi todos los grupos que comparó cobraban lo mismo.",
+     "answer_en": "Nobody gives a dollar amount. One reviewer calls the rates reasonable, and another says most of the groups they checked charged about the same."
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "vendors_answered": 9,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 9
+   },
+   "examples": [
+    {
+     "slug": "mariachi-mi-mexico-en-houston",
+     "name": "Mariachi Mi Mexico en Houston",
+     "answer_es": "Sí han pedido depósito. Una persona lo pagó por PayPal y liquidó en efectivo, y otra dice que no se lo devolvieron cuando el grupo ya estaba ocupado para la fecha contratada.",
+     "answer_en": "Two customers mention paying a deposit. One paid it through PayPal and settled the balance in cash, while the other says they never got their deposit back after finding out the group was booked that day."
+    },
+    {
+     "slug": "mariachi-mensajeros-de-mi-tierra-mariachi-en-houston-hired-m",
+     "name": "Mariachi Mensajeros de Mi Tierra,Mariachi en Houston, Hired Mariachi Band,Mariachi para Evento,Mariachi in Houston Tx",
+     "answer_es": "Para una boda, el grupo aceptó un depósito por adelantado y recibió el resto el día del evento. Las reseñas no dicen si regresan el depósito cuando cancelas.",
+     "answer_en": "One wedding customer paid a deposit up front and the balance on the day of the event. The reviews don't say whether the deposit is refundable if you cancel."
+    },
+    {
+     "slug": "mariachi-guadalupano-juvenil",
+     "name": "Mariachi Guadalupano Juvenil",
+     "answer_es": "Un cliente dio un anticipo y canceló 23 días antes del evento. Quiso dejarlo para otra fecha, pero le dijeron que había perdido el depósito.",
+     "answer_en": "One customer who paid a deposit canceled 23 days before the event. They asked to put it toward a future booking and were told the deposit was forfeited."
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "vendors_answered": 9,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 9
+   },
+   "examples": [
+    {
+     "slug": "mariachi-juchitlan-jalisco",
+     "name": "Mariachi Juchitlan Jalisco",
+     "answer_es": "Una clienta contrató una hora para una quinceañera y terminó aceptando 30 minutos. Otra persona dice que le extendieron la presentación, y una más comenta que se tomaban un descanso después de cada hora.",
+     "answer_en": "One reviewer booked an hour and ended up with a 30-minute set. Another says the band agreed to play longer, and a third reports that they took breaks after each hour."
+    },
+    {
+     "slug": "avalon-music",
+     "name": "Avalon Music",
+     "answer_es": "Una pareja contrató al cuarteto para la entrada de la ceremonia y la primera parte de la recepción. Otra familia tuvo música en vivo durante la cena.",
+     "answer_en": "One couple booked a quartet for the processional and the start of the reception. Another reviewer had live musicians play during dinner."
+    },
+    {
+     "slug": "mariachi-tequila-y-son",
+     "name": "Mariachi Tequila y Son",
+     "answer_es": "Dos reseñas mencionan una hora. Un cliente cuenta que tocaron durante una hora y otro dice que eso fue lo que acordó con el grupo.",
+     "answer_en": "One reviewer says the group played for an hour. Another says they agreed to a one-hour booking."
+    }
+   ]
+  },
+  {
+   "id": "viajan",
+   "q_es": "¿Viajan fuera de Houston?",
+   "q_en": "Do they travel outside Houston?",
+   "vendors_answered": 7,
+   "stance": {
+    "si": 7,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "mariachi-calmecac",
+     "name": "Mariachi Calmecac",
+     "answer_es": "Sí. Una persona cuenta que viajaron desde Houston hasta Lake Charles para tocar en la boda de su familiar.",
+     "answer_en": "Yes. One reviewer said they made the trip from Houston to Lake Charles for a wedding."
+    },
+    {
+     "slug": "mariachi-mensajeros-de-mi-tierra-mariachi-en-houston-hired-m",
+     "name": "Mariachi Mensajeros de Mi Tierra,Mariachi en Houston, Hired Mariachi Band,Mariachi para Evento,Mariachi in Houston Tx",
+     "answer_es": "Han tocado en Friendswood, Texas, para un cumpleaños de 70 años.",
+     "answer_en": "They played at a 70th birthday party in Friendswood, Texas."
+    },
+    {
+     "slug": "mariachi-mi-mexico-en-houston",
+     "name": "Mariachi Mi Mexico en Houston",
+     "answer_es": "Sí, tocaron en una boda en la península de Bolívar, a 90 minutos de Houston según la reseña.",
+     "answer_en": "Yes. One couple hired them for a wedding on the Bolivar Peninsula, about 90 minutes outside Houston."
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Qué traje o vestuario usan?",
+   "q_en": "What do they wear?",
+   "vendors_answered": 7,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 7
+   },
+   "examples": [
+    {
+     "slug": "mariachi-los-galleros",
+     "name": "Mariachi los galleros",
+     "answer_es": "Varios clientes dicen que iban muy bien vestidos. Les gustó el vestuario, aunque no describen cómo era.",
+     "answer_en": "Several reviewers liked how the musicians were dressed. One praised their costumes, and none described the outfits in detail."
+    },
+    {
+     "slug": "mariachi-mi-mexico-en-houston",
+     "name": "Mariachi Mi Mexico en Houston",
+     "answer_es": "Se presentan con traje de mariachi. Dos personas destacaron que el vestuario se veía auténtico.",
+     "answer_en": "They wear traditional mariachi outfits. A couple of customers singled out how authentic the outfits looked."
+    },
+    {
+     "slug": "mariachi-juarez-de-houston",
+     "name": "Mariachi Juarez de Houston",
+     "answer_es": "Varios clientes dicen que los músicos llegaron bien vestidos y se veían profesionales. A una persona le dieron a escoger el color del moño.",
+     "answer_en": "Reviewers say the musicians looked sharp, and one customer got to choose the color of their bow ties."
+    }
+   ]
+  },
+  {
+   "id": "ingles",
+   "q_es": "¿Pueden cantar en inglés o tocar música que no sea mariachi?",
+   "q_en": "Can they sing in English or play non-mariachi music?",
+   "vendors_answered": 5,
+   "stance": {
+    "si": 5,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "avalon-music",
+     "name": "Avalon Music",
+     "answer_es": "Sí tienen opciones aparte del mariachi. Los clientes mencionan DJ, grupos de cuerdas, arpa y dúos de guitarra acústica.",
+     "answer_en": "Yes, reviewers describe several other music options, including a DJ, string ensembles, a harpist, and acoustic guitar duos."
+    },
+    {
+     "slug": "gulf-coast-entertainment",
+     "name": "Gulf Coast Entertainment",
+     "answer_es": "Sí ofrecen música de otros géneros. Los clientes mencionan un coro góspel, una banda de metales y grupos que tocaron de varios estilos.",
+     "answer_en": "Yes, they book acts that play other styles of music. Customers mention a gospel choir, a brass band, and bands that played a mix of genres."
+    },
+    {
+     "slug": "mariachi-mi-mexico-en-houston",
+     "name": "Mariachi Mi Mexico en Houston",
+     "answer_es": "Sí tocan música de otros géneros. En una boda tocaron una canción de Guns N’ Roses en versión mariachi, y otra persona dice que aceptan cantar canciones de otros estilos.",
+     "answer_en": "They’ll play songs outside the usual mariachi repertoire. One wedding crowd even got to hear their take on a Guns N’ Roses song."
+    }
+   ]
+  },
+  {
+   "id": "musicos",
+   "q_es": "¿Cuántos músicos vienen?",
+   "q_en": "How many musicians come?",
+   "vendors_answered": 4,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 4
+   },
+   "examples": [
+    {
+     "slug": "avalon-music",
+     "name": "Avalon Music",
+     "answer_es": "Depende de lo que contrates. Las reseñas mencionan desde una sola arpista hasta bandas de 10 músicos, con opciones como dúos de guitarra, tríos y cuartetos de cuerdas, y un cuarteto con dos cantantes.",
+     "answer_en": "It depends on the group you book. Reviewers mention a solo harpist, guitar duos, string trios and quartets, a quartet with two singers, and bands as large as 10 players."
+    },
+    {
+     "slug": "mariachi-calmecac",
+     "name": "Mariachi Calmecac",
+     "answer_es": "En una fiesta de jubilación, el cliente menciona por nombre a cuatro músicos que tocaron: Pablo, Aileen, Chabelo y Héctor.",
+     "answer_en": "One customer named four musicians who played at their retirement party: Pablo, Aileen, Chabelo, and Héctor."
+    },
+    {
+     "slug": "mariachi-los-galleros",
+     "name": "Mariachi los galleros",
+     "answer_es": "En un evento llegaron cuatro músicos, según la persona que los contrató.",
+     "answer_en": "One customer said four musicians showed up for their booking."
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Llevan sonido y micrófono?",
+   "q_en": "Do they bring a sound system and mic?",
+   "vendors_answered": 3,
+   "stance": {
+    "si": 1,
+    "no": 1,
+    "mixto": 0,
+    "dato": 1
+   },
+   "examples": [
+    {
+     "slug": "mariachi-mi-mexico-en-houston",
+     "name": "Mariachi Mi Mexico en Houston",
+     "answer_es": "En una reunión de Nochebuena no llevaron micrófono. En una boda, la clienta dice que no se escuchaba la música porque faltó una bocina.",
+     "answer_en": "One Christmas Eve customer says no microphone was provided. A wedding customer says guests couldn’t hear the music because there was no speaker."
+    },
+    {
+     "slug": "mariachi-fiesta-en-jalisco-con-acordeon",
+     "name": "Mariachi Fiesta En Jalisco Con Acordeon",
+     "answer_es": "Sí, un cliente cuenta que llevaron su propio equipo de sonido y que la música se escuchó mejor.",
+     "answer_en": "One customer said the group brought its own sound system, which made the music sound even better."
+    },
+    {
+     "slug": "mariachi-juarez-de-houston",
+     "name": "Mariachi Juarez de Houston",
+     "answer_es": "Una reseña dice que el mariachi de reemplazo llevó una bocina. No se menciona un micrófono ni qué equipo lleva el grupo contratado.",
+     "answer_en": "One reviewer says the fill-in band brought a speaker. The reviews don’t specify whether Mariachi Juarez brings its own sound equipment or a microphone."
+    }
+   ]
+  }
+ ],
+ "vendors": [
+  {
+   "slug": "mariachi-mi-mexico-en-houston",
+   "hub": "mariachis",
+   "name": "Mariachi Mi Mexico en Houston",
+   "address": "12242 W Village Dr, Houston, TX 77039",
+   "phone": "+1832-324-5559",
+   "rating": 4.4,
+   "reviews": 62,
+   "n_answers": 13,
+   "highlights_es": [
+    "Sí, varias personas cuentan que llegaron a tiempo. Para un cumpleaños que empezaba a las 8 p. m., llegaron justo a la hora acordada.",
+    "Una persona dice que se comunicaron rápido para apartar la fecha. Otra cuenta que dejaron de contestarle después de un problema con su reservación."
+   ],
+   "highlights_en": [
+    "Several customers say they showed up on time, including for a surprise birthday scheduled for 8 p.m.",
+    "One customer says they were quick to communicate when setting a date. Another says they stopped responding after a booking issue."
+   ]
+  },
+  {
+   "slug": "mariachi-juchitlan-jalisco",
+   "hub": "mariachis",
+   "name": "Mariachi Juchitlan Jalisco",
+   "address": "9735 Cargill St, Houston, TX 77029",
+   "phone": "+1832-272-9893",
+   "rating": 4.4,
+   "reviews": 52,
+   "n_answers": 11,
+   "highlights_es": [
+    "Varios clientes dicen que llegaron a tiempo. En una fiesta de graduación avisaron con una hora de anticipación que iban a llegar tarde, y otros clientes cuentan que nunca llegaron.",
+    "Hay clientes que batallaron para que les contestaran. Una persona dice que no le tomaron las llamadas y que tardaron mucho en responderle los mensajes."
+   ],
+   "highlights_en": [
+    "Plenty of reviewers say the band showed up on time. One says they called an hour ahead to warn they were running late, and others say the band never showed.",
+    "Reviewers describe trouble getting a reply. One says their calls went unanswered and it took a long time to get a text back."
+   ]
+  },
+  {
+   "slug": "mariachi-tequila-y-son",
+   "hub": "mariachis",
+   "name": "Mariachi Tequila y Son",
+   "address": null,
+   "phone": "+1832-794-5051",
+   "rating": 4.6,
+   "reviews": 40,
+   "n_answers": 11,
+   "highlights_es": [
+    "Varios clientes dicen que llegaron a tiempo, y uno cuenta que hasta llegaron temprano.",
+    "Un cliente dice que hubo buena comunicación. Otro llamó el día de su fiesta para saber qué pasaba y no le regresaron la llamada."
+   ],
+   "highlights_en": [
+    "Several customers say the group showed up on time. One says they even got there early.",
+    "One customer says the group communicated well. Another says they called on the day of the party and never heard back."
+   ]
+  },
+  {
+   "slug": "mariachi-los-peregrinos",
+   "hub": "mariachis",
+   "name": "Mariachi Los Peregrinos",
+   "address": "7617 1/2 Appleton St, Houston, TX 77022",
+   "phone": "+1832-266-3433",
+   "rating": 5,
+   "reviews": 20,
+   "n_answers": 11,
+   "highlights_es": [
+    "Cinco reseñas dicen que llegaron puntuales. Otra describe la llegada como más o menos a tiempo y menciona un pequeño malentendido.",
+    "Una persona les escribió un domingo por la tarde y le contestaron de inmediato."
+   ],
+   "highlights_en": [
+    "Five reviewers say the group showed up on time. One other reviewer gave a less clear account of the timing and mentioned a small miscommunication.",
+    "One customer reached out on a Sunday evening and heard back right away."
+   ]
+  },
+  {
+   "slug": "mariachi-mensajeros-de-mi-tierra-mariachi-en-houston-hired-m",
+   "hub": "mariachis",
+   "name": "Mariachi Mensajeros de Mi Tierra,Mariachi en Houston, Hired Mariachi Band,Mariachi para Evento,Mariachi in Houston Tx",
+   "address": "8411 Bonner Dr, Houston, TX 77017",
+   "phone": "+1832-718-2440",
+   "rating": 5,
+   "reviews": 40,
+   "n_answers": 10,
+   "highlights_es": [
+    "Sí, los clientes cuentan que llegaron a tiempo. Para una serenata sorpresa, hasta llegaron temprano.",
+    "Sí, dos clientes dicen que la comunicación fue rápida."
+   ],
+   "highlights_en": [
+    "Yes, reviewers say the band showed up on time. They even got there early for a surprise serenade.",
+    "Two reviewers say they heard back quickly from the band."
+   ]
+  },
+  {
+   "slug": "mariachi-tradicion-de-jalisco",
+   "hub": "mariachis",
+   "name": "Mariachi Tradición de Jalisco",
+   "address": "8236 Lenore St, Houston, TX 77017",
+   "phone": "+1832-878-5343",
+   "rating": 4.6,
+   "reviews": 34,
+   "n_answers": 10,
+   "highlights_es": [
+    "Sí, varios clientes dicen que llegaron a tiempo. En una boda hasta llegaron con tiempo de sobra.",
+    "Depende de cómo los contactes y de a quién le preguntes. Un cliente dice que le contestaron rápido por correo, pero otros cuentan que no les contestaron las llamadas o los mensajes."
+   ],
+   "highlights_en": [
+    "Customers say the group showed up on time, and one wedding reviewer said they got there early.",
+    "One customer got quick replies by email, and others said the group was easy to reach. Some callers never heard back, and one reviewer said their texts went unanswered too."
+   ]
+  },
+  {
+   "slug": "mariachi-los-galleros",
+   "hub": "mariachis",
+   "name": "Mariachi los galleros",
+   "address": "4400 Boone Rd, Houston, TX 77072",
+   "phone": "+1832-878-5532",
+   "rating": 2.9,
+   "reviews": 28,
+   "n_answers": 10,
+   "highlights_es": [
+    "Dos clientes dicen que llegaron a tiempo. Otro cuenta que llegaron tarde aunque confirmó la hora dos veces, y otro dice que llegaron antes de tiempo.",
+    "Un cliente dice que llamó varias veces y nunca le contestaron. Otro sí logró hablar con ellos después de varias llamadas."
+   ],
+   "highlights_en": [
+    "Two reviewers said the group was on time. One said they showed up late after confirming the time twice, and another said they came early.",
+    "One customer tried calling several times and never got an answer. Another got through after making several calls."
+   ]
+  },
+  {
+   "slug": "mariachi-juarez-de-houston",
+   "hub": "mariachis",
+   "name": "Mariachi Juarez de Houston",
+   "address": null,
+   "phone": "+1346-818-9288",
+   "rating": 4.2,
+   "reviews": 62,
+   "n_answers": 9,
+   "highlights_es": [
+    "Varios clientes dicen que llegaron a tiempo. Otros reportan retrasos de 1 hora y 15 minutos a más de 3 horas, y algunos dicen que el grupo contratado nunca llegó.",
+    "Un cliente cuenta que el grupo cumplió con todo lo acordado y hasta hizo más. Otros dicen que les mandaron otro mariachi, que el grupo no llegó o que faltaron los detalles incluidos en el paquete."
+   ],
+   "highlights_en": [
+    "Several customers say the band was right on time. Others waited anywhere from 1 hour and 15 minutes to over 3 hours, and some say the band they booked never showed up.",
+    "One reviewer says they did everything they were supposed to and more. Others report that the booked band never showed up, a different group was sent, or items promised in the package were missing."
+   ]
+  },
+  {
+   "slug": "mariachi-sonidos-de-guanajuato",
+   "hub": "mariachis",
+   "name": "Mariachi Sonidos De Guanajuato",
+   "address": "7001 Quince St, Houston, TX 77087",
+   "phone": "+1346-389-9304",
+   "rating": 5,
+   "reviews": 40,
+   "n_answers": 8,
+   "highlights_es": [
+    "Sí. Tres clientes cuentan que el mariachi llegó a tiempo.",
+    "Sí. Un cliente que los contrató para un cumpleaños dice que le respondieron rápido."
+   ],
+   "highlights_en": [
+    "Yes. Three reviewers say the band showed up on time.",
+    "Yes. A customer who booked them for a birthday says they got a quick reply."
+   ]
+  },
+  {
+   "slug": "gulf-coast-entertainment",
+   "hub": "mariachis",
+   "name": "Gulf Coast Entertainment",
+   "address": "3201 Allen Pkwy #275, Houston, TX 77019",
+   "phone": "+1713-523-7004",
+   "rating": 5,
+   "reviews": 24,
+   "n_answers": 8,
+   "highlights_es": [
+    "Sí. Una clienta cuenta que todos los músicos de su boda estuvieron a tiempo y que el pianista llegó puntual a la cena de ensayo.",
+    "En una boda, la banda tocó todas las canciones que le pidieron. Otra clienta cuenta que, cuando quiso salirse de un contrato con una banda, Annie la ayudó y le consiguió un reemplazo."
+   ],
+   "highlights_en": [
+    "Yes. One wedding customer said all the musicians were on time, including the pianist for the rehearsal dinner.",
+    "One couple said the band played every song they requested. Another customer said Annie helped them get out of a band contract and lined up a replacement when they asked to switch."
+   ]
+  },
+  {
+   "slug": "avalon-music",
+   "hub": "mariachis",
+   "name": "Avalon Music",
+   "address": "Houston, TX 77008",
+   "phone": "+1832-723-8886",
+   "rating": 5,
+   "reviews": 22,
+   "n_answers": 8,
+   "highlights_es": [
+    "Sí. Dos clientes cuentan que los músicos llegaron a tiempo a sus bodas, y una coordinadora dice que siempre llegan puntuales.",
+    "Sí, varios clientes dicen que Ángela contesta rápido y que es fácil ponerse de acuerdo con ella."
+   ],
+   "highlights_en": [
+    "Yes. Couples say their musicians showed up on time, and a wedding planner says that’s been consistent across her events.",
+    "Yes. A wedding coordinator says Angela is quick to reply, and clients who booked her for weddings and company events also describe her as responsive."
+   ]
+  },
+  {
+   "slug": "mariachi-calmecac",
+   "hub": "mariachis",
+   "name": "Mariachi Calmecac",
+   "address": null,
+   "phone": "+1281-272-1546",
+   "rating": 4.8,
+   "reviews": 222,
+   "n_answers": 7,
+   "highlights_es": [
+    "Un cliente cuenta que le contestaron rápido.",
+    "Un cliente dice que son de confianza y otro cuenta que sí fueron a tocar para el cumpleaños de su mamá, aunque fue de último momento."
+   ],
+   "highlights_en": [
+    "One customer said the group got back to them quickly.",
+    "One reviewer called them reliable, and another said they came through for a last-minute birthday."
+   ]
+  },
+  {
+   "slug": "mariachi-perla-tapatia",
+   "hub": "mariachis",
+   "name": "Mariachi Perla Tapatía",
+   "address": null,
+   "phone": "+1832-483-4004",
+   "rating": 5,
+   "reviews": 113,
+   "n_answers": 6,
+   "highlights_es": [
+    "Sí, cinco reseñas dicen que son puntuales. Una lo cuenta de la serenata sorpresa que organizaron para su mamá.",
+    "Una persona cuenta que José le respondió rápido desde el primer contacto y siguió al pendiente hasta el día del servicio."
+   ],
+   "highlights_en": [
+    "Yes. Five reviewers say the group was on time, including one who booked a surprise serenade.",
+    "One reviewer says José got back to them quickly and kept in touch right up to the funeral."
+   ]
+  },
+  {
+   "slug": "mariachi-fiesta-en-jalisco-con-acordeon",
+   "hub": "mariachis",
+   "name": "Mariachi Fiesta En Jalisco Con Acordeon",
+   "address": null,
+   "phone": "+1832-715-4170",
+   "rating": 4.7,
+   "reviews": 14,
+   "n_answers": 6,
+   "highlights_es": [
+    "Sí, un cliente cuenta que llegaron a tiempo y dieron buen servicio.",
+    "Un cliente dice que llegaron a tiempo. Otro cuenta que el mariachi nunca se presentó."
+   ],
+   "highlights_en": [
+    "One reviewer says the group was on time and gave good service.",
+    "One customer said the group showed up on time, while another reported a no-show."
+   ]
+  },
+  {
+   "slug": "mariachi-alma-ranchera",
+   "hub": "mariachis",
+   "name": "Mariachi Alma Ranchera",
+   "address": "7132 Garden St, Houston, TX 77087",
+   "phone": "+1832-960-4110",
+   "rating": 3.5,
+   "reviews": 11,
+   "n_answers": 6,
+   "highlights_es": [
+    "Dos clientes dicen que llegaron a tiempo. En una quinceañera, llegaron 45 minutos tarde.",
+    "Una persona cuenta que dejaron de contestarle los mensajes cuando no llegaron al cumpleaños de su mamá."
+   ],
+   "highlights_en": [
+    "Two reviewers say the band showed up on time. One parent says they were 45 minutes late to their daughter’s quinceañera.",
+    "One customer says the band stopped replying to their messages after failing to show up for their mom’s birthday."
+   ]
+  },
+  {
+   "slug": "mariachi-jalisciense",
+   "hub": "mariachis",
+   "name": "Mariachi Jalisciense",
+   "address": "7444 Harrisburg Blvd Suite 101, Houston, TX 77011",
+   "phone": "+1281-272-1546",
+   "rating": 5,
+   "reviews": 308,
+   "n_answers": 5,
+   "highlights_es": [
+    "Sí, dos clientes comentan que el mariachi llegó a tiempo.",
+    "Han tocado en cumpleaños, quinceañeras y fiestas sorpresa. Una familia los contrató para festejar juntos el cumpleaños de sus papás y el Día del Padre."
+   ],
+   "highlights_en": [
+    "Yes, two reviewers say the group showed up on time.",
+    "Reviewers booked them for birthday parties, quinceañeras, and a surprise party. One family had them play at a joint birthday and Father’s Day celebration."
+   ]
+  },
+  {
+   "slug": "mariachi-los-hernandez",
+   "hub": "mariachis",
+   "name": "Mariachi Los Hernandez",
+   "address": null,
+   "phone": "+1713-842-2092",
+   "rating": 5,
+   "reviews": 12,
+   "n_answers": 5,
+   "highlights_es": [
+    "Sí, una reseña cuenta que llegaron a tiempo.",
+    "Una persona cuenta que le contestaron rápido."
+   ],
+   "highlights_en": [
+    "One customer says the band showed up on time.",
+    "One customer says they got a quick response."
+   ]
+  },
+  {
+   "slug": "mariachi-son-de-mi-tierra",
+   "hub": "mariachis",
+   "name": "Mariachi Son de Mi Tierra",
+   "address": null,
+   "phone": "+1713-653-3873",
+   "rating": 2.9,
+   "reviews": 9,
+   "n_answers": 5,
+   "highlights_es": [
+    "En dos reseñas cuentan que quedaron en una hora y nunca llegaron. Una familia los esperaba a las 6:30 p. m.",
+    "Una familia dice que el día de la fiesta no contestaron llamadas ni mensajes. Otra cuenta que llamó varias veces y nunca le regresaron la llamada."
+   ],
+   "highlights_en": [
+    "Two reviewers say the group agreed to a time and never showed up. One family was expecting them at 6:30 p.m.",
+    "One reviewer says their calls and texts went unanswered on the day of the party. Another says they called several times and never got a callback."
+   ]
+  },
+  {
+   "slug": "mariachi-guadalupano-juvenil",
+   "hub": "mariachis",
+   "name": "Mariachi Guadalupano Juvenil",
+   "address": null,
+   "phone": "+1713-498-8305",
+   "rating": 2.6,
+   "reviews": 5,
+   "n_answers": 5,
+   "highlights_es": [
+    "Un cliente cuenta que llegaron bastante puntuales.",
+    "Dos clientes dicen que no les contestaron el teléfono. Uno llamó para confirmar y tampoco le regresaron la llamada."
+   ],
+   "highlights_en": [
+    "One reviewer said the group showed up right on time.",
+    "Two reviewers said their calls went unanswered, including one who was trying to confirm a booking."
+   ]
+  },
+  {
+   "slug": "mariachi-diamantes",
+   "hub": "mariachis",
+   "name": "Mariachi Diamantes",
+   "address": null,
+   "phone": "+1832-531-3601",
+   "rating": 4.8,
+   "reviews": 21,
+   "n_answers": 4,
+   "highlights_es": [
+    "Sí. Una persona que los ha contratado para varios eventos familiares cuenta que llegaron muy puntuales.",
+    "Una persona cuenta que confirmó con el grupo el día del evento y que mandaron a otro mariachi en su lugar."
+   ],
+   "highlights_en": [
+    "Yes. One reviewer who’s had them play at several family gatherings says they show up on time.",
+    "One customer says they confirmed with Mariachi Diamantes on the day of the event and a different band showed up to play."
+   ]
+  },
+  {
+   "slug": "mariachi-monarcas-de-mexico",
+   "hub": "mariachis",
+   "name": "Mariachi Monarcas de Mexico",
+   "address": "Trailia 20, 3903 Erby St, Houston, TX 77087",
+   "phone": "+1713-245-6165",
+   "rating": 3.5,
+   "reviews": 13,
+   "n_answers": 4,
+   "highlights_es": [
+    "Una persona cuenta que les llamó cuando no llegaron a su evento y no le contestaron.",
+    "Una persona dice que le cancelaron y otra cuenta que quedaron de ir a su evento y no llegaron."
+   ],
+   "highlights_en": [
+    "One customer says they called when the group didn’t show up for their event and got no answer.",
+    "Two customers reported problems with bookings. One said the group canceled, and the other said they never showed up."
+   ]
+  },
+  {
+   "slug": "mariachi-fiesta-ranchera",
+   "hub": "mariachis",
+   "name": "Mariachi Fiesta Ranchera",
+   "address": "7310, 7310 Sherman St, Houston, TX 77011",
+   "phone": "+1832-388-7848",
+   "rating": 4.2,
+   "reviews": 5,
+   "n_answers": 4,
+   "highlights_es": [
+    "Una clienta los esperaba a las 8:00 p. m. para una serenata y, cuando volvió a marcar a las 8:40 p. m., todavía no llegaban.",
+    "Una clienta dice que, cuando volvió a marcar a las 8:40 p. m. para saber por qué no habían llegado, ya no le contestaron."
+   ],
+   "highlights_en": [
+    "One customer booked a serenade for 8:00 p.m. and said the group still hadn’t arrived when she called at 8:40 p.m.",
+    "A customer said her follow-up call at 8:40 p.m. went unanswered while she was waiting for the band."
+   ]
+  },
+  {
+   "slug": "mariachi-martinez",
+   "hub": "mariachis",
+   "name": "Mariachi Martínez",
+   "address": null,
+   "phone": "+1832-203-3853",
+   "rating": 1,
+   "reviews": 4,
+   "n_answers": 4,
+   "highlights_es": [
+    "Para unos quince años llegaron 4 horas tarde. En otras dos reseñas, los clientes dicen que nunca llegaron.",
+    "Dos clientes cuentan que no les contestaron las llamadas ni los mensajes. Uno dice que intentó comunicarse varias veces el día del evento."
+   ],
+   "highlights_en": [
+    "They showed up four hours late to a quinceañera. Two other reviews say they never showed up at all.",
+    "Two reviewers say their calls and texts went unanswered. One tried several times on the day of the event."
+   ]
+  },
+  {
+   "slug": "elegancia-mariachi",
+   "hub": "mariachis",
+   "name": "ELEGANCIA Mariachi",
+   "address": null,
+   "phone": "+1281-797-4546",
+   "rating": 5,
+   "reviews": 3,
+   "n_answers": 3,
+   "highlights_es": [
+    "Sí, un cliente les dio las gracias por llegar a tiempo a la serenata.",
+    "Una familia cuenta que el mariachi sí tocó, aunque la familia cambió varias veces el horario y el lugar."
+   ],
+   "highlights_en": [
+    "One customer said the band showed up on time for a serenade.",
+    "The band worked with one family through several schedule and venue changes and still played for them."
+   ]
+  },
+  {
+   "slug": "mariachi-treinta-y-uno",
+   "hub": "mariachis",
+   "name": "Mariachi Treinta y Uno",
+   "address": null,
+   "phone": "+1346-254-5621",
+   "rating": 3.7,
+   "reviews": 3,
+   "n_answers": 3,
+   "highlights_es": [
+    "En una reseña cuentan que el grupo avisó que llegaría una hora tarde y al final canceló.",
+    "En una reseña cuentan que el grupo confirmó un día antes, pero canceló 30 minutos antes de la hora acordada."
+   ],
+   "highlights_en": [
+    "One reviewer says the group told them they’d be an hour late and then canceled altogether.",
+    "One reviewer says the band confirmed the day before the party, then backed out 30 minutes before they were due to show up."
+   ]
+  }
+ ]
+}

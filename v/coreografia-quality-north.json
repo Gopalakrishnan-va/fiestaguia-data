@@ -1,0 +1,74 @@
+{
+ "slug": "coreografia-quality-north",
+ "hub": "chambelanes",
+ "name": "Coreografia Quality North",
+ "category": "Compañía de danza",
+ "address": "415 W Little York Rd Ste K, Houston, TX 77076",
+ "phone": "+1281-652-5305",
+ "website": "http://www.coreografiaquality.com/",
+ "rating": 4.6,
+ "reviews": 12,
+ "lat": 29.8684016,
+ "lng": -95.4052272,
+ "place_id": "ChIJz1l3uwjIQIYR9dPycWuwNhE",
+ "n_answers": 3,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan a tiempo a los ensayos y al evento?",
+   "q_en": "Are they on time for rehearsals and the event?",
+   "answer_es": "Una reseña cuenta que llegaron más de 15 minutos tarde el día de la quinceañera.",
+   "answer_en": "One customer said the crew showed up more than 15 minutes late on the day of the quince.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "they were over 15 min late the day of the XV",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-03-15"
+    }
+   ]
+  },
+  {
+   "id": "ensayos",
+   "q_es": "¿Cuántos ensayos hay?",
+   "q_en": "How many rehearsals are there?",
+   "answer_es": "Una familia cuenta que solo tuvo un ensayo con la corte completa.",
+   "answer_en": "One family said they got just one practice with the whole court together.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "only having 1 practice session with your full court",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-03-15"
+    }
+   ]
+  },
+  {
+   "id": "dia_evento",
+   "q_es": "¿Van el día de la fiesta?",
+   "q_en": "Do they show up on the party day?",
+   "answer_es": "Sí, dos reseñas cuentan que el equipo fue a la fiesta. Una familia dice que llegaron tarde y otra cuenta que ayudaron a su hija a seguir los pasos durante el baile.",
+   "answer_en": "Yes. Two customers say the crew came to the quince, and one said they helped her daughter stay on step during the performance.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "they were over 15 min late the day of the XV",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-03-15"
+    },
+    {
+     "text": "Even during her performance they made sure she didn't miss a step!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-03-05"
+    }
+   ]
+  }
+ ]
+}

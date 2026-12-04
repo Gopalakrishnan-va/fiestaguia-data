@@ -1,0 +1,177 @@
+{
+ "slug": "mariachi-sonidos-de-guanajuato",
+ "hub": "mariachis",
+ "name": "Mariachi Sonidos De Guanajuato",
+ "category": "Musician",
+ "address": "7001 Quince St, Houston, TX 77087",
+ "phone": "+1346-389-9304",
+ "website": "https://mariachisonidosdeguanajuato.com/",
+ "rating": 5,
+ "reviews": 40,
+ "lat": 29.7048895,
+ "lng": -95.29433829999999,
+ "place_id": "ChIJvTP7SWW9QIYRM4lPI3AdhCE",
+ "n_answers": 8,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí. Tres clientes cuentan que el mariachi llegó a tiempo.",
+   "answer_en": "Yes. Three reviewers say the band showed up on time.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Fueron puntuales, muy profesionales y tocaron con mucho entusiasmo y sentimiento.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-01"
+    },
+    {
+     "text": "They were on time and had great energy",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-16"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Sí. Un cliente que los contrató para un cumpleaños dice que le respondieron rápido.",
+   "answer_en": "Yes. A customer who booked them for a birthday says they got a quick reply.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Very respectful and they reply fast!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-18"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Los han contratado para bodas, serenatas, cumpleaños y un velorio. También tocaron en una fiesta sorpresa de cumpleaños.",
+   "answer_en": "Customers have booked them for weddings, birthday parties, serenades, and a wake. One family hired them for a surprise birthday party.",
+   "stance": "dato",
+   "mentions": 11,
+   "quotes": [
+    {
+     "text": "Contrate a este mariachi el de de ayer (08/07/2026) para tocar en velorio de mi padre.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-08"
+    },
+    {
+     "text": "I had the privledge watching them perform at a colleague's wedding and they did a fabulous job.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-21"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí. En una boda tocaron todas las canciones que les pidieron, y en un velorio tocaron las favoritas del papá de quien los contrató.",
+   "answer_en": "Yes. One wedding customer says they played every song on their request list. Another reviewer thanked them for playing their dad’s favorites at his wake.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Muchas gracias por tocar las canciones favoritas de mi papa.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-08"
+    },
+    {
+     "text": "was excellent and played all the songs I requested!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-16"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "answer_es": "Una clienta cuenta que le pidieron un depósito y pagó el resto al terminar. Las reseñas no dicen si devuelven el depósito cuando cancelas.",
+   "answer_en": "One customer says they put down a deposit and paid the balance after the performance. The reviews don’t say whether the deposit is refundable if you cancel.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Me encanto que nadamas requieren deposito y despues el pago al fin del servicio!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-16"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Sí. Un cliente cuenta que los contrató de último momento y que fueron muy amables y profesionales.",
+   "answer_en": "Yes. One reviewer booked them at the last minute and says the band was friendly and professional.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Fue de último momento y aun así fueron muy amables y profesionales.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-03"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Qué traje o vestuario usan?",
+   "q_en": "What do they wear?",
+   "answer_es": "En una boda, un cliente dice que el mariachi llevó ropa muy elegante que quedó muy bien para la ocasión.",
+   "answer_en": "A wedding reviewer says the band dressed elegantly and their outfits fit the occasion.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "La vestimenta que llevaron fue muy elegante y complementó perfectamente la boda.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-16"
+    },
+    {
+     "text": "the attire they wore was very elegant and complemented the wedding.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-16"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "Un cliente dice que le dieron un muy buen precio, pero no menciona cuánto pagó.",
+   "answer_en": "One reviewer says they got a very good price. They didn’t share a dollar amount.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "accedieron a nuestras peticiones a un precio muy bueno.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-07-18"
+    }
+   ]
+  }
+ ]
+}

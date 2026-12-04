@@ -1,0 +1,263 @@
+{
+ "slug": "illusions-receptions-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Illusions Receptions Hall",
+ "category": "Sala de banquetes",
+ "address": "4458 W Fuqua St #500, Houston, TX 77045",
+ "phone": "+1713-433-3371",
+ "website": "https://www.google.com/search?q=Illusions+Receptions+Hall&stick=H4sIAAAAAAAA_-NgU1I1qLAwMzFITUo0STQwM0kyskyxMqhIMkk0NzZINEgyNzW0NElMXMQq6ZmTU1qcmZ9XrBCUmpxaUAJmeiTm5AAA1QjbAUUAAAA&hl=en&mat=CacUEGqv1N1CElcBa0lj_5s0XnZeT_luKLJrMkS5fEOXa4ZWhWEOK5AzHoBWyLN5THFYK6E0Bz2TTjC9MtNaIQGPzhy4QBGiSbqWMBOwQrSgEwYEqwFv7FCaaB-mxVwnKb4&authuser=0#mpd=editprofile/info",
+ "rating": 4.1,
+ "reviews": 41,
+ "lat": 29.6138256,
+ "lng": -95.4450631,
+ "place_id": "ChIJnbJkoKTrQIYRqpRRt6Awp7Q",
+ "n_answers": 12,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "A algunos les sobró estacionamiento, pero varios batallaron para encontrar lugar. Una persona dijo que con más de 10 carros se empezaban a bloquear unos a otros.",
+   "answer_en": "Some guests found plenty of parking, while others struggled to find a spot. One reviewer said cars started blocking each other in once there were more than 10.",
+   "stance": "mixto",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "It was clean plenty of parking and inside room family and friends what more can you ask for",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-02-08"
+    },
+    {
+     "text": "the parking is horrible if your going have more then 10 cars there anymore and your just blocking other people in",
+     "lang": "en",
+     "rating": 3,
+     "date": "2021-07-20"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una reseña describe el salón como para una fiesta de 50 personas o menos.",
+   "answer_en": "One reviewer described it as a spot for a party of 50 people or fewer.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Party for 50 or less.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2021-12-12"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "En una fiesta de aniversario hizo tanto calor que terminaron el evento antes. Según la reseña, al policía que estaba de seguridad no le dejaron la llave para ajustar la temperatura.",
+   "answer_en": "One anniversary party ended early because the hall got too hot. The reviewer said the officer on duty hadn't been given the key to adjust the temperature.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We were all hot and sweating and we ended our event because of how HOT it was in Illusions.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-07-14"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Hay seguridad, y una reseña dice que para una fiesta de noche te piden contratar al oficial por medio del salón. Otra persona dijo que la zona no le pareció la mejor.",
+   "answer_en": "The hall has security, and one reviewer said they had to arrange an officer through the venue for a nighttime party. Another reviewer had reservations about the neighborhood.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "You are required to get a security officer through them when you have a party at night.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2017-01-05"
+    },
+    {
+     "text": "Hardly any parking and part of town isn’t the best honestly.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2021-12-12"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una persona que rentó el salón contó que el personal le ayudó a acomodar las mesas y sillas.",
+   "answer_en": "One renter said the staff helped with the table and chair layout for their birthday party.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the staff was helpful in helping me with the layout of chairs, tables etc.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-04-03"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una familia llevó sus propias decoraciones para una boda y empezó a colocarlas. Les pidieron quitarlas porque había otro evento antes de la boda.",
+   "answer_en": "One wedding family brought their own decorations and got partway through setting up. They were told to take them down because another event was booked before the wedding.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "ahe watched us bring in a two truck loads of decorations, get half way done with the decorations",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-06-13"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, hay una cocinita con área para servir y una barra. En otro evento, la persona que llevó la comida encontró varias cucarachas en la cocina.",
+   "answer_en": "Yes. A reviewer described a kitchenette and a bar with serving space. At a different event, the caterer found several roaches in the kitchen.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Has granite kitchenette/serving area and bar/serving area.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-10-08"
+    },
+    {
+     "text": "when our caterer came they had to kill SEVERAL ROACHES in the kitchen",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-07-14"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Una persona contó que llevó a su propio proveedor de comida para una fiesta de aniversario.",
+   "answer_en": "One reviewer said they used their own caterer for an anniversary party.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Also, when our caterer came they had to kill SEVERAL ROACHES in the kitchen",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-07-14"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Dos reseñas de bodas cuentan que no pudieron dejar listo el salón el día anterior. A una familia le habían dicho que podía decorar el viernes y luego le pidieron que quitara todo porque había otro evento el sábado de 12 a 4.",
+   "answer_en": "Two wedding reviews describe trouble getting the room ready the day before. One family said they were initially told they could decorate on Friday, then had to take everything down because another event was scheduled for Saturday from noon to 4 p.m.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "The owner told us we could decorate on Friday.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-06-13"
+    },
+    {
+     "text": "I will say I wish they allowed us to come in the day before to get the room ready for the wedding",
+     "lang": "en",
+     "rating": 3,
+     "date": "2021-06-13"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una reseña menciona luces para el DJ y la música. En otra fiesta había equipo de DJ, y el oficial de seguridad lo desconectó cuando faltaban 20 minutos.",
+   "answer_en": "One guest mentioned flashing lights for the DJ. At another party, the reviewer said the security officer unplugged the DJ equipment 20 minutes before the party was supposed to end.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Flashing lights for DJ and music.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-10-08"
+    },
+    {
+     "text": "The police officer was rude and tried to end the party 20 minutes early by unplugging the DJ equipment.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2017-01-05"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Algunas personas dicen que el personal fue amable y les echó la mano. Otras tuvieron problemas con la administración, como cuando no les dejaron la llave para ajustar el aire o les pidieron quitar la decoración que ya habían empezado a poner.",
+   "answer_en": "Some reviewers found the staff friendly and helpful, including with setting up tables and chairs. Others had trouble with management over access to the thermostat or time to decorate.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "The hall was beautiful and the staff was very nice and helpful.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2017-01-05"
+    },
+    {
+     "text": "When HPD came they said the office did not leave the key.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-07-14"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una persona dijo que el precio para una graduación en la sucursal de Hiram Clarke empezaba en $3,000. Otra comentó que el salón le pareció económico.",
+   "answer_en": "One reviewer said prices for a graduation party at the Hiram Clarke location started at $3,000. Another described the venue as affordable.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "prices start at $3000...Hiram Clarke location for a graduation..",
+     "lang": "en",
+     "rating": 1,
+     "date": "2020-05-26"
+    },
+    {
+     "text": "Nice venue. Hidden gem. Cute and affordable.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2021-12-12"
+    }
+   ]
+  }
+ ]
+}

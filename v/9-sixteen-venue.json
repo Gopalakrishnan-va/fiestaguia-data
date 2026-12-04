@@ -1,0 +1,316 @@
+{
+ "slug": "9-sixteen-venue",
+ "hub": "salones-de-fiestas",
+ "name": "9 Sixteen Venue",
+ "category": "Recinto para eventos",
+ "address": "2528 Calumet St D, Houston, TX 77004",
+ "phone": "+1713-474-0696",
+ "website": "http://www.9sixteenvenue.com/",
+ "rating": 3.3,
+ "reviews": 68,
+ "lat": 29.7173157,
+ "lng": -95.3750158,
+ "place_id": "ChIJweMHdca_QIYRLW0boDDyT6E",
+ "n_answers": 13,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Varias personas dicen que el estacionamiento compartido es chico y se llena, y una tardó más de 30 minutos en salir. Otra encontró bastante lugar en la calle y una organizadora dijo que había suficientes espacios para sus eventos.",
+   "answer_en": "Several reviewers had trouble finding a spot in the shared lot, and one waited over 30 minutes to get out. Another found plenty of street parking, and an event planner said there was enough parking for the venue.",
+   "stance": "mixto",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "the limited parking competes with the surrounding businesses.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-23"
+    },
+    {
+     "text": "Perfect space very very clean ample amount of street parking and never had any issues.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-03-31"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Varias personas cuentan que el aire falló durante su evento, y una dice que lo apagaron antes de que terminara su renta. Otras dos estuvieron a gusto con la temperatura mientras bailaban.",
+   "answer_en": "Several guests said the AC failed, and one renter said it was shut off before their time was up. Two birthday parties reported comfortable temperatures, with one saying the room stayed cool all night.",
+   "stance": "mixto",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "the room was extremely hot because the air conditioning was not working properly.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-07-27"
+    },
+    {
+     "text": "The venue was spacious, stayed extremely cool as we danced all night",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-08-25"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Tres personas se quejaron de los baños. Una dijo que el inodoro estaba sucio y otra prefirió aguantarse hasta salir.",
+   "answer_en": "Three reviewers complained about the restrooms. One described a dirty toilet, and another said they waited until they left to use the bathroom.",
+   "stance": "no",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "You can see how dirty her toilet was",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-02-26"
+    },
+    {
+     "text": "I just held it until I left!!! For this to be a venue they were unacceptable.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-02-26"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una reseña dice que el salón ofrece seguridad y que algunos eventos la requieren. Varios clientes cuentan que hubo guardia u oficial en su fiesta, y otra persona dice que la zona no le dio confianza de noche.",
+   "answer_en": "One renter said the venue offers security and that some events require it. Several parties had a guard or officer on site, while one reviewer said the area felt unsafe after dark.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "offers security (as required for some events), DJ & decor if needed!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-11-12"
+    },
+    {
+     "text": "The area did not feel safe, especially at night",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-10-11"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Varios clientes dicen que el salón les puso mesas y sillas. A una familia hasta le dieron sillas extra cuando las pidió.",
+   "answer_en": "Several renters said the venue provided tables and chairs. One group got extra chairs, and another arrived to find everything already set out.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "They do provide tables and chairs and has everything already set out for us.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-01"
+    },
+    {
+     "text": "We needed additional chairs and they provided.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-23"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Sí puedes poner tu propia decoración. Varios clientes cuentan que es fácil arreglar el salón a tu gusto, y una reseña dice que el lugar también ofrece decoración si la necesitas.",
+   "answer_en": "Renters and decorators describe a blank space they could dress up themselves. One reviewer also said the venue offers décor if you need it.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Very Nice Blank Canvas venue to create any look you want",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-18"
+    },
+    {
+     "text": "offers security (as required for some events), DJ & decor if needed!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-11-12"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Sí hay clientes que han llevado sus propios proveedores. Un grupo contrató un servicio de bar que recomendaba el salón, y una organizadora cuenta que la dueña le pidió los datos de todos sus proveedores.",
+   "answer_en": "Reviewers describe using outside vendors, including a bartending service the venue recommended. One event planner said the owner asked for all of her vendors’ information.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "We used Tend2U for our bartending services as recommended on their site",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-01"
+    },
+    {
+     "text": "Long story short she needed all my vendor’s information!",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-02-26"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una persona cuenta que le pidieron más dinero el día de su baby shower y que le cancelaron cuando no aceptó pagar. Otra menciona un cargo de basura que se devuelve al día siguiente si dejas limpio el salón.",
+   "answer_en": "One reviewer said their baby shower was canceled the day of the event after they declined to pay more. Another described a trash fee that gets refunded the next day if you leave the space clean.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "She canceled my baby shower the day of because I wouldn’t give her more money.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-17"
+    },
+    {
+     "text": "you’ll be refunded your trash fee the next day after your event.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-02-19"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "A dos clientes sí les devolvieron el depósito, a uno a la mañana siguiente. Otros dicen que se lo quedaron o que tuvieron problemas para recuperarlo.",
+   "answer_en": "Two renters said they got their deposits back without trouble, one first thing the next morning. Others reported that the venue kept the deposit or disputed returning it.",
+   "stance": "mixto",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "she sent our deposit back first thing the next morning!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-08-25"
+    },
+    {
+     "text": "the venue manager refused to refund the deposit, claiming there was a stain.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Una clienta dice que su renta incluyó tiempo para montar antes de la fiesta y limpiar después, y a otra le dieron tiempo extra para preparar. También hubo un grupo que llegó a la hora acordada y tuvo que esperar a que terminaran de limpiar.",
+   "answer_en": "One renter had plenty of time before the party to set up and afterward to clean, and another got extra setup time. A decorator said they arrived at their scheduled time and had to wait for the venue to finish cleaning.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "There was plenty of time included for set up before the party and clean up after.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-24"
+    },
+    {
+     "text": "We arrived at our scheduled time to decorate, only to find that the venue was filthy",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-10-11"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una reseña dice que el salón ofrece DJ si lo necesitas. A otro grupo le consiguieron uno cuando el suyo canceló a última hora.",
+   "answer_en": "One reviewer said the venue can provide a DJ if needed. Another group said the venue found them a DJ after theirs canceled at the last minute.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "offers security (as required for some events), DJ & decor if needed!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-11-12"
+    },
+    {
+     "text": "Our DJ cancelled on us last minute, but they stepped in and found us a DJ.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-01"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que la dueña y el personal fueron atentos y contestaron rápido. Otros cuentan que el trato fue grosero o que no recibieron ayuda cuando hubo problemas.",
+   "answer_en": "Many renters found the owner and staff responsive, friendly, and helpful. Others described rude treatment or said they struggled to get help when something went wrong.",
+   "stance": "mixto",
+   "mentions": 49,
+   "quotes": [
+    {
+     "text": "The staff was incredibly accommodating, responsive, and genuinely cared about helping us create a special day.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-24"
+    },
+    {
+     "text": "she responded with an extremely rude, argumentative, and confrontational attitude.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-10-11"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una clienta cuenta que pagó $800 por su evento. Otras tres reseñas describen el precio como razonable o accesible.",
+   "answer_en": "One reviewer said they paid $800 for their event. Three others called the venue reasonably priced or affordable.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "I was only offered a $100 refund out of the $800 I paid.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-06-30"
+    },
+    {
+     "text": "The pricing is very reasonable and affordable",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-02-19"
+    }
+   ]
+  }
+ ]
+}

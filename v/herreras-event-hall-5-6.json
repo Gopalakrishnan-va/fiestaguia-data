@@ -1,0 +1,149 @@
+{
+ "slug": "herreras-event-hall-5-6",
+ "hub": "salones-de-fiestas",
+ "name": "Herreras Event Hall 5&6",
+ "category": "Recinto para eventos",
+ "address": "4503 E Mt Houston Rd, Houston, TX 77093",
+ "phone": "+1281-590-7137",
+ "website": null,
+ "rating": 4,
+ "reviews": 25,
+ "lat": 29.892182899999998,
+ "lng": -95.3267272,
+ "place_id": "ChIJ04tDtaS3QIYRpcqO8Y6BN8U",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Sí hay seguridad en los eventos. Una reseña cuenta que se robaron tres camionetas pese a que había agentes del sheriff y guardias, y otras dos se quejan de cómo trabajaron los guardias durante la fiesta.",
+   "answer_en": "Reviewers saw security guards at events. One reported that three trucks were stolen despite the security presence, and two others complained about guards getting in the way on the dance floor.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "El personal de seguridad fue poco profesional.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-10-08"
+    },
+    {
+     "text": "they stole 3 trucks today Saturday & they have 5 sheriffs plus security’s",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Dos familias cuentan que pagaron extra y llevaron su propio licor. Una también llevó cerveza y refrescos, y contrató a su propio grupo musical. Otra reseña también menciona un cargo por llevar bebidas.",
+   "answer_en": "Two families said they brought their own liquor and paid extra, and another reviewer also mentioned a fee for bringing drinks. One family brought beer and soda too and hired its own band.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Pagamos más de $2,000 para poder llevar nuestras propias bebidas y evitar que el salón vendiera alcohol; aun así, vendieron licor.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-10-08"
+    },
+    {
+     "text": "My family has paid extra to have an open bar. They even brought their own liquor.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-10-12"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una familia pagó más de $2,000 para llevar sus bebidas y dice que el salón vendió licor de todos modos. Otra pagó extra por barra libre y cuenta que aun así les cobraron bebidas a varios invitados.",
+   "answer_en": "Reviewers reported extra fees for an open bar or for bringing their own drinks. One family said some guests were charged for drinks even though the family had already paid for an open bar.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Pagamos más de $2,000 para poder llevar nuestras propias bebidas y evitar que el salón vendiera alcohol; aun así, vendieron licor.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-10-08"
+    },
+    {
+     "text": "Guests were not to worry about paying for any alcoholic beverage. However multiple guests were charged drinks.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-10-12"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Tres reseñas mencionan que hubo DJ en sus eventos. Una elogia la música y el ambiente con DJ Tito, y dos se quejan de bromas del DJ.",
+   "answer_en": "Three reviews mention a DJ at the event. One loved DJ Tito’s music, while two said the DJ made disrespectful jokes.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "La musica y el ambiente del DJ Tito excellente.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-02"
+    },
+    {
+     "text": "At first the DJ was doing well. He joked around a bit and everything was well.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-10-12"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "A algunas familias las atendieron muy bien y las ayudaron durante todo el evento. Otras tuvieron que insistir para que los meseros sirvieran la comida y dicen que les respondieron de mala gana.",
+   "answer_en": "Some guests found the staff friendly and quick to help. Others said they had to ask repeatedly for food service and got attitude from the servers.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "El personal fue muy amable y atento en todo momento, y todo estuvo muy bien organizado.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-02"
+    },
+    {
+     "text": "Family members had to tell the serving staff multiple times to go serve food to arriving guests.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-10-12"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una reseña dice que la renta salió en miles de dólares por una noche, sin dar la cifra exacta.",
+   "answer_en": "One reviewer said the rental cost thousands of dollars for one night and gave no exact price.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "pagas miles de dólares por la renta",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-08-09"
+    }
+   ]
+  }
+ ]
+}

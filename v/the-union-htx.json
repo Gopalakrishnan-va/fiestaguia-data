@@ -1,0 +1,333 @@
+{
+ "slug": "the-union-htx",
+ "hub": "salones-de-fiestas",
+ "name": "The Union HTX",
+ "category": "Recinto para eventos",
+ "address": "2315 Union St, Houston, TX 77007",
+ "phone": "+1832-748-3648",
+ "website": "https://www.theunionhtx.com/",
+ "rating": 4.8,
+ "reviews": 31,
+ "lat": 29.7675509,
+ "lng": -95.38239,
+ "place_id": "ChIJXcvpbI6_QIYR_PFB-ZkJKRo",
+ "n_answers": 14,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Hay estacionamiento en el lugar y también se puede estacionar en la calle cerca. Una reseña dice que caben al menos 10 carros y otra se queja del estacionamiento.",
+   "answer_en": "Guests have parked on-site and on the nearby street. One reviewer said there was room for at least 10 cars, while another called the parking lousy.",
+   "stance": "mixto",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "a great space for parking where at least 10 cars can park",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-09-14"
+    },
+    {
+     "text": "Nice venue, lousy parking.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2022-04-10"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Hay reseñas de fiestas con unos 35, 50 y 75 invitados. En el baby shower de 75, comentaron que quedaba poquito espacio para moverse.",
+   "answer_en": "Reviewers attended events with about 35, 50, and 75 guests. The 75-person baby shower was a little tight.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "I went for a 75 guest babyshower it was a little wiggle room",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-03"
+    },
+    {
+     "text": "It was such a wonderful venue for all 50 of our guest.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-04-09"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una familia dice que el aire sí funcionaba, pero en un fin de semana de mucho calor se acaloraron rápido con tanta gente entrando y saliendo. Llevaron tres ventiladores.",
+   "answer_en": "One reviewer said the AC worked fine, but the room got hot fast on an especially hot weekend with guests coming and going. They brought three fans.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The AC works just fine but with people coming in and out and with us moving around so much, we got hot really quick.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-14"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Hay dos baños unisex de buen tamaño. Una persona pudo usar uno para cambiarse de ropa sin incomodar a sus invitados.",
+   "answer_en": "There are two good-sized unisex restrooms. One host said there was enough room to use one as a changing room without inconveniencing guests.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Having two unisex restrooms was also helpful, especially since one was large enough to change clothes in",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    },
+    {
+     "text": "There are 2seprate good size restrooms.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-03"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una persona vio a un guardia en el estacionamiento y contó que tocó el timbre para que le abrieran.",
+   "answer_en": "One guest reported seeing a security guard in the parking lot and ringing a doorbell to get in.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Its nice to ring a door bell in order to be let in.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-03"
+    },
+    {
+     "text": "There is plenty of parking with security guard.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-03"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Las reseñas mencionan mesas, sillas, manteles y sonido instalado. Para un cumpleaños, la persona que rentó el salón llevó su propio servicio de comida, bartender y DJ.",
+   "answer_en": "Guests mention tables, chairs, linens, and built-in sound. One birthday host brought in a caterer, bartender, and DJ.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "they have their own tables, linens, beautiful chairs",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-05-02"
+    },
+    {
+     "text": "I hosted about 35 people with my own caterer and bartender",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Sí, las mesas y sillas vienen con la renta. Una familia también menciona que el salón tiene sus propios manteles.",
+   "answer_en": "Tables and chairs came with the rental, and another reviewer said the venue has its own linens.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "The fact that tables and chairs were included",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    },
+    {
+     "text": "they have their own tables, linens, beautiful chairs",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-05-02"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Sí puedes poner tu propia decoración. Una persona que rentó el salón recomienda usar adornos que se sostengan solos o cinta adhesiva para cuidar el edificio.",
+   "answer_en": "You can decorate the space to suit your event. One host suggested freestanding decorations or Scotch tape to protect the historic building.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "you are truly able to decorate the place to your liking",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-09-14"
+    },
+    {
+     "text": "you have to get creative with standalones or scotch tape to maintain the integrity of the space.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Una persona contrató por su cuenta el servicio de comida, al bartender y a la DJ. Otra familia rentó un brincolín para el patio.",
+   "answer_en": "One host used their own caterer, bartender, and DJ. Another rented a bounce house for the back patio.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "I hosted about 35 people with my own caterer and bartender",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    },
+    {
+     "text": "a nice back patio area (which we used for a bounce house rental)",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-05-02"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Una persona que rentó el salón dice que te dan un ratito para montar y recoger. También menciona que puedes reservar más tiempo antes y después del evento.",
+   "answer_en": "One host said there’s a little grace time for setup and cleanup, with the option to book extra time before and after the event.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "you do get a little grace time for setup and takedown",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    },
+    {
+     "text": "either book additional time before and after",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "El salón tiene sonido instalado. Una DJ conectó su equipo a las bocinas del lugar y se ahorró cargar el equipo que suele llevar.",
+   "answer_en": "The venue has built-in surround sound. One host’s DJ plugged into the venue’s system and was able to leave her usual gear behind.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "built in surround sound, a huge parking lot",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-05-02"
+    },
+    {
+     "text": "the really nice speaker system without having to haul in her usual equipment.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, hay un patio atrás. Una familia lo usó para poner un brincolín en una fiesta de cumpleaños.",
+   "answer_en": "There’s a back patio, and one family used it for a bounce house at a birthday party.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "The comfortable patio and self parking were another bonus!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    },
+    {
+     "text": "a nice back patio area (which we used for a bounce house rental)",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-05-02"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Los clientes describen al equipo como amable y atento. Varios dicen que Anthony contesta rápido, aclara dudas y les echa la mano con los preparativos.",
+   "answer_en": "Reviewers describe the staff as friendly and professional. Several say Anthony was easy to reach, answered their questions, and helped them plan their events.",
+   "stance": "si",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "Anthony (POC) was always available when I had questions and was very clear with instructions.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-14"
+    },
+    {
+     "text": "Can't say enough about the professionalism and friendly staff!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-08-02"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Dos clientes dicen que la renta les pareció razonable. A otra persona le pareció que valía la pena por las mesas y sillas incluidas.",
+   "answer_en": "Two reviewers described the rates as reasonable. Another felt the venue was a good value because tables and chairs were included.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Rates for this place are also very reasonable.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-09-14"
+    },
+    {
+     "text": "The fact that tables and chairs were included also made this venue an outstanding value for the price.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-18"
+    }
+   ]
+  }
+ ]
+}

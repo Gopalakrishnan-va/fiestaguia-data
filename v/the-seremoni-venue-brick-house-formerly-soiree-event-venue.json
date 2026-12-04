@@ -1,0 +1,200 @@
+{
+ "slug": "the-seremoni-venue-brick-house-formerly-soiree-event-venue",
+ "hub": "salones-de-fiestas",
+ "name": "The Seremoni Venue – Brick House (formerly Soiree Event Venue)",
+ "category": "Recinto para eventos",
+ "address": "1125 Providence St, Houston, TX 77002",
+ "phone": "+1346-348-4226",
+ "website": "http://seremoniedit.com/",
+ "rating": 4.8,
+ "reviews": 47,
+ "lat": 29.769912599999998,
+ "lng": -95.35681869999999,
+ "place_id": "ChIJcRAFHta_QIYRZ-5wsiwRLU0",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que había bastante estacionamiento y espacio para que te recogiera un Uber. Otra cuenta que pudo estacionarse cerca, pero ninguna menciona si es gratis.",
+   "answer_en": "One guest found plenty of parking and room for Uber pickups. Another said guests didn’t have far to walk, and neither review says whether parking is free.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "with plenty of parking as well as space for Ubers to pick you up",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-04-06"
+    },
+    {
+     "text": "Parking was also very convenient, making it easy for guests to arrive and get settled without having to walk far.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-26"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una organizadora cuenta que en su conferencia cupieron cómodamente cientos de mujeres. No da un número exacto ni dice cuál es el cupo máximo.",
+   "answer_en": "One organizer said the room comfortably held hundreds of women for a conference. She didn’t give an exact headcount or a maximum capacity.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "allowing us to host hundreds of women comfortably while still feeling warm and inviting.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-21"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una persona que fue a un evento dice que el aire acondicionado funcionó muy bien y que estuvo a gusto en el salón.",
+   "answer_en": "One guest said the AC worked great and helped keep the room comfortable during the event.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The venue's spaciousness, cleanliness, and excellent AC made for a comfortable and enjoyable experience.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-05-10"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una persona comentó que el baño le pareció muy bonito. La reseña no dice si estaba limpio ni si había suficientes baños para los invitados.",
+   "answer_en": "One guest described the restroom as really nice. They didn’t mention how clean it was or whether there were enough restrooms for the crowd.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The bathroom was super nice too.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-04-06"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Dos reseñas mencionan que había guardias de seguridad en sus eventos y que el trato fue grosero. No dicen si la zona es segura.",
+   "answer_en": "Two guests said security guards were on duty at their events, and both complained about how the guards treated them. Neither commented on neighborhood safety.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "The venue’s security guards are a joke, they were very unprofessional and disrespectful",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-03-29"
+    },
+    {
+     "text": "Replace security guard or speak to him on how to talk to customers.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-10-17"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una pareja que rentó el salón para su boda menciona un paquete y dice que había opción de montaje y limpieza. No detalla si el paquete incluía comida, DJ, meseros o pastel.",
+   "answer_en": "A wedding customer mentioned a package and liked having a setup and cleanup option. They didn’t specify whether food, a DJ, servers, or cake came with the package.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "we liked that the venue had a package that included so many things which made it easier given the time frame.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-25"
+    },
+    {
+     "text": "Loved that they had a setup and cleanup option!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-25"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una clienta dice que el salón tiene sillas transparentes tipo ghost. No comenta si las sillas, las mesas o la mantelería vienen con la renta.",
+   "answer_en": "One customer spotted clear ghost chairs at the venue. The review doesn’t say whether chairs, tables, or linens come with the rental.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They have ghost chairs, which add such an elegant and luxurious vibe.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-04-06"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una clienta cuenta que el equipo se encargó de decorar su fiesta de cumpleaños, y otras reseñas dicen que el salón se puede adaptar al estilo de tu evento. No aclaran si la decoración viene con la renta ni si puedes traer la tuya.",
+   "answer_en": "The venue team took care of the decor for one birthday party, and other guests said the space was easy to customize. The reviews don’t spell out whether decorating is included or whether you can bring your own decorations.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "They handled the decor, helped find vendors and made sure the night was unforgettable.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-03-20"
+    },
+    {
+     "text": "It's definitely a blank canvas that you can turn into whatever you want.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-24"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varias reseñas dicen que el equipo fue atento y respondió rápido. Un fotógrafo cuenta que siempre había alguien cerca para ayudar durante el evento, y una mamá dice que las dos coordinadoras de la quinceañera de su hija estuvieron al pendiente de todo.",
+   "answer_en": "Guests repeatedly describe the team as attentive and easy to reach. A photographer said help was always nearby, and a quinceañera parent said both coordinators stayed on top of every detail.",
+   "stance": "si",
+   "mentions": 29,
+   "quotes": [
+    {
+     "text": "They were incredibly helpful throughout the entire event — always just a corner away if we needed anything.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-02-24"
+    },
+    {
+     "text": "Both coordinators were incredible — they didn’t miss a single detail and stayed on top of everything throughout the entire event.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-26"
+    }
+   ]
+  }
+ ]
+}

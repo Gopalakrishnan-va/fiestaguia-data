@@ -1,0 +1,148 @@
+{
+ "slug": "the-event-place-weddings-quinceaneras-events-in-houston-texa",
+ "hub": "salones-de-fiestas",
+ "name": "The Event Place - Weddings, Quinceaneras, Events in Houston, Texas",
+ "category": "Recinto para eventos",
+ "address": "508 James St, Houston, TX 77009",
+ "phone": "+1713-303-3921",
+ "website": "https://theeventplace.com/",
+ "rating": 4.8,
+ "reviews": 25,
+ "lat": 29.777002,
+ "lng": -95.3629258,
+ "place_id": "ChIJc1Lk0JO5QIYR0Q360aphq6E",
+ "n_answers": 7,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "A varios les pareció bueno el estacionamiento, pero una persona contó que el lote es chico y se llena rápido. También dijo que se puede estacionar en las calles cercanas, aunque hay poco espacio.",
+   "answer_en": "Several reviewers liked the parking, but one said the lot is small and fills up fast. That reviewer also said street parking is allowed on nearby side streets, where space is tight.",
+   "stance": "mixto",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "the parking is perfect for the space.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-04"
+    },
+    {
+     "text": "Make sure to arrive at your event early as it gets full quickly.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-09-28"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una clienta contó que el salón puede conseguirte personal de seguridad para tu evento o que puedes contratar al tuyo.",
+   "answer_en": "One customer said the venue can provide security officers for your event, or you can hire your own.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "they can provide you with their security officers or you can rent your own.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-16"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una clienta que hizo la fiesta de su hija ahí dijo que el salón incluye mesas y sillas.",
+   "answer_en": "A customer who hosted her daughter’s birthday party there said tables and chairs were included.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "It includes the tables and chairs and has a mobile bar that you can move depending on your party layout.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-16"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una clienta que hizo ahí la fiesta de su hija dijo que puedes decorar el salón a tu gusto.",
+   "answer_en": "A customer who threw her daughter’s sweet 16 there said you can decorate the space however you like.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "You can dress it up anyway you want.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-16"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Una clienta dijo que hay cocina completa y que el proveedor de comida puede instalarse y usarla.",
+   "answer_en": "One customer said there’s a full kitchen your caterer can set up in and use.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Comes with a full kitchen where your caterer can set up and use.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-16"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Una clienta contó que contrató a su propio bartender con licencia y que él llevó el alcohol. También dijo que tu proveedor de comida puede usar la cocina del salón.",
+   "answer_en": "One customer hired her own licensed bartender, who supplied the alcohol. She also said your caterer can use the venue’s kitchen.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I hired my own licensed bartender with alcohol. Comes with a full kitchen where your caterer can set up and use.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-16"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varias personas dijeron que Kat y el equipo fueron amables y atentos. En una reunión de exalumnos, la organizadora contó que el personal se adelantaba a lo que hacía falta.",
+   "answer_en": "Reviewers described Kat and the staff as friendly and helpful. One class reunion organizer said the team stayed a step ahead throughout the event.",
+   "stance": "si",
+   "mentions": 14,
+   "quotes": [
+    {
+     "text": "The staff were exceptional—friendly, professional, and always one step ahead.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-09-29"
+    },
+    {
+     "text": "Kat was so amazingly helpful to me and our vendors and guests!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-09-19"
+    }
+   ]
+  }
+ ]
+}

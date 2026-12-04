@@ -1,0 +1,240 @@
+{
+ "slug": "salon-de-eventos-el-gran-palacio",
+ "hub": "salones-de-fiestas",
+ "name": "Salon De Eventos El Gran Palacio",
+ "category": "Sala de banquetes",
+ "address": "420 Broadway St, Houston, TX 77012",
+ "phone": "+1713-928-0064",
+ "website": null,
+ "rating": 4.3,
+ "reviews": 71,
+ "lat": 29.7230696,
+ "lng": -95.27885049999999,
+ "place_id": "ChIJi9970RW9QIYRS1NZf5MWCYA",
+ "n_answers": 11,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "El salón tiene estacionamiento. Una persona contó que había pasto y lodo y que a dos familiares se les poncharon las llantas.",
+   "answer_en": "There’s parking at the hall. One wedding guest described it as grassy and muddy and said two family members got flat tires.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We had 2 family members end up w flats tires, because your parking lots is not clean",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-11-27"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una persona dijo que los baños estaban cómodos. Otra comentó que olían a humedad.",
+   "answer_en": "One reviewer found the restrooms comfortable, while another said they smelled like mildew.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "los baños muy comodos y el personal fue muy amable",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-12-17"
+    },
+    {
+     "text": "the restrooms smell like mildew and when we cut the cake",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-10-02"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una persona dijo que no hubo personal de seguridad en su boda.",
+   "answer_en": "One reviewer said there was no security at their wedding.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "4. There was NO SECURITY",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-11-27"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Ofrecen comida, mesa de postres, DJ y cabina de fotos como extras. También hay clientes que mencionan pastel del salón y otros que compraron un paquete de postres.",
+   "answer_en": "You can add catering, a dessert table, a DJ, and a photo booth, according to one reviewer. Other customers mentioned ordering cake or buying a dessert package from the venue.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "su comida es muy rica, el pastel es muy delicioso",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-04-28"
+    },
+    {
+     "text": "There are different options to add food package, dessert table, DJ and photo booth.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-02-23"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "En una boda, la familia contó las sillas y se dio cuenta de que faltaban algunas de las que había pedido al salón.",
+   "answer_en": "One wedding reviewer said their family counted the chairs and found fewer than they’d requested from the hall.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We ask the hall for certain amount we had my mother in law n her sister counted chairs were short.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-11-27"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "La decoración va incluida, según una reseña. El equipo te ayuda a escogerla y decora el salón como tú lo pidas.",
+   "answer_en": "A reviewer said decorations were included, and other customers said the staff worked with them to get the look they wanted.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "te decoran como tú lo pidas",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-02-15"
+    },
+    {
+     "text": "Decoration is included and to your preference.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-02-23"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, dos reseñas mencionan que el salón tiene un área de cocina con refrigerador.",
+   "answer_en": "Yes. Two reviewers described a kitchen area with a fridge.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "they have roaches in there kitchen area which is not sanitary",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-12-10"
+    },
+    {
+     "text": "The \"kitchen\" is disorganized and had month old milk in the fridge.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-10-02"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "En una boda, la fiesta debía terminar a las 2 a. m., pero la pararon a la 1 a. m.",
+   "answer_en": "One couple said their wedding reception was scheduled to end at 2 a.m. but was cut short at 1 a.m.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Our party was supposed to end by 2 am no lie stop it at 1 am",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-11-27"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "El salón ofrece DJ como extra. Otra reseña menciona que hubo DJ en su boda.",
+   "answer_en": "One reviewer said you can add a DJ to your package, and another mentioned having a DJ at their wedding.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "There are different options to add food package, dessert table, DJ and photo booth.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-02-23"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varios clientes cuentan que el equipo estuvo al pendiente y que las meseras atendieron bien a los invitados. Otros tuvieron mala experiencia con el trato de la dueña o con las citas para apartar fecha.",
+   "answer_en": "Several guests said the staff checked in throughout their events and helped keep things running smoothly. Other reviewers described rude treatment from the owner or trouble with a booking appointment.",
+   "stance": "mixto",
+   "mentions": 19,
+   "quotes": [
+    {
+     "text": "las meseras muy amables, al pendiente de los invitados.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-19"
+    },
+    {
+     "text": "the owner is rude she needs to take some classes on how to treat people",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-12-10"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varios clientes dijeron que el precio era accesible o que les quedó dentro de su presupuesto. Otros sintieron que lo que recibieron no valió lo que pagaron.",
+   "answer_en": "Several customers found the venue affordable or said it fit their budget. Other reviewers felt the experience wasn’t worth the money.",
+   "stance": "mixto",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "muy atentos en todo momento, y el precio súper accesible.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-04-28"
+    },
+    {
+     "text": "Not worth your money the lady that rents it out is very money hungry.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-10-02"
+    }
+   ]
+  }
+ ]
+}

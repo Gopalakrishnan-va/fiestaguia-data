@@ -1,0 +1,114 @@
+{
+ "slug": "taqueria-gris",
+ "hub": "taquizas",
+ "name": "Taqueria gris",
+ "category": "Catering móvil",
+ "address": "6524 Del Rio St, Houston, TX 77021",
+ "phone": "+1832-801-0069",
+ "website": null,
+ "rating": 4.7,
+ "reviews": 43,
+ "lat": 29.7022713,
+ "lng": -95.3697607,
+ "place_id": "ChIJZ4fiKx2_QIYRQQT_Rt_t3ws",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "taquiza",
+   "q_es": "¿Hacen taquizas para fiestas o eventos?",
+   "q_en": "Do they cater taquizas for parties?",
+   "answer_es": "Sí, un cliente cuenta que la dueña le dijo que hacen servicio de comida para fiestas.",
+   "answer_en": "Yes. One customer said the owner told them she caters parties.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "owner said she even caters parties.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-02"
+    }
+   ]
+  },
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "answer_es": "Los clientes mencionan tacos de puerco, pollo y pastor, además de papas con asada, gorditas de chicharrón y tocino con huevo.",
+   "answer_en": "Reviewers ordered pork, chicken, and al pastor tacos. They also mention asada fries, chicharrón gorditas, and bacon and eggs.",
+   "stance": "dato",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "Las gorditas de chicharon en salsa verde",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-11-04"
+    },
+    {
+     "text": "The pork and chicken tacos were really tasty",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-12-20"
+    }
+   ]
+  },
+  {
+   "id": "tortillas",
+   "q_es": "¿Las tortillas son caseras? ¿Maíz o harina?",
+   "q_en": "Are the tortillas homemade? Corn or flour?",
+   "answer_es": "Sí, un cliente dice que las tortillas son caseras y que están bien suavecitas.",
+   "answer_en": "One customer says the tortillas are homemade and really soft.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Homemade tortillas are so soft and delicious.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-08"
+    }
+   ]
+  },
+  {
+   "id": "salsas",
+   "q_es": "¿Qué salsas traen y pican?",
+   "q_en": "What salsas do they bring, and are they spicy?",
+   "answer_es": "Mencionan salsa roja y salsa verde. La roja sí pica bastante, según un cliente, y la verde la sirven con las gorditas de chicharrón.",
+   "answer_en": "One reviewer warns that the red sauce is pretty hot. Another had green salsa on their chicharrón gorditas.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Las gorditas de chicharon en salsa verde",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-11-04"
+    },
+    {
+     "text": "go ez on the red sauce it's 🔥 hot",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-11"
+    }
+   ]
+  },
+  {
+   "id": "pago",
+   "q_es": "¿Aceptan tarjeta o solo efectivo?",
+   "q_en": "Do they take cards or cash only?",
+   "answer_es": "Sí, aceptan tarjetas de crédito y débito.",
+   "answer_en": "You can pay with a credit or debit card.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "They do take debit/credit cards.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-12-30"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "slug": "majestic-events",
+ "hub": "salones-de-fiestas",
+ "name": "Majestic Events",
+ "category": "Recinto para eventos",
+ "address": "828 Lathrop St, Houston, TX 77020",
+ "phone": "+1832-736-7374",
+ "website": "https://tinyurl.com/Majestic-Events",
+ "rating": 4.9,
+ "reviews": 35,
+ "lat": 29.7736855,
+ "lng": -95.3015022,
+ "place_id": "ChIJz8-KprC9QIYRLEmG50m79pE",
+ "n_answers": 7,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Los clientes dicen que hay buen espacio para estacionarse. A una familia le alcanzó para su fiesta. Las reseñas no dicen si es gratis.",
+   "answer_en": "Guests say there’s plenty of parking, and one reviewer had enough spots for a private family event. Nobody mentioned whether parking is free.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "buen espacio, estacionamiento amplio y seguro.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-01"
+    },
+    {
+     "text": "Parking is enough for private family events and very accessible from highway.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-25"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una persona que hizo ahí su baby shower dice que el aire acondicionado funcionó bien.",
+   "answer_en": "One guest said the AC worked well during their baby shower.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The tables & coolers they provide are helpful! AC works good 😊",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-09"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Un cliente dijo que el estacionamiento le pareció seguro. Las reseñas no dicen si hay vigilancia ni cómo es la seguridad en la zona.",
+   "answer_en": "One reviewer described the parking lot as safe. There’s no mention of security staff or how safe the surrounding area is.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "buen espacio, estacionamiento amplio y seguro.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-01"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una persona que rentó el salón dice que ahí le dieron mesas. Las reseñas no aclaran si también incluyen sillas o manteles.",
+   "answer_en": "One guest said the venue provided tables. The reviews don’t say whether chairs or linens are included.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The tables & coolers they provide are helpful!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-09"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, tiene cocina. A una familia le resultó suficiente para su fiesta de graduación.",
+   "answer_en": "Yes, there’s a kitchen. One reviewer said it worked well for their graduation party.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Kitchen was plentiful for our graduation party.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-25"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varios clientes dicen que el personal y los dueños fueron atentos y estuvieron al pendiente cuando necesitaron ayuda. Un cliente contó que no le contestaron cuando tenía cita y que tardaron al menos un mes en responderle el correo a su esposa.",
+   "answer_en": "Most reviewers who mentioned the staff or owners found them friendly and available when they needed help. One reviewer couldn’t reach anyone for a scheduled appointment and said it took at least a month to get a reply to his wife’s email.",
+   "stance": "mixto",
+   "mentions": 19,
+   "quotes": [
+    {
+     "text": "La atención muy amable del personal, todo muy claro y preciso a la hora de firmar el contrato.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-01"
+    },
+    {
+     "text": "Terrible communication had an appointment today at 10 couldn’t even answer their phone or reply to my message wasted my time.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-07"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varios clientes dicen que el salón tiene un precio accesible, pero ninguno dice cuánto pagó.",
+   "answer_en": "Several people found the rental affordable. None of them gave a dollar amount.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Excelente salón de fiesta para eventos, los precios accesibles",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-07"
+    },
+    {
+     "text": "Was a great affordable option for us and the space was wonderful!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-15"
+    }
+   ]
+  }
+ ]
+}

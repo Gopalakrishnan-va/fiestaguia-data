@@ -1,0 +1,149 @@
+{
+ "slug": "bayou-city-event-center",
+ "hub": "salones-de-fiestas",
+ "name": "Bayou City Event Center",
+ "category": "Recinto para eventos",
+ "address": "9401 Knight Rd, Houston, TX 77045",
+ "phone": "+1281-501-6720",
+ "website": "http://www.bayoucityeventcenter.com/",
+ "rating": 4.6,
+ "reviews": 1796,
+ "lat": 29.667984599999997,
+ "lng": -95.3990427,
+ "place_id": "ChIJrXu49q3qQIYRFNTVyLXLUbw",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Hay bastante estacionamiento y una reseña dice que es gratis. Otra menciona que hay cajones accesibles.",
+   "answer_en": "Reviewers describe a big parking lot with plenty of spaces. One says parking was free, and another mentions accessible spots.",
+   "stance": "si",
+   "mentions": 11,
+   "quotes": [
+    {
+     "text": "Lots of free parking. Room for vendors",
+     "lang": "en",
+     "rating": 4,
+     "date": "2026-10-17"
+    },
+    {
+     "text": "the parking lot was also spacious, and did provide disability accessible parking.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-05"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una reseña cuenta que hubo una boda con más de 1,100 invitados, y otra dice que en una cena de 500 a 600 personas sobró espacio.",
+   "answer_en": "One guest attended a wedding here with upward of 1,100 people. Another said there was plenty of room at a dinner for 500 to 600.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "We went to a wedding that had about 1100+ guests.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-10"
+    },
+    {
+     "text": "Dinner held here for 500-600 people. Plenty of room inside",
+     "lang": "en",
+     "rating": 4,
+     "date": "2026-08-23"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una persona dice que el aire acondicionado estaba trabajando a todo lo que daba, pero que adentro no se sentía.",
+   "answer_en": "One guest said the AC was working hard, but they couldn't feel it inside.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the air conditioner was working overtime and couldn't 😞 be felt.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una persona encontró los baños limpios y bien surtidos de papel, jabón y toallas de papel.",
+   "answer_en": "One guest found the restrooms clean and well stocked, and saw someone cleaning them on every visit.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The restrooms were clean and they were stocked with toilet paper.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-09"
+    },
+    {
+     "text": "Soap and paper towels were readily available.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-09"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "En una graduación, una persona calificó la seguridad de excelente. Otra cuenta que hacen rondines en el estacionamiento para prevenir delitos.",
+   "answer_en": "A graduation guest praised the security, and someone who's been involved in several events said the venue checks the parking lot to deter crime.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "muy limpio muy ordenado todo Excelente seguridad",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-05-28"
+    },
+    {
+     "text": "They run checks of the parking lot to deter crime.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-13"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Hay quienes dicen que el personal fue atento y sirvió rápido. Una persona sintió que se apresuraron a retirar los platos, y otra cuenta que el gerente fue grosero.",
+   "answer_en": "Some guests praised the staff's attention to detail and quick meal service. One felt rushed when the plates were cleared, and another described the manager as rude.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "The owners and staff were amazing and have such attention to detol.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-23"
+    },
+    {
+     "text": "The manager is the rudes person we have ever met in my life.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-08-30"
+    }
+   ]
+  }
+ ]
+}

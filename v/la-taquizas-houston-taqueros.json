@@ -1,0 +1,91 @@
+{
+ "slug": "la-taquizas-houston-taqueros",
+ "hub": "taquizas",
+ "name": "La Taquizas Houston Taqueros",
+ "category": "Servicio de catering",
+ "address": "9661-B, Aldine Westfield Rd, Houston, TX 77093",
+ "phone": "+1832-301-7060",
+ "website": "https://lataquizas.com/",
+ "rating": 3.6,
+ "reviews": 17,
+ "lat": 29.8516044,
+ "lng": -95.3500126,
+ "place_id": "ChIJRZTzAs25QIYRdWstuLvdpKM",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "taquiza",
+   "q_es": "¿Hacen taquizas para fiestas o eventos?",
+   "q_en": "Do they cater taquizas for parties?",
+   "answer_es": "Sí, hacen taquizas para eventos de todo tipo.",
+   "answer_en": "Yes, they do taquizas for all kinds of events.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "trabajamos para eventos de toda ocacion llamamos.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2018-04-14"
+    },
+    {
+     "text": "The best taquiza in town highly reconmended",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-12-19"
+    }
+   ]
+  },
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales a la hora acordada?",
+   "q_en": "Do they arrive on time?",
+   "answer_es": "Sí, un cliente cuenta que llegaron a tiempo.",
+   "answer_en": "One reviewer says they showed up on time.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Friendly, on time , food was amazing!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-05-25"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta por persona o por paquete?",
+   "q_en": "How much per person or per package?",
+   "answer_es": "A un cliente le dieron por teléfono un precio $300 más alto que el que vio en la página.",
+   "answer_en": "One reviewer was quoted $300 more over the phone than the price listed on the website.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Prices are $300 more than what is shown on their website",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-03-28"
+    }
+   ]
+  },
+  {
+   "id": "cotizar",
+   "q_es": "¿Se puede pedir o cotizar por teléfono?",
+   "q_en": "Can I order or get a quote by phone?",
+   "answer_es": "Sí, un cliente cuenta que le dieron precio por teléfono.",
+   "answer_en": "Yes, one reviewer got a quote over the phone.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the same prices she was giving me over the phone.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-03-28"
+    }
+   ]
+  }
+ ]
+}

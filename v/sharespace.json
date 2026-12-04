@@ -1,0 +1,309 @@
+{
+ "slug": "sharespace",
+ "hub": "salones-de-fiestas",
+ "name": "Sharespace",
+ "category": "Recinto para eventos",
+ "address": "2203 Preston St, Houston, TX 77003",
+ "phone": "+1713-842-9522",
+ "website": "http://www.sharespace.co/",
+ "rating": 4.5,
+ "reviews": 147,
+ "lat": 29.75518,
+ "lng": -95.35048259999999,
+ "place_id": "ChIJP9jMON--QIYRxQJ9E7GDBtU",
+ "n_answers": 14,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "El lote de al lado cobra. Una persona pagó $16 por carro y otra encontró que la máquina cobraba $20 aunque el letrero decía $5. También mencionan que hay pocos lugares en la calle y que en un evento faltó estacionamiento para los invitados.",
+   "answer_en": "Expect to pay if you use the adjoining lot. One guest paid $16 per car, and another was charged $20 at a machine despite a $5 sign. A few street spots were available at one event, and another reviewer said there wasn’t enough parking for guests.",
+   "stance": "no",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "there were a few street parking spots available if you're lucky to get one.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-06"
+    },
+    {
+     "text": "We paid $16 in parking (EACH) for our cars to be vandalized.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-06-07"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "En un brunch estuvieron a gusto unas 40 personas, en un baby shower se sentaron cómodamente unas 100 y en una boda el espacio les quedó bien para unas 110.",
+   "answer_en": "Reviewers said the space comfortably held about 40 for a brunch and seated roughly 100 at a baby shower. A wedding reception with about 110 guests also fit well.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "roughly 100 people attended and were sat comfortably.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-06"
+    },
+    {
+     "text": "We had about 110 people, and it was perfect!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-02-06"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una persona dijo que el salón estaba caliente y que el aire acondicionado no logró refrescarlo.",
+   "answer_en": "One guest said the venue was hot and stayed that way.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": ".They need to do something about the a/c..The place was hot and it stayed hot.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2022-05-08"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una persona contó que hubo dos baños y nadie tuvo que esperar. En otro evento, algunos invitados necesitaron ayuda para subir y bajar el escalón de la entrada a cada baño.",
+   "answer_en": "One reviewer said two restrooms were enough to keep anyone from waiting. Another said some guests needed help getting past the high step at each restroom.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Two bathrooms is so necessary for events, which is a HUGE plus. (No one has to wait to use the restroom)",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-08-20"
+    },
+    {
+     "text": "Some of the guests needed help up and down from the large step into each restroom.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-06"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una persona contó que abrieron varios carros en el lote de al lado y que rompieron la ventana del suyo. Según esa reseña, el encargado del lote les dijo que eso pasaba seguido.",
+   "answer_en": "One guest reported that several cars were broken into in the adjoining paid lot, including their own. They said the lot attendant told them break-ins were a recurring problem.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "multiple cars had been broken in to at the connected PAID parking lot.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-06-07"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una persona que ayudó a planear un evento mencionó que había mesas para rentar y sillas disponibles.",
+   "answer_en": "An event planner mentioned that tables were available to rent and that the venue had chairs.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "table rentals, chairs, ladders to reach high places while decorating etc",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-05-02"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Sí, puedes poner tu propia decoración. Varias personas cuentan que decoraron el salón para su evento y que el espacio se presta para arreglarlo a tu gusto.",
+   "answer_en": "Yes, reviewers describe decorating the space themselves. Several liked how easy it was to set up the room the way they wanted.",
+   "stance": "si",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "Great place to work with...loved decorating it",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-05-27"
+    },
+    {
+     "text": "Spacious and a clean slate to decorate.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-08-20"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, dos personas mencionan que hay cocina.",
+   "answer_en": "Yes, two reviewers said the space had a kitchen.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Had everything we needed from a kitchen to a sweet stereo system.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-04-07"
+    },
+    {
+     "text": "There's a kitchen, bathrooms with showers washer and dryer and linens",
+     "lang": "en",
+     "rating": 4,
+     "date": "2020-01-31"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Un proveedor de máquinas de margaritas cuenta que trabaja con clientes de Sharespace. También mencionan un área para camiones de comida y una pareja contó que contrató a Tailored Moments para su recepción.",
+   "answer_en": "A margarita machine vendor said they work with Sharespace customers, and another reviewer spotted a food truck area. A couple also said they used Tailored Moments for their wedding reception.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "I rent Margarita machines and find Share Space a venue that cares for my customers!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-24"
+    },
+    {
+     "text": "Also has an area for food trucks, and parking on the side.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-09-30"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una pareja contó que tenía que pagar tiempo adicional para montar la noche anterior. También hubo sorpresas con el estacionamiento: a una persona le cobraron $20 aunque el letrero decía $5, y otras reportaron cobros de $113 y $120 relacionados con el inmovilizador.",
+   "answer_en": "One couple said they had to buy extra time to set up the night before. Guests also reported surprise parking costs, including a $20 machine charge at a lot marked $5 and charges of $113 and $120 related to booting.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Setting up the night before is almost impossible and you have to purchase the time to do so.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-11-06"
+    },
+    {
+     "text": "a lot that said $5.00 a day but once we paid at the machine it required $20",
+     "lang": "en",
+     "rating": 4,
+     "date": "2022-05-08"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Una pareja dijo que era muy difícil montar la noche anterior y que había que pagar por ese tiempo.",
+   "answer_en": "One couple said setting up the night before was hard to arrange and required booking extra time.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Setting up the night before is almost impossible and you have to purchase the time to do so.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-11-06"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una persona que usó el espacio para grabar dijo que había un equipo de sonido.",
+   "answer_en": "A reviewer who filmed there said the space had a stereo system.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Had everything we needed from a kitchen to a sweet stereo system.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-04-07"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, mencionan un patio donde las invitadas pasaron un rato y un porche que usaron para tomarse fotos.",
+   "answer_en": "Yes, guests mentioned hanging out on the patio and taking pictures on the porch.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "the girls and I enjoyed hanging out on the patio, which was a unique added touch to the venue.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-09-16"
+    },
+    {
+     "text": "Also the porch was the go to for photo ops",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-09-13"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varias personas dicen que el personal fue amable, atento y flexible. Una persona que hizo su boda ahí contó que la administración la trató con grosería cuando hubo un problema con el estacionamiento.",
+   "answer_en": "Several reviewers found the staff friendly, responsive, and easy to work with. One wedding customer said management was rude during a parking dispute.",
+   "stance": "mixto",
+   "mentions": 11,
+   "quotes": [
+    {
+     "text": "Their staff is so friendly and helpful.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-02-04"
+    },
+    {
+     "text": "Like the event space I do not like the management! Sneaky and rude!",
+     "lang": "en",
+     "rating": 2,
+     "date": "2022-02-25"
+    }
+   ]
+  }
+ ]
+}

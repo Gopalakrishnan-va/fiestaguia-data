@@ -1,0 +1,91 @@
+{
+ "slug": "mariachi-diamantes",
+ "hub": "mariachis",
+ "name": "Mariachi Diamantes",
+ "category": "Musician",
+ "address": null,
+ "phone": "+1832-531-3601",
+ "website": "https://mariachidiamantes.com/",
+ "rating": 4.8,
+ "reviews": 21,
+ "lat": 29.836095,
+ "lng": -95.44617439999999,
+ "place_id": "ChIJUbcdqRe9pyUR9Gn4UTdyC14",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí. Una persona que los ha contratado para varios eventos familiares cuenta que llegaron muy puntuales.",
+   "answer_en": "Yes. One reviewer who’s had them play at several family gatherings says they show up on time.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "han estado en muchos de mis eventos familiares, super ambiente y muy puntuales!!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-07-01"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Una persona cuenta que confirmó con el grupo el día del evento y que mandaron a otro mariachi en su lugar.",
+   "answer_en": "One customer says they confirmed with Mariachi Diamantes on the day of the event and a different band showed up to play.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I contacted this group & confirmed the day off & they send a replacement to play.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-02-02"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Las reseñas cuentan que han tocado en fiestas y reuniones familiares.",
+   "answer_en": "Customers mention having them play at parties and family get-togethers.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "han estado en muchos de mis eventos familiares",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-07-01"
+    },
+    {
+     "text": "le ponen ritmo a la fiesta",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-08-25"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, una reseña dice que cantan lo que les pidas.",
+   "answer_en": "Yes. One reviewer says you can ask them to sing whatever you’d like.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Anything you want them to sing.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-02-21"
+    }
+   ]
+  }
+ ]
+}

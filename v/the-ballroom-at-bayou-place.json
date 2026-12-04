@@ -1,0 +1,178 @@
+{
+ "slug": "the-ballroom-at-bayou-place",
+ "hub": "salones-de-fiestas",
+ "name": "The Ballroom at Bayou Place",
+ "category": "Recinto para eventos",
+ "address": "500 Texas Ave, Houston, TX 77002",
+ "phone": "+1713-400-1299",
+ "website": "http://www.theballroomatbayouplace.com/",
+ "rating": 4.5,
+ "reviews": 364,
+ "lat": 29.761777799999997,
+ "lng": -95.3666193,
+ "place_id": "ChIJaW_psDC_QIYRavG-5RNbchc",
+ "n_answers": 7,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Hay valet y se puede estacionar en la calle. A unos les fue bien con el valet, pero otros dicen que es caro y tarda mucho, con una espera de 45 minutos en un caso. Varios batallaron para encontrar estacionamiento.",
+   "answer_en": "The venue offers valet, and one guest parked on the street. Some guests found valet efficient, while others called it pricey or slow, including one who waited 45 minutes. Several said parking was hard to find or confusing.",
+   "stance": "mixto",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "valet is expensive, takes way too long",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-01-11"
+    },
+    {
+     "text": "valet parking was efficient and catering staff was friendly",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-12-16"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una pareja hizo su recepción con unos 500 invitados y otra reseña cuenta de un evento para 480 atletas y familiares. En Curtain Call, el salón más chico, una familia celebró con 85 invitados y dice que el espacio les quedó perfecto.",
+   "answer_en": "One wedding reception had about 500 guests, and another group brought 480 athletes and family members. A family who booked the smaller Curtain Call space said it was a great fit for their 85 guests.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "My wife and I just had our wedding reception party here on the 8th of November of approximately 500 guests.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-14"
+    },
+    {
+     "text": "We celebrated in Curtain Call, their intimate space, which was perfect for our 85 guests.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-23"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "En una graduación hubo personal de seguridad que revisó a todos al entrar. Otra persona contó que le abrieron el carro cuando lo dejó estacionado en la calle.",
+   "answer_en": "One guest said security screened everyone at the entrance to a graduation party. Another reported a car break-in while parked on the street.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "They had security to search everyone who came in",
+     "lang": "en",
+     "rating": 4,
+     "date": "2023-06-01"
+    },
+    {
+     "text": "parked on street and our car was broken into",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-05-28"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "El salón tiene equipo de decoración y una bodega con muchas opciones para escoger. Una pareja cuenta que el equipo transformó el salón para su boda tal como lo querían.",
+   "answer_en": "The venue has a décor team and a warehouse full of options. One couple said the team transformed the room to give them the look they wanted for their wedding.",
+   "stance": "dato",
+   "mentions": 8,
+   "quotes": [
+    {
+     "text": "Their décor warehouse has endless options to choose from",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-05"
+    },
+    {
+     "text": "the decor team worked with them to completely transform the venue into what we wanted",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-04-26"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Las reseñas mencionan que el salón cuenta con equipo audiovisual y personal técnico propio.",
+   "answer_en": "Guests mention that the venue has its own AV systems and tech staff.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Their valet, designers, bar staff, service staff and in-house AV/tech is a notch above the rest.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-22"
+    },
+    {
+     "text": "Seated lunch, AV systems, Valet parking and great location!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-01-29"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, tiene un patio al aire libre y balcones con vista al distrito de teatros de Houston.",
+   "answer_en": "Yes, guests mention an outdoor patio and balconies overlooking Houston’s Theater District.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Very clean very nice. Has out door patio.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2026-07-07"
+    },
+    {
+     "text": "The balconies provide great views of Houstons theater district.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-04-28"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos dicen que el equipo es atento y que les ayudó hasta con cambios de último minuto. Otros cuentan que los trataron mal al pedir información o que los meseros no recogieron los platos durante una gala.",
+   "answer_en": "Many guests describe the staff as friendly, attentive, and flexible with last-minute requests. A few reported rude interactions when asking about the venue, and one gala guest said servers left the dinner plates on the table.",
+   "stance": "mixto",
+   "mentions": 30,
+   "quotes": [
+    {
+     "text": "everyone was so sweet and helpful and accommodating the entire planning process all the way until the day of.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-04"
+    },
+    {
+     "text": "servers never cleared the dinner plates so wasn't able to get to the dessert",
+     "lang": "en",
+     "rating": 4,
+     "date": "2024-02-15"
+    }
+   ]
+  }
+ ]
+}

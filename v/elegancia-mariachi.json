@@ -1,0 +1,68 @@
+{
+ "slug": "elegancia-mariachi",
+ "hub": "mariachis",
+ "name": "ELEGANCIA Mariachi",
+ "category": "Banda de música",
+ "address": null,
+ "phone": "+1281-797-4546",
+ "website": null,
+ "rating": 5,
+ "reviews": 3,
+ "lat": 29.836095,
+ "lng": -95.46119,
+ "place_id": "ChIJ_xrZbxY9JKcRm2ybpaWa4Z8",
+ "n_answers": 3,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí, un cliente les dio las gracias por llegar a tiempo a la serenata.",
+   "answer_en": "One customer said the band showed up on time for a serenade.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "les agraseco por su puntualidad y sus servicios",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-03"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Una familia cuenta que el mariachi sí tocó, aunque la familia cambió varias veces el horario y el lugar.",
+   "answer_en": "The band worked with one family through several schedule and venue changes and still played for them.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "a pesar de varios cambios de horario y de lugar por parte nuestra, siempre fueron pacientes y flexibles.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-13"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, una clienta quedó muy contenta con las canciones que les pidió.",
+   "answer_en": "One reviewer said they were really happy with how the band sang the songs they requested.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "quedé muy complacida con las canciones que pedi",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-21"
+    }
+   ]
+  }
+ ]
+}

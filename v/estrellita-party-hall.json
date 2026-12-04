@@ -1,0 +1,194 @@
+{
+ "slug": "estrellita-party-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Estrellita Party Hall",
+ "category": "Salón para eventos",
+ "address": "609 E Witcher Ln, Houston, TX 77076",
+ "phone": "+1281-330-6777",
+ "website": "https://www.facebook.com/estrellita.hall.5",
+ "rating": 4.6,
+ "reviews": 38,
+ "lat": 29.850392,
+ "lng": -95.3904036,
+ "place_id": "ChIJ_wHV4OG5QIYRxEY6457vtxQ",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Un cliente tuvo problemas con el estacionamiento y cuenta que su carro salió dañado.",
+   "answer_en": "One guest had trouble with the parking situation and said their car was damaged.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the poor parking situation caused damage on my vehicle",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-01-25"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Un cliente cuenta que el aire acondicionado falló durante su fiesta en verano.",
+   "answer_en": "One reviewer said the AC wasn’t working right during their summer party.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We had party in summer, and the air conditioning was malfunctioning.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-01-25"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una clienta dice que el personal le preparó la comida y le compró el pastel para su cumpleaños. Otra reseña menciona que el salón ofrece paquetes, sin detallar qué trae cada uno.",
+   "answer_en": "One birthday guest said the hall prepared the food and bought her cake. Another reviewer mentioned affordable packages but didn’t list what comes with them.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "la comida la que me prepararon excelente comida deliciosa y buen sazón",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-06-09"
+    },
+    {
+     "text": "excelentes paquetes que ofrecen que los hacen muy accesibles",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-01-02"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una familia cuenta que para su evento las mesas y las sillas ya estaban vestidas con mantelería.",
+   "answer_en": "One family said the tables and chairs already had linens for their event.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "las mesas y sillas tienen su mantel",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-09-08"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una clienta cuenta que en el salón le hicieron la decoración tal como se imaginaba el tema de su fiesta. Otras reseñas también elogian cómo quedó decorado el salón.",
+   "answer_en": "One guest said the hall brought her party theme to life just the way she pictured it. Another said the decorations made a birthday party look like a gala.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "e hicieron el tema exactamente como lo pensé!!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-08-05"
+    },
+    {
+     "text": "The decorations on that night looked like a Gala.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-01-05"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Un cliente dice que, ya empezada la fiesta, la dueña le agregó cargos por cosas que ya habían acordado, como el pastel.",
+   "answer_en": "One reviewer said the owner added charges in the middle of the party for things they’d already agreed on, including the cake.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "adding random charges for things we had already agreed on (during the party!) like the cake ?!",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-01-25"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "En una fiesta tocó la DJ Tóxica y la clienta quedó muy contenta con la música. La reseña no especifica si el DJ venía incluido.",
+   "answer_en": "One guest loved the music DJ Tóxica played at their party. The review doesn’t say whether the DJ came with the rental.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "la DJ Tóxica 👌 exelente complace la jente con su musica",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-11"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varios clientes dicen que Berenice y el personal son atentos y amables, y que les ayudan con ideas para la fiesta. Un cliente tuvo una mala experiencia con la dueña por cargos que le agregó durante el evento.",
+   "answer_en": "Several guests praised Berenice and the staff for being friendly and helpful with party planning. One reviewer had a bad experience with the owner over charges added during the party.",
+   "stance": "mixto",
+   "mentions": 18,
+   "quotes": [
+    {
+     "text": "la dueña del lugar muy amable y servicial, ella te ofrece su ayuda y también te da ideas y consejos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-02-22"
+    },
+    {
+     "text": "Very unprofessional and deceiving owner.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-01-25"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varios clientes dicen que rentar el salón les pareció económico y que hay paquetes accesibles. Ninguno da un precio concreto.",
+   "answer_en": "A few reviewers found the hall affordable, and one specifically praised the package prices. They didn’t give a dollar amount.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Los mejores precios y muy rica comida en este salon",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-01-05"
+    },
+    {
+     "text": "excelentes paquetes que ofrecen que los hacen muy accesibles",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-01-02"
+    }
+   ]
+  }
+ ]
+}

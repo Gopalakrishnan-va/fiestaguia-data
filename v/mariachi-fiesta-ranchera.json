@@ -1,0 +1,97 @@
+{
+ "slug": "mariachi-fiesta-ranchera",
+ "hub": "mariachis",
+ "name": "Mariachi Fiesta Ranchera",
+ "category": "Banda de música",
+ "address": "7310, 7310 Sherman St, Houston, TX 77011",
+ "phone": "+1832-388-7848",
+ "website": "https://www.mariachisfiestaranchera.net/",
+ "rating": 4.2,
+ "reviews": 5,
+ "lat": 29.7350155,
+ "lng": -95.29440149999999,
+ "place_id": "ChIJy5mAsGq9QIYRl5tboQ92lRY",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Una clienta los esperaba a las 8:00 p. m. para una serenata y, cuando volvió a marcar a las 8:40 p. m., todavía no llegaban.",
+   "answer_en": "One customer booked a serenade for 8:00 p.m. and said the group still hadn’t arrived when she called at 8:40 p.m.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "le volví a marcar a las 8:40pm para saber por qué no habían llegado",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-12-20"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Una clienta dice que, cuando volvió a marcar a las 8:40 p. m. para saber por qué no habían llegado, ya no le contestaron.",
+   "answer_en": "A customer said her follow-up call at 8:40 p.m. went unanswered while she was waiting for the band.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "le volví a marcar a las 8:40pm para saber por qué no habían llegado y ya no me contesto",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-12-20"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Dos reseñas cuentan que el mariachi sí tocó aunque estaba lloviendo. Otra clienta dice que los contrató para una serenata a las 8:00 p. m. y que a las 8:40 p. m. todavía no llegaban.",
+   "answer_en": "Two reviewers said the band played through the rain. Another customer had a serenade booked for 8:00 p.m. and said the band still hadn’t arrived 40 minutes later.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "le volví a marcar a las 8:40pm para saber por qué no habían llegado",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-12-20"
+    },
+    {
+     "text": "it was raining the whole time at the cemetery and they were troopers.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-05-25"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Una reseña cuenta que tocaron en el cementerio por el cumpleaños de su papá. Otra clienta dice que contrató una serenata para su hija que cumplió 15 años y que, 40 minutos después de la hora acordada, todavía no llegaban.",
+   "answer_en": "One reviewer had the band play at the cemetery on their dad’s birthday. Another booked a serenade for her daughter’s 15th birthday and said the group still hadn’t arrived 40 minutes after the scheduled time.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "me da tristeza por que era para mi hija que cumplió quince años",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-12-20"
+    },
+    {
+     "text": "Mariachi Ranchera did a amazing job for my dad on his birthday 05/22/2021, it was raining the whole time at the cemetery",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-05-25"
+    }
+   ]
+  }
+ ]
+}

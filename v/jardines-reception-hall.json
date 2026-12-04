@@ -1,0 +1,172 @@
+{
+ "slug": "jardines-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "JARDINES RECEPTION HALL",
+ "category": "Recinto para eventos",
+ "address": "6959 Harwin Dr. Ste 103, Houston, TX 77036",
+ "phone": "+1832-613-5296",
+ "website": "https://jardinesreceptionhall.com/",
+ "rating": 4.8,
+ "reviews": 49,
+ "lat": 29.717647999999997,
+ "lng": -95.50506299999999,
+ "place_id": "ChIJL5GpnFLDQIYRAzMXVoJEmnE",
+ "n_answers": 7,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña menciona que hay estacionamiento. No dice si hay suficientes lugares ni si es gratis.",
+   "answer_en": "One reviewer mentions parking at the hall. They don’t say how many spots there are or whether it’s free.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "MUY CERCA DE TODAS PARTES, EXCELENTE SERVICIO, Y PARQUEOS.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-06-29"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una clienta contrató un paquete con todo incluido. En distintos eventos, las familias cuentan que tuvieron comida, pastel, DJ y meseros, pero no detallan qué trae cada paquete.",
+   "answer_en": "One customer says she booked an all-inclusive package. Across different parties, reviewers mention food, cake, a DJ, and servers, though they don’t spell out what comes with each package.",
+   "stance": "dato",
+   "mentions": 14,
+   "quotes": [
+    {
+     "text": "Su paquete todo incluido me facilitó la vida y me dejó un recuerdo precioso.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-24"
+    },
+    {
+     "text": "The food and cake were amazing, the hora loca show and party bus were exactly what my daughter wanted",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-23"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Dos familias cuentan que Jorge les consiguió más mesas y sillas cuando las necesitaron. Otra reseña menciona las mesas de una quinceañera, pero ninguna aclara si la mantelería va incluida.",
+   "answer_en": "Two customers say Jorge helped them add tables and chairs for their guests. The reviews don’t say whether linens come with the rental.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Desde el decor.. las mesas.. todo nos encanto.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-04-12"
+    },
+    {
+     "text": "he was there to help us accommodate the unexpected guests with more tables and chairs.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-07"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Varias familias quedaron contentas con la decoración de sus fiestas. Las reseñas no aclaran si va incluida al rentar el salón o si puedes llevar la tuya.",
+   "answer_en": "Guests and hosts liked how the hall was decorated for their events. They don’t say whether decorating is included or if you can bring your own.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "con una decoración elegante y bien cuidada que le dio un toque mágico al evento.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-07-10"
+    },
+    {
+     "text": "I was very pleased with the decorations, vendors, servers and the attentiveness of Mr.Jorge on our big day!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-19"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Cuatro reseñas mencionan al DJ, y una dice que era del salón. No queda claro si el DJ o el equipo de sonido van incluidos en todos los paquetes.",
+   "answer_en": "Several parties had a DJ, and one reviewer specifically calls him the venue’s DJ. The reviews don’t say whether a DJ or sound system comes with every booking.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "La decoración, la comida, el DJ, el pastel y absolutamente todo estuvo espectacular.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-29"
+    },
+    {
+     "text": "Their DJ had awesome music and had everyone dancing all night.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-07"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchas familias dicen que Jorge y su equipo fueron atentos y que les ayudaron cuando surgió algún detalle. Una persona dijo que las empleadas estaban de mal humor y otra comentó que tardaron en servir la comida.",
+   "answer_en": "Most reviewers who mention the staff say Jorge and his crew were friendly and quick to help. One customer complained about the staff’s attitude, and another said food service was slow.",
+   "stance": "mixto",
+   "mentions": 20,
+   "quotes": [
+    {
+     "text": "siempre atentos, amables y dispuestos a ayudar en todo momento.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-04-22"
+    },
+    {
+     "text": "maybe it wouldn't be bad to coordinate better with the waiters because the food service was slow",
+     "lang": "en",
+     "rating": 4,
+     "date": "2024-11-22"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una familia dice que los precios son razonables y que el salón trabaja contigo. Otra cuenta que al principio dudó por el gasto, pero sintió que valió la pena. Ninguna da una cantidad.",
+   "answer_en": "One reviewer found the prices reasonable, and another felt the event was worth the cost. Neither gave a dollar amount.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "los precios tambien son muy razonables y trabajan contigo.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-04-12"
+    },
+    {
+     "text": "en verdad si en algún momento dude por cuestión $$ déjenme decirles que todo todo valió la pena",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-05-19"
+    }
+   ]
+  }
+ ]
+}

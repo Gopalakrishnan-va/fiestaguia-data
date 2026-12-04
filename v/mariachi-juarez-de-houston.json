@@ -1,0 +1,206 @@
+{
+ "slug": "mariachi-juarez-de-houston",
+ "hub": "mariachis",
+ "name": "Mariachi Juarez de Houston",
+ "category": "Musician",
+ "address": null,
+ "phone": "+1346-818-9288",
+ "website": "https://www.mariachijuarezdehouston.us/",
+ "rating": 4.2,
+ "reviews": 62,
+ "lat": 29.873420399999997,
+ "lng": -95.38351949999999,
+ "place_id": "ChIJXbtEfjzWImURtJV0fUvofoE",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Varios clientes dicen que llegaron a tiempo. Otros reportan retrasos de 1 hora y 15 minutos a más de 3 horas, y algunos dicen que el grupo contratado nunca llegó.",
+   "answer_en": "Several customers say the band was right on time. Others waited anywhere from 1 hour and 15 minutes to over 3 hours, and some say the band they booked never showed up.",
+   "stance": "mixto",
+   "mentions": 20,
+   "quotes": [
+    {
+     "text": "Llegaron puntuales y bien vestidos.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-03"
+    },
+    {
+     "text": "They arrived an hour and 15 minutes late.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-05-17"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Un cliente cuenta que el grupo cumplió con todo lo acordado y hasta hizo más. Otros dicen que les mandaron otro mariachi, que el grupo no llegó o que faltaron los detalles incluidos en el paquete.",
+   "answer_en": "One reviewer says they did everything they were supposed to and more. Others report that the booked band never showed up, a different group was sent, or items promised in the package were missing.",
+   "stance": "mixto",
+   "mentions": 13,
+   "quotes": [
+    {
+     "text": "el paquete acordado era con un ramo de Flores, una botella de vino y un regalo mas.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-05-11"
+    },
+    {
+     "text": "Amazing group, on time, did everything they were supposed to and more.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-07"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Los clientes cuentan que tocaron en cumpleaños, una boda, una torna boda, un funeral y una fiesta sorpresa. También hay reseñas de contrataciones para el Día de las Madres.",
+   "answer_en": "Reviews mention performances at birthday parties, a wedding, a post-wedding celebration, a funeral, and a surprise party. Customers also booked them for Mother’s Day.",
+   "stance": "dato",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "Celebramos nuestra torna boda y el cumpleaños de mi amorsito",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-03"
+    },
+    {
+     "text": "Hired for a mothers day party.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-05-11"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Una persona cuenta que pudo elegir sus canciones favoritas. Otra dice que empezaron una canción que pidió y se pasaron a otra, y hay clientes que dicen que el grupo de reemplazo no se sabía varias de las que pidieron.",
+   "answer_en": "One customer got to pick their favorite songs. Another says the band switched partway through a song they chose, and some reviewers say the fill-in musicians didn’t know the songs people requested.",
+   "stance": "mixto",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "me dieron la opción de elegir el color del moño , mis canciones favoritas",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-05-20"
+    },
+    {
+     "text": "transition the song you chose into another random song.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-05-17"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "answer_es": "Un cliente dice que dio un depósito para contratar a un grupo específico. Las reseñas no dicen si devuelven el depósito cuando el cliente cancela.",
+   "answer_en": "One reviewer says they put down a deposit for a specific group of musicians. The reviews don’t say whether you get it back if you cancel.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "it wasn’t the group of guys that were requested and gave a deposit for.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-05-11"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Dos clientes cuentan que mandaron serenatas, una para su hermana y otra para su mamá. En ambos casos el mariachi llevó flores, y las reseñas no aclaran si las serenatas fueron sorpresa.",
+   "answer_en": "Two reviewers arranged serenades for family members, and both recipients got flowers. Neither reviewer says whether the serenade was a surprise.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Le envie una serenata a mi hermana desde Colombia y quedo muy feliz",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-19"
+    },
+    {
+     "text": "le traje serenata a mi mamá y no solo le cantaron hermoso si no le llevaron un ramo de rosas eternas",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-05-15"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Qué traje o vestuario usan?",
+   "q_en": "What do they wear?",
+   "answer_es": "Varios clientes dicen que los músicos llegaron bien vestidos y se veían profesionales. A una persona le dieron a escoger el color del moño.",
+   "answer_en": "Reviewers say the musicians looked sharp, and one customer got to choose the color of their bow ties.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "me dieron la opción de elegir el color del moño",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-05-20"
+    },
+    {
+     "text": "Looked very sharp and Professional.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-04"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Llevan sonido y micrófono?",
+   "q_en": "Do they bring a sound system and mic?",
+   "answer_es": "Una reseña dice que el mariachi de reemplazo llevó una bocina. No se menciona un micrófono ni qué equipo lleva el grupo contratado.",
+   "answer_en": "One reviewer says the fill-in band brought a speaker. The reviews don’t specify whether Mariachi Juarez brings its own sound equipment or a microphone.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "con unos stands para sus tabletas y una bocina que parece que se la quitaron al vehiculo en el que viajaban.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-05-11"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "Un cliente dice que los precios se le hicieron muy accesibles. Las reseñas no dan una tarifa en dólares.",
+   "answer_en": "One reviewer thought the price was affordable and worth it. No one lists a dollar amount.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "los precios súper accesibles y vale la pena cada dólar gastar en ellos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-03-18"
+    }
+   ]
+  }
+ ]
+}

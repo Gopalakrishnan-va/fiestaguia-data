@@ -1,0 +1,298 @@
+{
+ "slug": "copacabana-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Copacabana Hall",
+ "category": "Salón de bodas",
+ "address": "7107 Navigation Blvd, Houston, TX 77011",
+ "phone": "+1713-282-9194",
+ "website": "https://copacabanahall.com/",
+ "rating": 4.8,
+ "reviews": 83,
+ "lat": 29.7432439,
+ "lng": -95.2962639,
+ "place_id": "ChIJh2oG7YS9QIYR0mrT2-N5wAk",
+ "n_answers": 13,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que hay bastante estacionamiento. En una boda, el valet fue gratis.",
+   "answer_en": "One reviewer said there was plenty of parking. A wedding guest said they had complimentary valet service.",
+   "stance": "si",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "friendly service with ample parking available",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-09"
+    },
+    {
+     "text": "they had complimentary valet parking",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una boda tuvo alrededor de 150 invitados, además del personal y los proveedores, y un baby shower tuvo más de 100. Las reseñas no dan el cupo máximo.",
+   "answer_en": "One couple hosted about 150 wedding guests, plus staff and vendors, and a baby shower host had more than 100 guests. Neither review gives the venue’s maximum capacity.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "With around 150 guests, plus catering staff, bartenders, the DJ, and other vendors",
+     "lang": "en",
+     "rating": 4,
+     "date": "2026-07-04"
+    },
+    {
+     "text": "especially when hosting for a party of 100 plus guest",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-25"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "En dos reseñas dicen que los baños estaban muy limpios. En una boda de unos 150 invitados, se hicieron filas largas porque solo había dos baños.",
+   "answer_en": "Two reviewers praised how clean the restrooms were. At a wedding with about 150 guests, the two restrooms had long lines throughout the evening.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Restrooms are very clean and the outside patio is amazing.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-06-09"
+    },
+    {
+     "text": "having only two restrooms led to long lines throughout the evening.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2026-07-04"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una reseña dice que el dueño ofrece servicio de seguridad para eventos.",
+   "answer_en": "One reviewer said the owner offers event security.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "funiture, balloons, backdrops, marquee letters, security, and even valet parking.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-06-06"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Hay paquetes de servicio completo y una opción para armar el evento a tu gusto. Una pareja contrató el paquete con bartenders del salón, otra dice que el salón puso el DJ y en un baby shower contrataron el servicio de meseros por separado.",
+   "answer_en": "Reviewers describe a choice between full-service and blank-canvas packages. One couple booked a package with in-house bartenders, another said the venue supplied their DJ, and a baby shower host hired the serving team separately.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "The venue offers full service packages as well as a blank canvas package.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-29"
+    },
+    {
+     "text": "We also chose the inclusive package with the in-house bartenders.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2026-07-04"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Sí puedes poner tu propia decoración. Una familia rentó el salón e hizo la suya, y en una boda el dueño ayudó a lograr la decoración que la pareja quería.",
+   "answer_en": "You can bring your own decorations. One baby shower host decorated the space themselves, and a wedding reviewer said the venue brought their vision to life.",
+   "stance": "si",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "we only purchased the venue package to Host Our Baby Shower and did our own decorations",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-25"
+    },
+    {
+     "text": "the decorations were unique and elegant.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Para un baby shower, el salón dejó que la familia trabajara con sus propios proveedores. Esa reseña no especifica si llevaron comida o bebida de fuera.",
+   "answer_en": "One baby shower host said the venue let them use their own vendors. They didn’t say whether that included outside food or drinks.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "allowed us to work with our vendors as well that we had for that day.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-05-07"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una pareja dice que pagar con tarjeta de crédito salía bastante más caro por la comisión y por eso pagó por Zelle. Para un baby shower, el dueño ofreció dejar entrar a preparar la noche anterior sin cobrar extra.",
+   "answer_en": "One couple switched to Zelle because of a sizable credit card processing fee. A baby shower host was offered access the night before to set up at no extra charge.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Paying by credit card comes with a significant processing fee, so we opted to pay through Zelle.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2026-07-04"
+    },
+    {
+     "text": "prepare in advance AND there was no additional charge.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-29"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Como se esperaba mal tiempo, el dueño le ofreció a una clienta entrar la noche anterior para preparar su baby shower. La reseña no da una hora de cierre.",
+   "answer_en": "With bad weather in the forecast, the owner offered one baby shower host the chance to set up the night before. The review doesn’t give an end time for events.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the owner extended an offer for me to come in the night before the event to prepare in advance",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-29"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "El salón puso el DJ para una boda. En una fiesta de cumpleaños, la familia destacó el sistema de sonido envolvente del salón.",
+   "answer_en": "One couple had a DJ provided by the venue, and a birthday party host praised its surround sound system.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "The DJ they provided knew exactly the kind of music we were looking for.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-23"
+    },
+    {
+     "text": "One of the standout features is their surround sound system",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-17"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, hay un patio amplio al aire libre con área de bar, tele y pérgola. Una familia dice que al rentar el salón también tuvo acceso al patio.",
+   "answer_en": "There’s a large outdoor patio with a bar area, TV, and pergola. One host said their booking gave them access to both the hall and the patio.",
+   "stance": "si",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "when you book you get the entire space the indoor area as well as the oversized patio area!!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-25"
+    },
+    {
+     "text": "The venue also has an amazing outdoor patio equipped with a TV and bar area.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-29"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que el personal es atento y servicial, y uno cuenta que Anthony se asegura de que haya suficiente gente para el evento. También hay quejas por acuerdos cancelados, problemas de comunicación y el trato del dueño a su equipo.",
+   "answer_en": "Many reviewers found the staff helpful and attentive, and one said Anthony makes sure you have enough people for your event. Others reported broken agreements, communication problems, or poor treatment of staff by the owner.",
+   "stance": "mixto",
+   "mentions": 39,
+   "quotes": [
+    {
+     "text": "Una vez que haces un compromiso con ellos simplemente te quedan mal y cancelan todo",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-03-06"
+    },
+    {
+     "text": "he'll make sure that you have all the people staff that you need and friendly service",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-09"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varios clientes dicen que el precio les pareció accesible, y a uno le dieron una cotización que le pareció buena comparada con otros salones. Ninguna reseña da una cantidad.",
+   "answer_en": "Several reviewers described the hall as affordable, and one said their quote compared well with other venues. No one shared a dollar amount.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "I called for a quote to book my next event here and the pricing was good compared to other halls.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-24"
+    },
+    {
+     "text": "They are very professional and offer fair pricing for such a large space.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-17"
+    }
+   ]
+  }
+ ]
+}

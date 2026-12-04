@@ -1,0 +1,183 @@
+{
+ "slug": "imperio-ballrooms-by-photomundo-event-planner",
+ "hub": "salones-de-fiestas",
+ "name": "Imperio Ballrooms by Photomundo Event Planner",
+ "category": "Recinto para eventos",
+ "address": "55 Cooper Rd, Houston, TX 77076",
+ "phone": "+1713-697-4365",
+ "website": "http://www.instagram.com/imperioballroom",
+ "rating": 4.4,
+ "reviews": 184,
+ "lat": 29.861524,
+ "lng": -95.38118539999999,
+ "place_id": "ChIJYcEf8By4QIYRndG2P3la2vg",
+ "n_answers": 8,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que el estacionamiento es amplio. No menciona si es gratis.",
+   "answer_en": "One reviewer said there was plenty of parking. They didn’t say whether it was free.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Amplio estacionamiento baños limpios bonitas decoraciones",
+     "lang": "es",
+     "rating": 3,
+     "date": "2024-12-24"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "A una persona le gustó mucho el aire acondicionado, pero otra dijo que hacía mucho calor.",
+   "answer_en": "One guest gave the AC five stars, while another said the hall was really hot.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "5 Stars to this Bad Ass Air Conditioner at Imperio Ballroom!!!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-06-15"
+    },
+    {
+     "text": "the ac sucked it was really hot",
+     "lang": "en",
+     "rating": 3,
+     "date": "2022-09-06"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Varias personas encontraron los baños limpios y una dijo que eran amplios. Otra comentó que faltaba papel, y nadie dijo cuántos baños había.",
+   "answer_en": "Guests described the restrooms as clean, and one said they were roomy. One reviewer said there wasn’t enough paper, and the reviews don’t give a restroom count.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Amplio estacionamiento baños limpios bonitas decoraciones",
+     "lang": "es",
+     "rating": 3,
+     "date": "2024-12-24"
+    },
+    {
+     "text": "the restrooms were big and clean.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-08"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "El equipo del salón decoró el Salón B para una fiesta, según una clienta. La reseña no aclara si la decoración venía en el paquete o si puedes llevar la tuya.",
+   "answer_en": "One customer said the venue’s team decorated Hall B for their event. They didn’t say whether it came with the booking or whether you can bring your own decorations.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They did a beautiful job on the decorating.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-06-23"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "En una quinceañera, un familiar llevó tequila. En otra, un proveedor contó que el equipo del salón lo ayudó con el programa para tomar fotos.",
+   "answer_en": "One reviewer said a relative brought tequila to the quinceañera. A vendor at another event said the venue helped them coordinate photos.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "mi primo llevo tequila para la quinceanera de mi sobrina",
+     "lang": "es",
+     "rating": 4,
+     "date": "2025-08-11"
+    },
+    {
+     "text": "excelente atención al cliente y muy buen trato a nosotros los vendors.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-28"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Cuatro reseñas mencionan un DJ en su evento, con opiniones distintas sobre cómo tocó. No dicen si el DJ o el equipo de sonido venían incluidos.",
+   "answer_en": "Four reviewers had a DJ at their event, and they had mixed experiences. None said whether the DJ or sound system was included in the rental.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Se adapto a el evento. Y nos avento un set sensacional!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-18"
+    },
+    {
+     "text": "The dj did not know what he was doing and had me stressing during the whole event!",
+     "lang": "en",
+     "rating": 2,
+     "date": "2023-04-02"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que el equipo fue amable y atento, y varios agradecen la ayuda de Elena. También hubo quejas sobre el trato en la barra y el servicio del DJ, y las reseñas no aclaran cuántas personas cubren cada evento.",
+   "answer_en": "Many guests said the staff were friendly and helpful, with several singling out Elena. A couple of customers complained about the bar staff or DJ, and the reviews don’t say how many staff members work each event.",
+   "stance": "mixto",
+   "mentions": 31,
+   "quotes": [
+    {
+     "text": "Elena es una persona muy amable muy atenta, recomiendo trabajar con ellos.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-12-02"
+    },
+    {
+     "text": "the staff from the bar were stealing the bottles of tequila we bought",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-04-21"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "A una persona le pareció muy bueno el precio, pero no dijo cuánto pagó.",
+   "answer_en": "One reviewer thought the pricing was great but didn’t give a dollar amount.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Pricing is great I just wished they would redo the ceiling and floor",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-01-07"
+    }
+   ]
+  }
+ ]
+}

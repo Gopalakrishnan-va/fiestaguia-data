@@ -1,0 +1,108 @@
+{
+ "slug": "alberto-s-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Alberto's Reception Hall",
+ "category": "Recinto para eventos",
+ "address": "Houston, Texas 77063",
+ "phone": null,
+ "website": null,
+ "rating": 4.5,
+ "reviews": 11,
+ "lat": 29.720645599999997,
+ "lng": -95.5344889,
+ "place_id": "ChIJIbbf7R3DQIYRyX-92EVwicc",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una persona batalló para estacionarse porque el mecánico de al lado tenía el espacio ocupado con carros descompuestos.",
+   "answer_en": "One guest said there was nowhere to park because the mechanic next door had filled the space with broken-down cars.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "El estacionamiento fue un problema porque no hay! El mecánico de alado lo tiene ocupado de carros descompuestos.",
+     "lang": "es",
+     "rating": 3,
+     "date": "2021-08-12"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, hay cocina con refrigerador. Una persona encontró los dos sucios.",
+   "answer_en": "The hall has a kitchen and a fridge. One guest said both were dirty.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "La cocina sucia, el refrigerador sucio.",
+     "lang": "es",
+     "rating": 3,
+     "date": "2021-08-12"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "A una persona sí le devolvieron el depósito, pero Alberto se tardó.",
+   "answer_en": "One reviewer got their deposit back, but Alberto was late returning it.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Alberto estuvo tarde todo el tiempo hasta para regresar el deposito.",
+     "lang": "es",
+     "rating": 3,
+     "date": "2021-08-12"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "El día del evento, a una persona le abrieron una hora y media tarde, y eso le atrasó el día.",
+   "answer_en": "One reviewer said the person in charge let them in an hour and a half late on the day of their event.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "El día de mi evento él estaba fuera de la ciudad y la persona encargada me abrió 1:30 tarde.",
+     "lang": "es",
+     "rating": 3,
+     "date": "2021-08-12"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Una persona dijo que la trataron muy bien. Otra dijo que Alberto fue flexible y buena onda, aunque le abrieron tarde y tuvo que pedir que limpiaran.",
+   "answer_en": "One guest praised the way they were treated. Another found Alberto friendly and flexible but said they were let in late and had to ask for the hall to be cleaned.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Perfecto muy buen trato 100% recomendado",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-08-26"
+    },
+    {
+     "text": "Alberto fue flexible y buena honda todo el tiempo. Falta profesionalismo para entregar el lugar limpio, listo y puntual.",
+     "lang": "es",
+     "rating": 3,
+     "date": "2021-08-12"
+    }
+   ]
+  }
+ ]
+}

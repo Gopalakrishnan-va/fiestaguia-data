@@ -1,0 +1,223 @@
+{
+ "slug": "mariachi-mensajeros-de-mi-tierra-mariachi-en-houston-hired-m",
+ "hub": "mariachis",
+ "name": "Mariachi Mensajeros de Mi Tierra,Mariachi en Houston, Hired Mariachi Band,Mariachi para Evento,Mariachi in Houston Tx",
+ "category": "Musician",
+ "address": "8411 Bonner Dr, Houston, TX 77017",
+ "phone": "+1832-718-2440",
+ "website": "https://www.mariachimensajero.com/inicio",
+ "rating": 5,
+ "reviews": 40,
+ "lat": 29.685004,
+ "lng": -95.2592334,
+ "place_id": "ChIJf74PLgS9QIYR1lcdVpHLAKg",
+ "n_answers": 10,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí, los clientes cuentan que llegaron a tiempo. Para una serenata sorpresa, hasta llegaron temprano.",
+   "answer_en": "Yes, reviewers say the band showed up on time. They even got there early for a surprise serenade.",
+   "stance": "si",
+   "mentions": 13,
+   "quotes": [
+    {
+     "text": "Exelente presentación son muy puntuales",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-08-02"
+    },
+    {
+     "text": "They got there early for a surprise serenade",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-10-06"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Sí, dos clientes dicen que la comunicación fue rápida.",
+   "answer_en": "Two reviewers say they heard back quickly from the band.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Super fast communication, easy to work with",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-20"
+    },
+    {
+     "text": "They communicated with me very well and fast.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-21"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Los han contratado para cumpleaños, una recepción de boda, un aniversario de bodas de 50 años, una pedida de mano y una celebración de vida. También han tocado en fiestas privadas y en una serenata sorpresa.",
+   "answer_en": "Customers have booked them for birthday parties, a wedding reception, a 50th wedding anniversary, a proposal, and a celebration of life. They've also played private parties and a surprise serenade.",
+   "stance": "dato",
+   "mentions": 15,
+   "quotes": [
+    {
+     "text": "Gracias por trabajar conmigo para hacerle una fiesta inolvidable a mi novia.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-02-03"
+    },
+    {
+     "text": "We hired them for our wedding reception entrance for one hour and our family loved it!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-02"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, varios clientes dicen que tocaron todas las canciones que les pidieron.",
+   "answer_en": "Yes, reviewers say the band played every song they asked for.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "they were able to perform all the songs we requested",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-20"
+    },
+    {
+     "text": "Sang every song we requested, 10/10 recommend!!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-02-23"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "answer_es": "Para una boda, el grupo aceptó un depósito por adelantado y recibió el resto el día del evento. Las reseñas no dicen si regresan el depósito cuando cancelas.",
+   "answer_en": "One wedding customer paid a deposit up front and the balance on the day of the event. The reviews don't say whether the deposit is refundable if you cancel.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "accepted the deposit upfront then payment day of",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-02"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Sí, los han contratado con poco aviso. Una persona reservó una serenata de cumpleaños en menos de 24 horas.",
+   "answer_en": "Yes, customers have booked them on short notice. One reviewer booked a birthday serenade less than 24 hours after reaching out.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "llegaron puntual aparte de que les avise con poco tiempo.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-01-15"
+    },
+    {
+     "text": "contacted them and in under 24 hours I was able to book my event.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-01-03"
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "answer_es": "Una pareja los contrató por una hora para la entrada a su recepción de boda.",
+   "answer_en": "One couple booked them for an hour to play at their wedding reception entrance.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We hired them for our wedding reception entrance for one hour",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-02"
+    }
+   ]
+  },
+  {
+   "id": "viajan",
+   "q_es": "¿Viajan fuera de Houston?",
+   "q_en": "Do they travel outside Houston?",
+   "answer_es": "Han tocado en Friendswood, Texas, para un cumpleaños de 70 años.",
+   "answer_en": "They played at a 70th birthday party in Friendswood, Texas.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "performing at my brother's 70th birthday party, in Friendswood, TX",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-02-02"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Sí, un cliente los contrató para una serenata sorpresa y cuenta que llegaron temprano.",
+   "answer_en": "Yes, one reviewer booked them for a surprise serenade and said they got there early.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They got there early for a surprise serenade",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-10-06"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Qué traje o vestuario usan?",
+   "q_en": "What do they wear?",
+   "answer_es": "Para un cumpleaños, el grupo usó el traje tradicional que pidió el cliente. Otra persona comentó que iban muy bien vestidos.",
+   "answer_en": "They wore the traditional suit one customer requested for a birthday party. Another reviewer said they were sharply dressed.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Vinieron a tiempo y usaron el traje traditional que pedimos!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-07-12"
+    },
+    {
+     "text": "Great performance, on time, sharply dressed and professional.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-03-07"
+    }
+   ]
+  }
+ ]
+}

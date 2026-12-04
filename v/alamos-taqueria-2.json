@@ -1,0 +1,103 @@
+{
+ "slug": "alamos-taqueria-2",
+ "hub": "taquizas",
+ "name": "Alamos taqueria #2",
+ "category": "Catering móvil",
+ "address": "1703 S Sgt Macario Garcia Dr, Houston, TX 77011",
+ "phone": "+1713-249-7298",
+ "website": null,
+ "rating": 4.5,
+ "reviews": 23,
+ "lat": 29.7473627,
+ "lng": -95.3000239,
+ "place_id": "ChIJ85JBsEu_QIYRpizgWoKOiqw",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "caliente",
+   "q_es": "¿La comida llega caliente y fresca?",
+   "q_en": "Does the food arrive hot and fresh?",
+   "answer_es": "Hay opiniones divididas sobre qué tan fresca está la comida. Unos clientes dicen que la comida o la carne estaba fresca, y otros dicen que la comida no estaba fresca o que los tacos no salieron calientes.",
+   "answer_en": "Reviews are split on freshness. Some customers say the food or meat tasted fresh, while others say the food wasn’t fresh, and one says the tacos weren’t hot.",
+   "stance": "mixto",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Consistently delicious and fresh food.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-06-06"
+    },
+    {
+     "text": "the tacos were super dry, and not hot at all. It seemed like they were reheated, definitely not fresh.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-06-07"
+    }
+   ]
+  },
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "answer_es": "Los clientes mencionan pollo en los sopes y tacos al pastor.",
+   "answer_en": "Reviewers mention chicken sopes and al pastor tacos.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Delicious Sopes!!! The chicken tasted fresh",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-11-08"
+    },
+    {
+     "text": "We always order pastor tacos and I swear they never disappoint.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-06-06"
+    }
+   ]
+  },
+  {
+   "id": "tortillas",
+   "q_es": "¿Las tortillas son caseras? ¿Maíz o harina?",
+   "q_en": "Are the tortillas homemade? Corn or flour?",
+   "answer_es": "A un cliente le pareció que la tortilla del sope sabía a hecha a mano.",
+   "answer_en": "One customer said the tortilla in their sope tasted handmade.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "and the totilla tasted handmade.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-11-08"
+    }
+   ]
+  },
+  {
+   "id": "salsas",
+   "q_es": "¿Qué salsas traen y pican?",
+   "q_en": "What salsas do they bring, and are they spicy?",
+   "answer_es": "Un cliente recomienda la salsa naranja picante con las gorditas. Otro dice que la salsa verde no picaba y sabía a agua.",
+   "answer_en": "One reviewer recommends the orange hot sauce with the gorditas. Another says the green salsa tasted watery and had no heat.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "I highly recommend getting the gorditas alongside orange hot sauce",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-26"
+    },
+    {
+     "text": "The salsa verde tasted like water, no flavor or spice at all",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-06-07"
+    }
+   ]
+  }
+ ]
+}

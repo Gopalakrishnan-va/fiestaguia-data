@@ -1,0 +1,177 @@
+{
+ "slug": "gulf-coast-entertainment",
+ "hub": "mariachis",
+ "name": "Gulf Coast Entertainment",
+ "category": "Agencia de espectáculos",
+ "address": "3201 Allen Pkwy #275, Houston, TX 77019",
+ "phone": "+1713-523-7004",
+ "website": "http://www.gulfcoastentertainment.com/",
+ "rating": 5,
+ "reviews": 24,
+ "lat": 29.759636699999998,
+ "lng": -95.3992316,
+ "place_id": "ChIJS5E10pXAQIYRDvPyet8njIE",
+ "n_answers": 8,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí. Una clienta cuenta que todos los músicos de su boda estuvieron a tiempo y que el pianista llegó puntual a la cena de ensayo.",
+   "answer_en": "Yes. One wedding customer said all the musicians were on time, including the pianist for the rehearsal dinner.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The piano player was prompt, very kind, and so talented.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-08"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "En una boda, la banda tocó todas las canciones que le pidieron. Otra clienta cuenta que, cuando quiso salirse de un contrato con una banda, Annie la ayudó y le consiguió un reemplazo.",
+   "answer_en": "One couple said the band played every song they requested. Another customer said Annie helped them get out of a band contract and lined up a replacement when they asked to switch.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "They made sure to play all our requests",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-28"
+    },
+    {
+     "text": "The \"backup\" band she lined up-somewhat at the last minute-was better than the primary band!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-08-14"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Los clientes cuentan que han contratado música para bodas, cenas de ensayo y eventos de empresas. También mencionan fiestas de debutantes, aniversarios, Navidad, Halloween y una carne asada para celebrar que alguien se hizo ciudadano.",
+   "answer_en": "Customers booked musicians for weddings, rehearsal dinners, company events, and holiday parties. One family also hired them for debutante parties, anniversaries, and a barbecue to celebrate someone becoming a U.S. citizen.",
+   "stance": "dato",
+   "mentions": 13,
+   "quotes": [
+    {
+     "text": "I needed a piano player for our rehearsal dinner and a gospel choir for our ceremony",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-08"
+    },
+    {
+     "text": "My company used Gulf Coast for a corporate event.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-08-05"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí. Una pareja cuenta que The After Party tocó todas las canciones que pidió, y otra clienta dice que el pianista de su cena de ensayo aceptó peticiones.",
+   "answer_en": "Yes. The After Party played every request at one wedding, and a pianist took requests at a rehearsal dinner.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "They made sure to play all our requests",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-28"
+    },
+    {
+     "text": "He kept the atmosphere lively, elegant, and fun and even took requests!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-08"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Una clienta cuenta que Annie le consiguió una banda de reemplazo cuando ya se acercaba la fiesta de debutantes. Dice que empezó a buscar el cambio un par de meses antes del evento.",
+   "answer_en": "One customer said Annie found a replacement band on what she described as somewhat short notice. The customer started looking to switch a couple of months before the debutante party.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The \"backup\" band she lined up-somewhat at the last minute-was better than the primary band!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-08-14"
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "answer_es": "Una pareja contrató al Mariachi Los Gallitos para la hora del cóctel de su boda.",
+   "answer_en": "One couple booked Mariachi Los Gallitos to play during their wedding cocktail hour.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We hired Mariachi Los Gallitos for our cocktail hour during our April 2023 wedding",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-08-23"
+    }
+   ]
+  },
+  {
+   "id": "viajan",
+   "q_es": "¿Viajan fuera de Houston?",
+   "q_en": "Do they travel outside Houston?",
+   "answer_es": "Sí consiguen músicos para eventos fuera de Houston. Una clienta dice que Gulf Coast Entertainment le ayudó a contratar grupos para eventos de empresa en Washington, D. C.",
+   "answer_en": "They can book acts outside Houston. One customer says Gulf Coast Entertainment helped book entertainment for corporate events in Washington, D.C.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They have also helped book a number of acts for corporate events I planned in both Houston and Washington DC.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-08-05"
+    }
+   ]
+  },
+  {
+   "id": "ingles",
+   "q_es": "¿Pueden cantar en inglés o tocar música que no sea mariachi?",
+   "q_en": "Can they sing in English or play non-mariachi music?",
+   "answer_es": "Sí ofrecen música de otros géneros. Los clientes mencionan un coro góspel, una banda de metales y grupos que tocaron de varios estilos.",
+   "answer_en": "Yes, they book acts that play other styles of music. Customers mention a gospel choir, a brass band, and bands that played a mix of genres.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "I needed a piano player for our rehearsal dinner and a gospel choir for our ceremony",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-08"
+    },
+    {
+     "text": "We contracted the Hustler's brass band to have a second line for my daughter's wedding.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-12-03"
+    }
+   ]
+  }
+ ]
+}

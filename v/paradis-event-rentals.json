@@ -1,0 +1,120 @@
+{
+ "slug": "paradis-event-rentals",
+ "hub": "salones-de-fiestas",
+ "name": "PARADIS Event Rentals",
+ "category": "Recinto para eventos",
+ "address": "8282 Bellaire Blvd #140, Houston, TX 77036",
+ "phone": "+1346-240-4412",
+ "website": "https://paradiseventcenter.wixsite.com/paradiseventhouston",
+ "rating": 4.6,
+ "reviews": 71,
+ "lat": 29.705807099999998,
+ "lng": -95.5324789,
+ "place_id": "ChIJv_q8s-_CQIYR4ZLh06J66LQ",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Un cliente comentó que el estacionamiento le quedó muy chico. Las reseñas no dicen si es gratis.",
+   "answer_en": "One reviewer felt the parking lot was much too small. There’s no mention of whether parking is free.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Parking lot is way to small.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-03-02"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una clienta dice que ofrecen un paquete completo y otra cuenta que lo pudo ajustar a su boda. Para un baby shower, el personal se encargó de la decoración, el pastel, la comida y la limpieza.",
+   "answer_en": "A wedding reviewer says the all-inclusive packages can be customized. At one baby shower, the team handled the decorations, cake, food, and cleanup.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "te ofrecen el paquete completo y uno no se tiene que preocupar de nada",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-10-20"
+    },
+    {
+     "text": "they took care of everything from the decorations to the cake, the food and the cleanup.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-12-11"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Hay clientes que cuentan que el salón se encargó de decorar y que hay opciones para escoger. Las reseñas no aclaran si siempre va incluida o si puedes llevar tu propia decoración.",
+   "answer_en": "Reviewers mention several decorating options, and one family had the venue handle the decorations for their baby shower. It’s unclear whether every rental includes decorating or whether you can bring your own.",
+   "stance": "dato",
+   "mentions": 14,
+   "quotes": [
+    {
+     "text": "me gusto mucho la decoración lo bueno de todo es que te ofrecen el paquete completo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-10-20"
+    },
+    {
+     "text": "they took care of everything from the decorations to the cake, the food and the cleanup.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-12-11"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Tres reseñas de quinceañeras mencionan que hubo DJ, y una recomienda a Alex. No dicen si el DJ o el equipo de sonido vienen incluidos al rentar.",
+   "answer_en": "Three families mention having a DJ at their quinceañeras, and one praises DJ Alex by name. The reviews don’t say whether DJ service or sound equipment comes with the rental.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "el Dj Alex muy amable y sobretodo profesional",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-07-28"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "La mayoría de quienes hablan del personal dicen que Glenda y su equipo fueron atentos y ayudaron a que todo saliera bien. Una persona contó que tres trabajadores les gritaron a sus invitados y corrieron a algunos cuando todavía quedaban tres horas de reservación.",
+   "answer_en": "Most reviewers who mention the staff say Glenda and her crew were helpful and kept things running smoothly. One reviewer says three workers yelled at guests and made some leave three hours before the reservation ended.",
+   "stance": "mixto",
+   "mentions": 35,
+   "quotes": [
+    {
+     "text": "Tres de los trabajadores empezaron a gritarle a mis invitados, corrieron a unos de mis inivitados",
+     "lang": "es",
+     "rating": 2,
+     "date": "2021-07-21"
+    },
+    {
+     "text": "Honestly the staff made everything go smooth.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-12-18"
+    }
+   ]
+  }
+ ]
+}

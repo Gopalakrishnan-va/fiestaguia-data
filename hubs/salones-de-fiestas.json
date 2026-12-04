@@ -1,0 +1,1940 @@
+{
+ "slug": "salones-de-fiestas",
+ "title_es": "Salones de fiestas en Houston",
+ "title_en": "Party venues in Houston",
+ "n_vendors": 77,
+ "quick_answers": [
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "vendors_answered": 77,
+   "stance": {
+    "si": 23,
+    "no": 0,
+    "mixto": 54,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "esmy-s-events",
+     "name": "Esmy's Events",
+     "answer_es": "Muchos clientes dicen que Esmy y su equipo fueron amables y atentos. Otros reportan que faltaron meseros o que el servicio fue lento, y en una quinceañera dicen que solo había una persona sirviendo y que la mamá tuvo que ayudar.",
+     "answer_en": "Some families say the owner and staff stayed on top of everything, while others describe long waits or too few servers. One quinceañera guest says the girl’s mom had to help serve food because there was only one server."
+    },
+    {
+     "slug": "event-space-unlimited",
+     "name": "Event Space Unlimited",
+     "answer_es": "Muchos clientes dicen que el equipo estuvo al pendiente y respondió rápido durante sus eventos. Una coordinadora de bodas dice que había suficiente personal, aunque un cliente describe el trato que recibió como grosero y poco profesional.",
+     "answer_en": "Most reviewers who mention service describe a responsive, hands-on crew, and a wedding coordinator said the venue was fully staffed. One reviewer reported rude, unprofessional treatment."
+    },
+    {
+     "slug": "pelazzio-reception-venue",
+     "name": "Pelazzio Reception Venue",
+     "answer_es": "Muchos clientes dicen que el personal fue amable y estuvo al pendiente. Una persona dijo que faltaba mucho personal y otra contó que los meseros y la persona de la barra trataron mal a los invitados.",
+     "answer_en": "Many reviewers found the staff friendly and attentive. One said the reception was seriously understaffed, and another described poor treatment from the servers and bartender."
+    }
+   ]
+  },
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "vendors_answered": 66,
+   "stance": {
+    "si": 29,
+    "no": 6,
+    "mixto": 20,
+    "dato": 11
+   },
+   "examples": [
+    {
+     "slug": "the-blank-canvas-space",
+     "name": "The Blank Canvas Space",
+     "answer_es": "Varios invitados dicen que encontraron estacionamiento fácil y que había lugar para todos. Hay espacios al frente, atrás y en la calle, y en algunos eventos hubo valet.",
+     "answer_en": "Guests found it easy to park, with spots out front, around back, and on the street. A few reviews also mention valet service."
+    },
+    {
+     "slug": "the-ballroom-at-bayou-place",
+     "name": "The Ballroom at Bayou Place",
+     "answer_es": "Hay valet y se puede estacionar en la calle. A unos les fue bien con el valet, pero otros dicen que es caro y tarda mucho, con una espera de 45 minutos en un caso. Varios batallaron para encontrar estacionamiento.",
+     "answer_en": "The venue offers valet, and one guest parked on the street. Some guests found valet efficient, while others called it pricey or slow, including one who waited 45 minutes. Several said parking was hard to find or confusing."
+    },
+    {
+     "slug": "bayou-city-event-center",
+     "name": "Bayou City Event Center",
+     "answer_es": "Hay bastante estacionamiento y una reseña dice que es gratis. Otra menciona que hay cajones accesibles.",
+     "answer_en": "Reviewers describe a big parking lot with plenty of spaces. One says parking was free, and another mentions accessible spots."
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "vendors_answered": 60,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 11,
+    "dato": 49
+   },
+   "examples": [
+    {
+     "slug": "esmy-s-events",
+     "name": "Esmy's Events",
+     "answer_es": "Algunos clientes dicen que los precios son accesibles y que Esmy se ajusta al presupuesto. Otros reportan bebidas de $15 a $30 y una mesa de fruta de $600, pero ninguna reseña da el precio total de una renta regular.",
+     "answer_en": "Some reviewers found the venue affordable, while others called out steep bar prices, including $15 and $30 mixed drinks. A wedding and a quinceañera were given away as prizes, and the reviews don’t give a regular rental total."
+    },
+    {
+     "slug": "gl-banquet-hall",
+     "name": "Gl Banquet Hall",
+     "answer_es": "Varios clientes dicen que los paquetes están a buen precio y que les dieron facilidades para pagar.",
+     "answer_en": "Reviewers describe the packages as affordable, and several say the hall offers flexible payment plans."
+    },
+    {
+     "slug": "salon-de-eventos-el-gran-palacio",
+     "name": "Salon De Eventos El Gran Palacio",
+     "answer_es": "Varios clientes dijeron que el precio era accesible o que les quedó dentro de su presupuesto. Otros sintieron que lo que recibieron no valió lo que pagaron.",
+     "answer_en": "Several customers found the venue affordable or said it fit their budget. Other reviewers felt the experience wasn’t worth the money."
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "vendors_answered": 57,
+   "stance": {
+    "si": 23,
+    "no": 0,
+    "mixto": 1,
+    "dato": 33
+   },
+   "examples": [
+    {
+     "slug": "anais-event-company",
+     "name": "ANAIS Event Company",
+     "answer_es": "Sí, hay paquetes que incluyen toda la decoración y también se puede contratar el servicio de decoración. Una clienta usó sus propias flores con los centros de mesa del lugar.",
+     "answer_en": "Customers have hired ANAIS to decorate, and one wedding reviewer says full décor came with the package. Another reviewer used their own fresh flowers with the venue’s centerpieces."
+    },
+    {
+     "slug": "venezzia-reception-hall-l-l-c",
+     "name": "Venezzia Reception Hall L.L.C.",
+     "answer_es": "El equipo del salón se encargó de la decoración en varias fiestas. Una clienta cuenta que Verónica decoró justo como ella quería. Las reseñas no aclaran si puedes llevar tu propia decoración.",
+     "answer_en": "Several hosts say the hall’s team decorated for their event, and one says Veronica set things up just the way they wanted. The reviews don’t say whether you can bring your own decorations."
+    },
+    {
+     "slug": "paradis-event-rentals",
+     "name": "PARADIS Event Rentals",
+     "answer_es": "Hay clientes que cuentan que el salón se encargó de decorar y que hay opciones para escoger. Las reseñas no aclaran si siempre va incluida o si puedes llevar tu propia decoración.",
+     "answer_en": "Reviewers mention several decorating options, and one family had the venue handle the decorations for their baby shower. It’s unclear whether every rental includes decorating or whether you can bring your own."
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "vendors_answered": 48,
+   "stance": {
+    "si": 13,
+    "no": 0,
+    "mixto": 1,
+    "dato": 34
+   },
+   "examples": [
+    {
+     "slug": "gl-banquet-hall",
+     "name": "Gl Banquet Hall",
+     "answer_es": "Hay paquetes que incluyen DJ. Una pareja también contó que el sistema de sonido funcionó muy bien en su boda.",
+     "answer_en": "Customers have booked packages that come with a DJ, and one couple praised the sound system at their wedding."
+    },
+    {
+     "slug": "venezzia-reception-hall-l-l-c",
+     "name": "Venezzia Reception Hall L.L.C.",
+     "answer_es": "Varias reseñas cuentan que hubo DJ, y una familia dice que Sandra se encargó de ese servicio para su fiesta. Las reseñas no detallan qué equipo de sonido viene con la renta.",
+     "answer_en": "Several reviewers had a DJ, and one host says Sandra arranged it for their party. The reviews don’t specify what sound equipment comes with the rental."
+    },
+    {
+     "slug": "up-above-venue-houston-event-space",
+     "name": "Up Above Venue - Houston Event Space",
+     "answer_es": "El salón tiene equipo de sonido y pantalla. Una reseña también cuenta que el salón trabaja con proveedores de DJ.",
+     "answer_en": "Guests mention a sound system and a big screen. A reunion organizer says the venue also works with DJ vendors."
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "vendors_answered": 46,
+   "stance": {
+    "si": 22,
+    "no": 3,
+    "mixto": 5,
+    "dato": 16
+   },
+   "examples": [
+    {
+     "slug": "assembly-htx",
+     "name": "Assembly HTX",
+     "answer_es": "Varias reseñas dicen que los baños estaban limpios. En un evento de unas 40 personas, los dos baños fueron suficientes y casi nadie tuvo que esperar. Otra persona comentó que hacía falta cambiar un inodoro.",
+     "answer_en": "Guests describe the restrooms as clean, and a group of about 40 had virtually no wait with two bathrooms. One reviewer did say a toilet could use an update."
+    },
+    {
+     "slug": "la-finca-arizbel-reception-hall",
+     "name": "La Finca Arizbel Reception Hall",
+     "answer_es": "Hay quejas de baños sucios o descompuestos, con arañas, sin agua o sin papel. Una persona menciona que solo había un baño para hombres.",
+     "answer_en": "Reviewers reported dirty or broken restrooms, spiders, no running water, and missing toilet paper or paper towels. One reviewer said there was only one men’s restroom."
+    },
+    {
+     "slug": "sharespace",
+     "name": "Sharespace",
+     "answer_es": "Una persona contó que hubo dos baños y nadie tuvo que esperar. En otro evento, algunos invitados necesitaron ayuda para subir y bajar el escalón de la entrada a cada baño.",
+     "answer_en": "One reviewer said two restrooms were enough to keep anyone from waiting. Another said some guests needed help getting past the high step at each restroom."
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "vendors_answered": 45,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 3,
+    "dato": 42
+   },
+   "examples": [
+    {
+     "slug": "orozco-s",
+     "name": "Orozco's",
+     "answer_es": "Quienes han ido dicen que el salón es amplio y tiene espacio para fiestas grandes.",
+     "answer_en": "Reviewers describe the ballroom as roomy enough for a big party."
+    },
+    {
+     "slug": "esmy-s-events",
+     "name": "Esmy's Events",
+     "answer_es": "Varias personas describen el salón como amplio. En una quinceañera lo montaron primero para 300 personas y después agregaron 20 lugares, pero ninguna reseña confirma el cupo máximo.",
+     "answer_en": "One quinceañera reviewer says the hall was set for 300 and two more tables added 20 seats. Other guests describe a roomy venue, but they don’t give an official capacity."
+    },
+    {
+     "slug": "the-ballroom-at-bayou-place",
+     "name": "The Ballroom at Bayou Place",
+     "answer_es": "Una pareja hizo su recepción con unos 500 invitados y otra reseña cuenta de un evento para 480 atletas y familiares. En Curtain Call, el salón más chico, una familia celebró con 85 invitados y dice que el espacio les quedó perfecto.",
+     "answer_en": "One wedding reception had about 500 guests, and another group brought 480 athletes and family members. A family who booked the smaller Curtain Call space said it was a great fit for their 85 guests."
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "vendors_answered": 43,
+   "stance": {
+    "si": 22,
+    "no": 3,
+    "mixto": 8,
+    "dato": 10
+   },
+   "examples": [
+    {
+     "slug": "9-sixteen-venue",
+     "name": "9 Sixteen Venue",
+     "answer_es": "Una reseña dice que el salón ofrece seguridad y que algunos eventos la requieren. Varios clientes cuentan que hubo guardia u oficial en su fiesta, y otra persona dice que la zona no le dio confianza de noche.",
+     "answer_en": "One renter said the venue offers security and that some events require it. Several parties had a guard or officer on site, while one reviewer said the area felt unsafe after dark."
+    },
+    {
+     "slug": "gl-banquet-hall",
+     "name": "Gl Banquet Hall",
+     "answer_es": "Sí hay personal de seguridad. Un cliente vio que daban rondines afuera para cuidar los carros, y otro contó que un guardia abrió la puerta de su carro y lo agredió.",
+     "answer_en": "The hall has security guards. One guest saw them patrolling outside and keeping an eye on cars, while another said a guard opened their car door and attacked them."
+    },
+    {
+     "slug": "imperial-reception-hall",
+     "name": "Imperial Reception Hall",
+     "answer_es": "Varios clientes mencionan que hubo seguridad en sus eventos. Otra persona dice que no había nadie de seguridad cuando le forzaron el carro en diciembre de 2018.",
+     "answer_en": "Several reviewers mention security at their events. One guest says their vehicle was broken into in December 2018 and nobody was working security."
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "vendors_answered": 43,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 3,
+    "dato": 40
+   },
+   "examples": [
+    {
+     "slug": "shafaii-broadway-events",
+     "name": "Shafaii Broadway Events",
+     "answer_es": "Hay varios paquetes, y las reseñas mencionan comida, DJ, meseros, pastel y fotografía en distintos eventos. Una familia dice que en su boda faltó parte de lo prometido, y otra cuenta que la cabina de fotos prometida no imprimió.",
+     "answer_en": "The hall offers different packages, and guests mention catering, a DJ, waitstaff, cake, and photography across different events. One wedding customer said they didn’t get everything promised, and a quinceañera customer said the promised photo booth didn’t print pictures."
+    },
+    {
+     "slug": "jardines-reception-hall",
+     "name": "JARDINES RECEPTION HALL",
+     "answer_es": "Una clienta contrató un paquete con todo incluido. En distintos eventos, las familias cuentan que tuvieron comida, pastel, DJ y meseros, pero no detallan qué trae cada paquete.",
+     "answer_en": "One customer says she booked an all-inclusive package. Across different parties, reviewers mention food, cake, a DJ, and servers, though they don’t spell out what comes with each package."
+    },
+    {
+     "slug": "imperial-reception-hall",
+     "name": "Imperial Reception Hall",
+     "answer_es": "En los eventos que describen los clientes hubo comida, pastel, DJ y meseros. Una pareja también menciona una mesa de dulces y una cabina de fotos en su boda.",
+     "answer_en": "Reviewers describe events with food, cake, a DJ, and servers. One wedding review also mentions a candy buffet and a photo booth."
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "vendors_answered": 38,
+   "stance": {
+    "si": 12,
+    "no": 16,
+    "mixto": 6,
+    "dato": 4
+   },
+   "examples": [
+    {
+     "slug": "9-sixteen-venue",
+     "name": "9 Sixteen Venue",
+     "answer_es": "Varias personas cuentan que el aire falló durante su evento, y una dice que lo apagaron antes de que terminara su renta. Otras dos estuvieron a gusto con la temperatura mientras bailaban.",
+     "answer_en": "Several guests said the AC failed, and one renter said it was shut off before their time was up. Two birthday parties reported comfortable temperatures, with one saying the room stayed cool all night."
+    },
+    {
+     "slug": "la-finca-arizbel-reception-hall",
+     "name": "La Finca Arizbel Reception Hall",
+     "answer_es": "Varios invitados cuentan que no funcionó el aire y que la gente estaba sudando. Una reseña dice que no hay aire central y otra menciona que tampoco había aire en los baños.",
+     "answer_en": "Guests reported sweating through events because the AC wasn’t working. One reviewer said there was no central air, and another reported no AC in the restrooms."
+    },
+    {
+     "slug": "ronin-harrisburg",
+     "name": "Ronin Harrisburg",
+     "answer_es": "Sí, el aire acondicionado enfrió bien el salón. Una persona le dio 10 de 10 aun con el calor de Texas.",
+     "answer_en": "Guests said the AC kept the space comfortable. One gave it a 10 out of 10 in the Texas heat."
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "vendors_answered": 38,
+   "stance": {
+    "si": 24,
+    "no": 0,
+    "mixto": 2,
+    "dato": 12
+   },
+   "examples": [
+    {
+     "slug": "the-juliana",
+     "name": "The Juliana",
+     "answer_es": "Sí, hay eventos donde han llevado proveedores de fuera, incluso food trucks. Una reseña cuenta que el salón dejó de aprobar al proveedor de bar que la pareja ya había contratado y tuvieron que buscar otro.",
+     "answer_en": "Outside vendors have worked events here, and one couple brought in food trucks. A wedding guest said the venue stopped approving the couple’s original bar vendor, so they had to find a replacement."
+    },
+    {
+     "slug": "event-space-unlimited",
+     "name": "Event Space Unlimited",
+     "answer_es": "Sí, hay clientes que llevaron sus propias botellas o contrataron proveedores por su cuenta. Una persona pidió la comida y contrató a sus proveedores, y ellos se coordinaron directo con el encargado del salón.",
+     "answer_en": "Reviewers have brought their own alcohol and hired outside vendors. One host ordered the food and booked the vendors, then the venue manager coordinated with them directly."
+    },
+    {
+     "slug": "esmy-s-events",
+     "name": "Esmy's Events",
+     "answer_es": "Una clienta pudo llevar su propio pastel y le cobraron $200 por cortarlo y servirlo. Otros clientes reportan restricciones para llevar comida o bebidas, y una persona dice que le pidieron $100 extra por traer un proveedor de inflables.",
+     "answer_en": "Outside items were handled differently across events. One family brought its own liquor and guests still paid $15 for mixed drinks, while another reviewer says the venue restricted outside food."
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "vendors_answered": 35,
+   "stance": {
+    "si": 8,
+    "no": 0,
+    "mixto": 0,
+    "dato": 27
+   },
+   "examples": [
+    {
+     "slug": "9-sixteen-venue",
+     "name": "9 Sixteen Venue",
+     "answer_es": "Varios clientes dicen que el salón les puso mesas y sillas. A una familia hasta le dieron sillas extra cuando las pidió.",
+     "answer_en": "Several renters said the venue provided tables and chairs. One group got extra chairs, and another arrived to find everything already set out."
+    },
+    {
+     "slug": "esmy-s-events",
+     "name": "Esmy's Events",
+     "answer_es": "El paquete de quinceañera que ganó una familia sí traía mesas con manteles y sillas. En otros eventos, hubo quejas de que faltaban lugares o una mesa para la quinceañera y su corte.",
+     "answer_en": "The giveaway quinceañera package came with tables, linens, and chairs. Two other quinceañera reviews describe problems with the table setup."
+    },
+    {
+     "slug": "bienvenue-events-eado",
+     "name": "BienVenue Events EaDo",
+     "answer_es": "Una familia encontró las mesas y sillas ya acomodadas al llegar, y en un baby shower también hubo mesas y sillas. Otra persona agregó a su paquete el montaje de mesas con mantelería.",
+     "answer_en": "One host arrived to find the tables and chairs already set up, and another reported having plenty of both. A third added table and linen setup to their package."
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "vendors_answered": 31,
+   "stance": {
+    "si": 31,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "assembly-htx",
+     "name": "Assembly HTX",
+     "answer_es": "Sí, tiene cocina. La describen como limpia, bien equipada y con bastante espacio para preparar comida y montar la barra.",
+     "answer_en": "There’s a kitchen that reviewers describe as clean and well equipped, with plenty of room for prep and a bar setup."
+    },
+    {
+     "slug": "the-houston-hive",
+     "name": "The Houston Hive",
+     "answer_es": "Sí, el salón tiene cocina. Una persona dijo que estaba muy limpia y otra contó que le facilitó organizar su reunión.",
+     "answer_en": "There’s a kitchen, and one Thanksgiving host said having it made hosting easier."
+    },
+    {
+     "slug": "houston-party-house",
+     "name": "Houston Party House",
+     "answer_es": "Sí, hay cocina. Dos clientes mencionaron que les sirvió para preparar la comida, y otro dijo que quedó un olor a drenaje después de que trapearon.",
+     "answer_en": "There’s a kitchen for food prep. Two reviewers found it handy for their events, and another reported a sewer smell after it was mopped."
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "vendors_answered": 30,
+   "stance": {
+    "si": 22,
+    "no": 1,
+    "mixto": 1,
+    "dato": 6
+   },
+   "examples": [
+    {
+     "slug": "hacienda-bella-terra-events",
+     "name": "Hacienda Bella Terra Events",
+     "answer_es": "Sí, varios clientes reportan cobros extra por decoración, DJ, bartender y Wi-Fi. Una clienta dice que le cobraron $400 más para que el DJ hablara, y dos reseñas mencionan cobros de Wi-Fi de $7 la hora y $500.",
+     "answer_en": "Reviewers reported extra charges for décor, DJs, bartenders, and Wi-Fi, with some saying the charges caught them by surprise. One customer paid an extra $400 for the DJ to speak at the event, and Wi-Fi quotes included $7 an hour and $500."
+    },
+    {
+     "slug": "esmy-s-events",
+     "name": "Esmy's Events",
+     "answer_es": "Varios clientes reportan cobros extra. Una clienta dice que no le avisaron que la fajita costaba más, y otra cuenta que le pedían $500 para dejar entrar antes a sus invitados.",
+     "answer_en": "Several reviewers mention add-on fees. One says they were asked for $100 to bring in a bounce house from an outside vendor, and another was quoted $500 to let guests in early."
+    },
+    {
+     "slug": "sharespace",
+     "name": "Sharespace",
+     "answer_es": "Una pareja contó que tenía que pagar tiempo adicional para montar la noche anterior. También hubo sorpresas con el estacionamiento: a una persona le cobraron $20 aunque el letrero decía $5, y otras reportaron cobros de $113 y $120 relacionados con el inmovilizador.",
+     "answer_en": "One couple said they had to buy extra time to set up the night before. Guests also reported surprise parking costs, including a $20 machine charge at a lot marked $5 and charges of $113 and $120 related to booting."
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "vendors_answered": 30,
+   "stance": {
+    "si": 30,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "heights-rooftop",
+     "name": "Heights Rooftop",
+     "answer_es": "Sí, tiene una terraza al aire libre en la azotea con vista al centro de Houston. Hay quienes la han usado para bodas y fiestas.",
+     "answer_en": "Yes, there’s an outdoor rooftop terrace overlooking downtown Houston. Guests mention using it for weddings and parties."
+    },
+    {
+     "slug": "copacabana-hall",
+     "name": "Copacabana Hall",
+     "answer_es": "Sí, hay un patio amplio al aire libre con área de bar, tele y pérgola. Una familia dice que al rentar el salón también tuvo acceso al patio.",
+     "answer_en": "There’s a large outdoor patio with a bar area, TV, and pergola. One host said their booking gave them access to both the hall and the patio."
+    },
+    {
+     "slug": "the-hall-and-garden-venue",
+     "name": "The Hall and Garden Venue",
+     "answer_es": "Sí, tiene un patio de jardín techado y abierto al aire libre. Lo han usado para ceremonias, fiestas y fotos.",
+     "answer_en": "Yes, there’s a covered, open-air garden patio. Guests have used the outdoor space for weddings, birthday parties, and photos."
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "vendors_answered": 24,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 1,
+    "dato": 23
+   },
+   "examples": [
+    {
+     "slug": "paraiso-maravilla",
+     "name": "Paraiso Maravilla",
+     "answer_es": "Para una boda, les dieron las 9 a. m. para entrar a montar, pero encontraron cerrado. Su contrato terminaba a las 11:30 p. m. y pagaron una hora extra de limpieza. Para una sesión de quinceañera de una hora, les pidieron llegar a las 2:40 p. m. para cambiarse y, cerca de las 4 p. m., les dijeron que ya se tenían que ir.",
+     "answer_en": "One wedding party had a 9 a.m. setup time but found the doors locked, and their contract ran until 11:30 p.m. with an extra cleanup hour paid for. For a one-hour quinceañera shoot, the client was told to arrive at 2:40 p.m. to change and was asked to leave around 4 p.m."
+    },
+    {
+     "slug": "9-sixteen-venue",
+     "name": "9 Sixteen Venue",
+     "answer_es": "Una clienta dice que su renta incluyó tiempo para montar antes de la fiesta y limpiar después, y a otra le dieron tiempo extra para preparar. También hubo un grupo que llegó a la hora acordada y tuvo que esperar a que terminaran de limpiar.",
+     "answer_en": "One renter had plenty of time before the party to set up and afterward to clean, and another got extra setup time. A decorator said they arrived at their scheduled time and had to wait for the venue to finish cleaning."
+    },
+    {
+     "slug": "esmy-s-events",
+     "name": "Esmy's Events",
+     "answer_es": "En una boda solo dejaron entrar a las damas desde las 4 p. m. En una quinceañera iban a abrir a las 5 p. m. y abrieron a las 5:30, y otra reseña menciona una fiesta programada de 5 p. m. a 1 a. m.",
+     "answer_en": "Access varied by event. One wedding party got limited access at 4 p.m., and a party scheduled for 5 p.m. to 1 a.m. didn’t start until 6."
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "vendors_answered": 16,
+   "stance": {
+    "si": 1,
+    "no": 11,
+    "mixto": 2,
+    "dato": 2
+   },
+   "examples": [
+    {
+     "slug": "9-sixteen-venue",
+     "name": "9 Sixteen Venue",
+     "answer_es": "A dos clientes sí les devolvieron el depósito, a uno a la mañana siguiente. Otros dicen que se lo quedaron o que tuvieron problemas para recuperarlo.",
+     "answer_en": "Two renters said they got their deposits back without trouble, one first thing the next morning. Others reported that the venue kept the deposit or disputed returning it."
+    },
+    {
+     "slug": "hacienda-bella-terra-events",
+     "name": "Hacienda Bella Terra Events",
+     "answer_es": "Dos clientes dicen que les pusieron como condición dejar una buena reseña para devolverles el depósito. Otra persona cuenta que canceló su evento y perdió lo que ya había pagado.",
+     "answer_en": "Two customers said management tied the deposit return to leaving a positive review. A third said they forfeited the money they’d paid when they canceled their event."
+    },
+    {
+     "slug": "alegrias-reception-hall",
+     "name": "Alegrias Reception Hall",
+     "answer_es": "Tres reseñas cuentan que no les devolvieron el depósito. Una menciona que eran $100.",
+     "answer_en": "Three reviewers reported that they didn’t get their deposits back. One put the amount at $100."
+    }
+   ]
+  }
+ ],
+ "vendors": [
+  {
+   "slug": "orozco-s",
+   "hub": "salones-de-fiestas",
+   "name": "Orozco's",
+   "address": "10011 Jensen Dr, Houston, TX 77093",
+   "phone": "+1713-697-1321",
+   "rating": 4.4,
+   "reviews": 117,
+   "n_answers": 16,
+   "highlights_es": [
+    "Sí, varias reseñas dicen que hay bastante estacionamiento para los invitados.",
+    "Quienes han ido dicen que el salón es amplio y tiene espacio para fiestas grandes."
+   ],
+   "highlights_en": [
+    "Guests say there’s plenty of room to park.",
+    "Reviewers describe the ballroom as roomy enough for a big party."
+   ]
+  },
+  {
+   "slug": "bienvenue-events-eado",
+   "hub": "salones-de-fiestas",
+   "name": "BienVenue Events EaDo",
+   "address": "2409 Commerce St Ste 2A, Houston, TX 77003",
+   "phone": "+1318-491-5585",
+   "rating": 4.9,
+   "reviews": 247,
+   "n_answers": 15,
+   "highlights_es": [
+    "Una reseña dice que hay estacionamiento gratis en la calle y atrás del salón. A varios les sobraron lugares, aunque una persona dijo que hacía falta más espacio.",
+    "En un baby shower doble, 60 invitados estuvieron cómodos. La reseña no da el cupo máximo."
+   ],
+   "highlights_en": [
+    "One reviewer found free parking on the street and behind the venue. Several guests said there was plenty of room to park, though one wished there were more spaces.",
+    "A joint baby shower had room for 60 people comfortably. The reviewer didn’t give a maximum capacity."
+   ]
+  },
+  {
+   "slug": "esmy-s-events",
+   "hub": "salones-de-fiestas",
+   "name": "Esmy's Events",
+   "address": "8012 Endor, Houston, TX 77012",
+   "phone": "+1832-748-2791",
+   "rating": 4.3,
+   "reviews": 218,
+   "n_answers": 15,
+   "highlights_es": [
+    "Una persona dice que el estacionamiento es amplio y otra cuenta que hubo personal para ayudar a estacionar en una quinceañera. Las reseñas no dicen si estacionarse es gratis.",
+    "Varias personas describen el salón como amplio. En una quinceañera lo montaron primero para 300 personas y después agregaron 20 lugares, pero ninguna reseña confirma el cupo máximo."
+   ],
+   "highlights_en": [
+    "One reviewer describes a large parking lot, and another had parking attendants at their quinceañera. Neither says whether guests pay to park.",
+    "One quinceañera reviewer says the hall was set for 300 and two more tables added 20 seats. Other guests describe a roomy venue, but they don’t give an official capacity."
+   ]
+  },
+  {
+   "slug": "hacienda-bella-terra-events",
+   "hub": "salones-de-fiestas",
+   "name": "Hacienda Bella Terra Events",
+   "address": "425 E Little York Rd Bldg a, Houston, TX 77076",
+   "phone": "+1832-519-9756",
+   "rating": 4,
+   "reviews": 303,
+   "n_answers": 14,
+   "highlights_es": [
+    "A un cliente le pareció que había bastante estacionamiento, pero dos dicen que el lote es chico para los tres salones y otro se quejó de los espacios. Un cliente contó que se llevaron su carro con grúa.",
+    "Un invitado dice que en el salón de la boda cabían 250 personas. En ese evento, el personal paró la entrada porque decía que ya estaba lleno."
+   ],
+   "highlights_en": [
+    "Parking got mixed reviews. One guest found plenty of space, two said the shared lot was too small for three venues, and another complained about the spaces.",
+    "A wedding guest said that particular hall was supposed to hold 250 people. Staff stopped letting guests in after saying the room was over capacity."
+   ]
+  },
+  {
+   "slug": "paraiso-maravilla",
+   "hub": "salones-de-fiestas",
+   "name": "Paraiso Maravilla",
+   "address": "5714 Fairdale Ln, Houston, TX 77057",
+   "phone": "+1713-977-5773",
+   "rating": 4.5,
+   "reviews": 226,
+   "n_answers": 14,
+   "highlights_es": [
+    "Hay estacionamiento cruzando la calle. En un evento cobraron $5 y a un cliente se le hizo cómodo, pero a otro le resultó un dolor de cabeza estacionarse.",
+    "Una clienta cuenta que el salón anuncia espacio para 200 invitados."
+   ],
+   "highlights_en": [
+    "There’s parking across the street. One guest found it convenient and paid $5, while another said parking was a nightmare.",
+    "A wedding reviewer says the venue lists its capacity at 200 guests."
+   ]
+  },
+  {
+   "slug": "sharespace",
+   "hub": "salones-de-fiestas",
+   "name": "Sharespace",
+   "address": "2203 Preston St, Houston, TX 77003",
+   "phone": "+1713-842-9522",
+   "rating": 4.5,
+   "reviews": 147,
+   "n_answers": 14,
+   "highlights_es": [
+    "El lote de al lado cobra. Una persona pagó $16 por carro y otra encontró que la máquina cobraba $20 aunque el letrero decía $5. También mencionan que hay pocos lugares en la calle y que en un evento faltó estacionamiento para los invitados.",
+    "En un brunch estuvieron a gusto unas 40 personas, en un baby shower se sentaron cómodamente unas 100 y en una boda el espacio les quedó bien para unas 110."
+   ],
+   "highlights_en": [
+    "Expect to pay if you use the adjoining lot. One guest paid $16 per car, and another was charged $20 at a machine despite a $5 sign. A few street spots were available at one event, and another reviewer said there wasn’t enough parking for guests.",
+    "Reviewers said the space comfortably held about 40 for a brunch and seated roughly 100 at a baby shower. A wedding reception with about 110 guests also fit well."
+   ]
+  },
+  {
+   "slug": "the-union-htx",
+   "hub": "salones-de-fiestas",
+   "name": "The Union HTX",
+   "address": "2315 Union St, Houston, TX 77007",
+   "phone": "+1832-748-3648",
+   "rating": 4.8,
+   "reviews": 31,
+   "n_answers": 14,
+   "highlights_es": [
+    "Hay estacionamiento en el lugar y también se puede estacionar en la calle cerca. Una reseña dice que caben al menos 10 carros y otra se queja del estacionamiento.",
+    "Hay reseñas de fiestas con unos 35, 50 y 75 invitados. En el baby shower de 75, comentaron que quedaba poquito espacio para moverse."
+   ],
+   "highlights_en": [
+    "Guests have parked on-site and on the nearby street. One reviewer said there was room for at least 10 cars, while another called the parking lousy.",
+    "Reviewers attended events with about 35, 50, and 75 guests. The 75-person baby shower was a little tight."
+   ]
+  },
+  {
+   "slug": "venezzia-reception-hall-l-l-c",
+   "hub": "salones-de-fiestas",
+   "name": "Venezzia Reception Hall L.L.C.",
+   "address": "11029 Northwest Fwy, Houston, TX 77092",
+   "phone": "+1281-413-5618",
+   "rating": 4.3,
+   "reviews": 239,
+   "n_answers": 13,
+   "highlights_es": [
+    "A un cliente le pareció que había buen espacio para estacionarse, pero a otro le tocaron tan pocos lugares que dejó el carro lejos. Las reseñas no dicen si es gratis.",
+    "Un cliente dice que el salón queda bien para unas 100 personas. A otro le retuvieron el depósito por pasar de 100 invitados, aunque había pagado por 2 mesas y 20 sillas extra."
+   ],
+   "highlights_en": [
+    "One reviewer liked the parking, but another said spots were scarce and they had to park far away. Neither says whether parking is free.",
+    "One reviewer says the space works well for a group of 100. Another says the hall kept their deposit after attendance went over 100, even though they had paid for extra tables and chairs."
+   ]
+  },
+  {
+   "slug": "eden-events",
+   "hub": "salones-de-fiestas",
+   "name": "Eden Events",
+   "address": "5802 Holly St, Houston, TX 77074",
+   "phone": "+1832-834-5188",
+   "rating": 4.7,
+   "reviews": 174,
+   "n_answers": 13,
+   "highlights_es": [
+    "Una persona dice que hay mucho estacionamiento, pero otras batallaron para encontrar dónde dejar el carro o dijeron que no había. En una fiesta les indicaron dónde estacionarse. Las reseñas no dicen si es gratis.",
+    "Una pareja cuenta que subió su lista de 100 a 150 invitados y tuvo problemas para que le pusieran las 150 sillas. Otra reseña habla de cientos de personas en su evento, pero ninguna da el cupo máximo."
+   ],
+   "highlights_en": [
+    "Parking experiences were mixed. One guest found plenty of parking, while others reported limited or no parking. One guest was directed to a spot, and nobody said whether parking was free.",
+    "One wedding party raised its head count from 100 to 150 and had trouble getting enough chairs set out. Another reviewer described hundreds of people at their event, but no review gives an official capacity."
+   ]
+  },
+  {
+   "slug": "royal-solaris-event-center-llc",
+   "hub": "salones-de-fiestas",
+   "name": "Royal Solaris Event Center LLC",
+   "address": "925 Tidwell Rd, Houston, TX 77022",
+   "phone": "+1832-910-3232",
+   "rating": 4.3,
+   "reviews": 160,
+   "n_answers": 13,
+   "highlights_es": [
+    "Varios clientes dicen que sí encontraron espacio de sobra para estacionarse, aunque a uno se le hizo chico el estacionamiento. Las reseñas no dicen si es gratis.",
+    "Una persona dice que caben 500 invitados y otra calcula que hay espacio para 600. Una familia hizo su quinceañera con más de 300 personas, y otro cliente dice que el salón acomoda bien un evento de unas 100."
+   ],
+   "highlights_en": [
+    "Some guests say there was plenty of parking, while one thought the lot was small. The reviews don’t say whether it’s free.",
+    "One family hosted a quinceañera with more than 300 guests. Two reviewers put the hall’s capacity at 500 and 600, respectively, and another said it could fit a gathering of about 100."
+   ]
+  },
+  {
+   "slug": "event-space-unlimited",
+   "hub": "salones-de-fiestas",
+   "name": "Event Space Unlimited",
+   "address": "2103 Lyons Ave Ste 1110, Houston, TX 77020",
+   "phone": "+1713-969-7769",
+   "rating": 4.9,
+   "reviews": 93,
+   "n_answers": 13,
+   "highlights_es": [
+    "Una reseña dice que había bastante estacionamiento y otra cuenta que el valet fue gratis en su evento.",
+    "Una reseña calcula que caben hasta unas 150 personas. Otra cuenta que acomodaron a más de 80 usando el patio y el salón principal."
+   ],
+   "highlights_en": [
+    "One guest said there was plenty of parking, and several mentioned valet service. One reviewer got complimentary valet at their event.",
+    "One reviewer put the limit at around 150. Another hosted more than 80 guests by using both the patio and the main room."
+   ]
+  },
+  {
+   "slug": "copacabana-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Copacabana Hall",
+   "address": "7107 Navigation Blvd, Houston, TX 77011",
+   "phone": "+1713-282-9194",
+   "rating": 4.8,
+   "reviews": 83,
+   "n_answers": 13,
+   "highlights_es": [
+    "Una reseña dice que hay bastante estacionamiento. En una boda, el valet fue gratis.",
+    "Una boda tuvo alrededor de 150 invitados, además del personal y los proveedores, y un baby shower tuvo más de 100. Las reseñas no dan el cupo máximo."
+   ],
+   "highlights_en": [
+    "One reviewer said there was plenty of parking. A wedding guest said they had complimentary valet service.",
+    "One couple hosted about 150 wedding guests, plus staff and vendors, and a baby shower host had more than 100 guests. Neither review gives the venue’s maximum capacity."
+   ]
+  },
+  {
+   "slug": "martinez-eventos",
+   "hub": "salones-de-fiestas",
+   "name": "Martinez Eventos",
+   "address": "5502 Hopper Rd, Houston, TX 77016",
+   "phone": "+1281-702-3410",
+   "rating": 4.6,
+   "reviews": 81,
+   "n_answers": 13,
+   "highlights_es": [
+    "Dos clientes dicen que hay suficiente estacionamiento.",
+    "Una clienta dice que el lugar se veía bien asegurado y que el portón se cerraba rápido después de que la gente descargaba sus cosas para la fiesta."
+   ],
+   "highlights_en": [
+    "Two reviewers say there’s plenty of room to park.",
+    "One reviewer described the venue as secure and noticed the gate was already shut by the time she turned around after seeing people unload party supplies."
+   ]
+  },
+  {
+   "slug": "up-above-venue-houston-event-space",
+   "hub": "salones-de-fiestas",
+   "name": "Up Above Venue - Houston Event Space",
+   "address": "7151 Office City Dr Ste 120, Houston, TX 77087",
+   "phone": "+1832-533-2439",
+   "rating": 5,
+   "reviews": 77,
+   "n_answers": 13,
+   "highlights_es": [
+    "Hay estacionamiento con portón. En un evento de día se compartía con el personal de las oficinas y a algunos invitados les tocó estacionarse más lejos.",
+    "Una reseña dice que caben 99 personas o menos y otra dice que hasta 100. En otro evento, una familia cuenta que sirvieron bebidas a más de 100 invitados."
+   ],
+   "highlights_en": [
+    "Guests mention gated parking. One daytime event shared the lot with office staff, so some guests had to park farther away.",
+    "One reviewer puts the limit at 99, while another says the space holds up to 100. A third says their catering team served drinks to more than 100 guests."
+   ]
+  },
+  {
+   "slug": "9-sixteen-venue",
+   "hub": "salones-de-fiestas",
+   "name": "9 Sixteen Venue",
+   "address": "2528 Calumet St D, Houston, TX 77004",
+   "phone": "+1713-474-0696",
+   "rating": 3.3,
+   "reviews": 68,
+   "n_answers": 13,
+   "highlights_es": [
+    "Varias personas dicen que el estacionamiento compartido es chico y se llena, y una tardó más de 30 minutos en salir. Otra encontró bastante lugar en la calle y una organizadora dijo que había suficientes espacios para sus eventos.",
+    "Varias personas cuentan que el aire falló durante su evento, y una dice que lo apagaron antes de que terminara su renta. Otras dos estuvieron a gusto con la temperatura mientras bailaban."
+   ],
+   "highlights_en": [
+    "Several reviewers had trouble finding a spot in the shared lot, and one waited over 30 minutes to get out. Another found plenty of street parking, and an event planner said there was enough parking for the venue.",
+    "Several guests said the AC failed, and one renter said it was shut off before their time was up. Two birthday parties reported comfortable temperatures, with one saying the room stayed cool all night."
+   ]
+  },
+  {
+   "slug": "pelazzio-reception-venue",
+   "hub": "salones-de-fiestas",
+   "name": "Pelazzio Reception Venue",
+   "address": "12121 Westheimer Rd Ste 127, Houston, TX 77077",
+   "phone": "+1281-531-0008",
+   "rating": 4.7,
+   "reviews": 1342,
+   "n_answers": 12,
+   "highlights_es": [
+    "Una pareja cuenta que no tuvo problemas para estacionarse el día de su boda.",
+    "Una persona celebró su aniversario ahí con 135 invitados. La reseña no indica el cupo máximo."
+   ],
+   "highlights_en": [
+    "One couple said parking was easy at their wedding.",
+    "One reviewer hosted a 135-guest anniversary party there. They didn’t give the venue’s maximum capacity."
+   ]
+  },
+  {
+   "slug": "imperial-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Imperial Reception Hall",
+   "address": "6400 Southwest Fwy Ste k, Houston, TX 77074",
+   "phone": "+1713-789-9090",
+   "rating": 4.4,
+   "reviews": 145,
+   "n_answers": 12,
+   "highlights_es": [
+    "Dos clientes dicen que hay bastante estacionamiento.",
+    "Una persona cuenta que tuvo más de 200 invitados en su boda."
+   ],
+   "highlights_en": [
+    "Two reviewers say there’s plenty of parking.",
+    "One reviewer had more than 200 guests at their wedding here."
+   ]
+  },
+  {
+   "slug": "la-finca-arizbel-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "La Finca Arizbel Reception Hall",
+   "address": "906 Blue Bell Rd, Houston, TX 77038",
+   "phone": "+1713-545-3579",
+   "rating": 3.2,
+   "reviews": 56,
+   "n_answers": 12,
+   "highlights_es": [
+    "Dos reseñas dicen que no había dónde estacionarse.",
+    "Varios invitados cuentan que no funcionó el aire y que la gente estaba sudando. Una reseña dice que no hay aire central y otra menciona que tampoco había aire en los baños."
+   ],
+   "highlights_en": [
+    "Two reviewers said there was no parking available.",
+    "Guests reported sweating through events because the AC wasn’t working. One reviewer said there was no central air, and another reported no AC in the restrooms."
+   ]
+  },
+  {
+   "slug": "the-juliana",
+   "hub": "salones-de-fiestas",
+   "name": "The Juliana",
+   "address": "1001 W 18th St, Houston, TX 77008",
+   "phone": null,
+   "rating": 4.5,
+   "reviews": 55,
+   "n_answers": 12,
+   "highlights_es": [
+    "Una reseña dice que batallaron con el estacionamiento para invitados y para las entregas de proveedores. Otra cuenta que el valet era obligatorio para su boda y les costó $880.",
+    "Una persona celebró su cumpleaños ahí con 200 invitados. Un proveedor recomienda el lugar para eventos de 100 personas o menos."
+   ],
+   "highlights_en": [
+    "One reviewer said parking was a downside for both guests and vendor drop-offs. A couple said they had to use valet for their wedding and paid $880 for it.",
+    "One reviewer hosted 200 guests for a birthday party. A vendor recommended the space for weddings and other events of 100 people or fewer."
+   ]
+  },
+  {
+   "slug": "illusions-receptions-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Illusions Receptions Hall",
+   "address": "4458 W Fuqua St #500, Houston, TX 77045",
+   "phone": "+1713-433-3371",
+   "rating": 4.1,
+   "reviews": 41,
+   "n_answers": 12,
+   "highlights_es": [
+    "A algunos les sobró estacionamiento, pero varios batallaron para encontrar lugar. Una persona dijo que con más de 10 carros se empezaban a bloquear unos a otros.",
+    "Una reseña describe el salón como para una fiesta de 50 personas o menos."
+   ],
+   "highlights_en": [
+    "Some guests found plenty of parking, while others struggled to find a spot. One reviewer said cars started blocking each other in once there were more than 10.",
+    "One reviewer described it as a spot for a party of 50 people or fewer."
+   ]
+  },
+  {
+   "slug": "salon-paris-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Salon Paris Reception Hall",
+   "address": "7208 Nordling Rd, Houston, TX 77076",
+   "phone": "+1832-571-3463",
+   "rating": 3.7,
+   "reviews": 36,
+   "n_answers": 12,
+   "highlights_es": [
+    "Una reseña dice que hay estacionamiento amplio. No menciona si es gratis.",
+    "Una persona cuenta que el salón estaba caliente durante su evento y que solo había ventiladores de techo."
+   ],
+   "highlights_en": [
+    "One guest said there was plenty of parking. They didn’t say whether it was free.",
+    "One guest said it was hot during their event and that there was no AC, just ceiling fans."
+   ]
+  },
+  {
+   "slug": "gl-banquet-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Gl Banquet Hall",
+   "address": "3801 Telephone Rd Suit D, Houston, TX 77023",
+   "phone": "+1832-518-0475",
+   "rating": 4.7,
+   "reviews": 226,
+   "n_answers": 11,
+   "highlights_es": [
+    "Un cliente agradeció que le ayudaran con el estacionamiento.",
+    "Un cliente comentó que todos los aires acondicionados estaban funcionando."
+   ],
+   "highlights_en": [
+    "One reviewer thanked the hall for making parking arrangements.",
+    "One guest said all the AC units were working."
+   ]
+  },
+  {
+   "slug": "azul-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Azul Reception Hall",
+   "address": "6555 W Bellfort Ave, Houston, TX 77035",
+   "phone": "+1713-867-8900",
+   "rating": 4.4,
+   "reviews": 116,
+   "n_answers": 11,
+   "highlights_es": [
+    "Una reseña dice que el estacionamiento es gratis y varias mencionan que hay valet. Dos clientes señalan que hay pocos lugares.",
+    "A un cliente le pareció que el aire acondicionado funcionaba muy bien. En otro evento, los invitados se quejaron del calor y la persona que escribió la reseña dijo que se sentía como a 85 grados."
+   ],
+   "highlights_en": [
+    "One guest says parking is free, and several mention valet service. Two reviewers say parking spaces are limited.",
+    "One reviewer loved the AC. At another event, guests complained about the heat, and the reviewer said it felt like about 85 degrees."
+   ]
+  },
+  {
+   "slug": "the-hall-and-garden-venue",
+   "hub": "salones-de-fiestas",
+   "name": "The Hall and Garden Venue",
+   "address": "1622 Federal Rd #29, Houston, TX 77015",
+   "phone": "+1832-422-5820",
+   "rating": 4.5,
+   "reviews": 113,
+   "n_answers": 11,
+   "highlights_es": [
+    "Hay estacionamiento, pero una persona contó que no encontró lugar y tuvo que dejar el carro del otro lado del salón. Las reseñas no dicen si es gratis.",
+    "Una pareja hizo su boda aquí con 150 invitados y contó que las mesas quedaron con buen espacio. No se menciona el cupo máximo."
+   ],
+   "highlights_en": [
+    "There’s a parking lot, but one reviewer couldn’t find a spot and had to park on the other side of the venue. Neither review says whether parking is free.",
+    "One couple hosted 150 guests and said the reception tables didn’t feel crowded. The review doesn’t give a maximum capacity."
+   ]
+  },
+  {
+   "slug": "the-blank-canvas-space",
+   "hub": "salones-de-fiestas",
+   "name": "The Blank Canvas Space",
+   "address": "2955 Gulf Fwy, Houston, TX 77003",
+   "phone": "+1409-216-4547",
+   "rating": 5,
+   "reviews": 106,
+   "n_answers": 11,
+   "highlights_es": [
+    "Varios invitados dicen que encontraron estacionamiento fácil y que había lugar para todos. Hay espacios al frente, atrás y en la calle, y en algunos eventos hubo valet.",
+    "Una persona hizo un evento de unos 100 invitados, y otra dice que el salón le parece ideal para reuniones de 75 a 100. En un evento de 50 personas sobró espacio."
+   ],
+   "highlights_en": [
+    "Guests found it easy to park, with spots out front, around back, and on the street. A few reviews also mention valet service.",
+    "One host held an event for about 100 people, and another said the room worked well for a group of 75 to 100. A host who invited 50 said there was plenty of room."
+   ]
+  },
+  {
+   "slug": "shafaii-broadway-events",
+   "hub": "salones-de-fiestas",
+   "name": "Shafaii Broadway Events",
+   "address": "1000 Broadway St, Houston, TX 77012",
+   "phone": "+1832-538-0699",
+   "rating": 4.4,
+   "reviews": 93,
+   "n_answers": 11,
+   "highlights_es": [
+    "Una reseña dice que sobra espacio para estacionarse y otra cuenta que es fácil entrar y salir. Ninguna dice si el estacionamiento es gratis.",
+    "En una quinceañera de julio de 2022, una mamá cuenta que hizo mucho calor en el salón y que no atendieron sus quejas. No dice si falló el aire acondicionado."
+   ],
+   "highlights_en": [
+    "Reviewers say there’s plenty of parking and it’s easy to get in and out. They don’t say whether parking is free.",
+    "One parent said the hall was very hot during a July 2022 quinceañera and that their complaints went unheard. They didn’t say whether the AC was working."
+   ]
+  },
+  {
+   "slug": "bella-fiore-venue",
+   "hub": "salones-de-fiestas",
+   "name": "Bella Fiore Venue",
+   "address": "723 Tidwell Rd Ste A, Houston, TX 77022",
+   "phone": "+1832-466-8263",
+   "rating": 4.9,
+   "reviews": 84,
+   "n_answers": 11,
+   "highlights_es": [
+    "Una familia cuenta que sus 200 invitados estuvieron cómodos, y una empresa dice que el salón les funcionó bien para unas 200 personas. Las reseñas no dan el cupo máximo.",
+    "Dos reseñas dicen que los baños estaban limpios o bien cuidados. No dicen cuántos hay ni si son suficientes para una fiesta grande."
+   ],
+   "highlights_en": [
+    "One family had room for all 200 guests, and a company said the space worked well for a party of about the same size. Neither review gives the venue’s maximum capacity.",
+    "Two reviewers said the restrooms were clean or well kept. They didn’t say how many there are or how well they handle a big crowd."
+   ]
+  },
+  {
+   "slug": "drew-97-31-82",
+   "hub": "salones-de-fiestas",
+   "name": "DREW. 97/31/82",
+   "address": "Eastex Fwy, Houston, TX 77039",
+   "phone": "+1281-800-1214",
+   "rating": 4.4,
+   "reviews": 75,
+   "n_answers": 11,
+   "highlights_es": [
+    "Varias personas dicen que hay bastante estacionamiento. En una ceremonia en Escapade Houston fue gratis, pero en otros eventos cobraron $20 o $21 por carro.",
+    "Una persona hizo un evento para 800 invitados y otra reunió a 1,300 en Escapade Houston. Alguien que rentó Stampede puso en duda el cupo de 4,000 y recomendó aprovechar el área de afuera para eventos de 3,000 o más."
+   ],
+   "highlights_en": [
+    "Guests generally describe the parking lot as roomy. Parking was free for an awards ceremony at Escapade Houston, while two guests at fight events reported paying $20 and $21.",
+    "One reviewer hosted 800 guests, and another fit 1,300 at Escapade Houston. A Stampede organizer questioned the 4,000-person figure and suggested making good use of the outdoor space for crowds of 3,000 or more."
+   ]
+  },
+  {
+   "slug": "salon-de-eventos-el-gran-palacio",
+   "hub": "salones-de-fiestas",
+   "name": "Salon De Eventos El Gran Palacio",
+   "address": "420 Broadway St, Houston, TX 77012",
+   "phone": "+1713-928-0064",
+   "rating": 4.3,
+   "reviews": 71,
+   "n_answers": 11,
+   "highlights_es": [
+    "El salón tiene estacionamiento. Una persona contó que había pasto y lodo y que a dos familiares se les poncharon las llantas.",
+    "Una persona dijo que los baños estaban cómodos. Otra comentó que olían a humedad."
+   ],
+   "highlights_en": [
+    "There’s parking at the hall. One wedding guest described it as grassy and muddy and said two family members got flat tires.",
+    "One reviewer found the restrooms comfortable, while another said they smelled like mildew."
+   ]
+  },
+  {
+   "slug": "assembly-htx",
+   "hub": "salones-de-fiestas",
+   "name": "Assembly HTX",
+   "address": "2015 Berry St, Houston, TX 77004",
+   "phone": "+1832-581-0516",
+   "rating": 4.7,
+   "reviews": 36,
+   "n_answers": 11,
+   "highlights_es": [
+    "Hay buen espacio para estacionarse. Una persona que hizo un evento para 40 invitados dijo que había estacionamiento de sobra.",
+    "Una reseña calcula que caben de 50 a 75 personas, con lugares extra en el patio. Otras cuentan de eventos de unas 40 a 50 personas, y una dice que con 40 había espacio de sobra."
+   ],
+   "highlights_en": [
+    "Two reviewers liked the parking, and one said there was plenty for their 40-person event.",
+    "One reviewer estimates room for 50 to 75 people, plus extra seating on the patio. Other guests describe events of about 40 to 50 people, and one said their group of 40 never felt crowded."
+   ]
+  },
+  {
+   "slug": "marquee-banquet-event-center",
+   "hub": "salones-de-fiestas",
+   "name": "Marquee Banquet & Event Center",
+   "address": "11040 Southwest Fwy, Houston, TX 77074",
+   "phone": "+1832-786-8111",
+   "rating": 4.5,
+   "reviews": 318,
+   "n_answers": 10,
+   "highlights_es": [
+    "Depende del evento. Unas personas encontraron bastante estacionamiento, incluso espacios extra, pero otras batallaron para encontrar lugar. Las reseñas no dicen si es gratis.",
+    "Una persona recomienda el salón para fiestas de hasta 200 invitados. La reseña no da el cupo oficial."
+   ],
+   "highlights_en": [
+    "Some guests found plenty of parking, including extra spaces, while others had trouble finding a spot. The reviews don’t say whether parking is free.",
+    "One reviewer says the venue works well for parties of up to 200 people. The official capacity isn’t stated."
+   ]
+  },
+  {
+   "slug": "ronin-harrisburg",
+   "hub": "salones-de-fiestas",
+   "name": "Ronin Harrisburg",
+   "address": "3501 Harrisburg Blvd, Houston, TX 77003",
+   "phone": "+1832-946-8651",
+   "rating": 4.9,
+   "reviews": 184,
+   "n_answers": 10,
+   "highlights_es": [
+    "Varios clientes encontraron lugares detrás del salón y en las calles cercanas, pero una persona dijo que no había estacionamiento. Las reseñas no dicen si es gratis.",
+    "Para un almuerzo acomodaron a 68 personas sentadas y usaron dos barras del salón. Otra reseña cuenta que el espacio les quedó bien para un almuerzo de 50 invitados."
+   ],
+   "highlights_en": [
+    "Several reviewers found parking behind the building or on nearby streets. One reported no parking, and nobody said whether it was free.",
+    "One luncheon had seating for 68 and used two of the venue’s bars. A caterer said the space worked well for a 50-person lunch."
+   ]
+  },
+  {
+   "slug": "heights-rooftop",
+   "hub": "salones-de-fiestas",
+   "name": "Heights Rooftop",
+   "address": "1111 Studewood St, Houston, TX 77008",
+   "phone": "+1713-933-8252",
+   "rating": 4.4,
+   "reviews": 144,
+   "n_answers": 10,
+   "highlights_es": [
+    "Dos reseñas mencionan valet para los carros. Ninguna dice si es gratis o si hay suficientes lugares.",
+    "Una reseña dice que el sitio del salón anunciaba cupo para hasta 140 personas y que le dijeron que el lugar no era adecuado para su evento de unas 150. Otra cuenta que hicieron una fiesta de 16 años con unos 75 adolescentes."
+   ],
+   "highlights_en": [
+    "Two wedding reviews mention valet parking. They don’t say whether it’s free or how much parking is available.",
+    "One reviewer said the venue’s website listed room for up to 140, and the venue told them it wasn’t a fit for their planned 150-person fashion show. Another reviewer held a Sweet 16 there with roughly 75 teens."
+   ]
+  },
+  {
+   "slug": "the-parador",
+   "hub": "salones-de-fiestas",
+   "name": "The Parador",
+   "address": "2021 Binz St, Houston, TX 77004",
+   "phone": "+1713-529-3050",
+   "rating": 4.5,
+   "reviews": 110,
+   "n_answers": 10,
+   "highlights_es": [
+    "Una reseña dice que hay bastante estacionamiento gratis y otra cuenta que fue fácil llegar. En un evento con valet, un invitado tardó mucho tanto en dejar el carro como en recogerlo.",
+    "En una fiesta se acabaron las toallas de papel a media noche de evento. Otra persona cuenta que le dieron un baño chiquito sin luz para arreglarse para sus fotos de novia."
+   ],
+   "highlights_en": [
+    "One reviewer found plenty of free parking, and another said it was easy to get to. A guest at a valet event reported long waits at both drop-off and pickup.",
+    "One guest said the restroom ran out of paper towels halfway through the party. A bride was given a small bathroom with no lights to get ready for her bridal photos."
+   ]
+  },
+  {
+   "slug": "azteca-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Azteca Reception Hall",
+   "address": "8713 Jensen Dr, Houston, TX 77093",
+   "phone": "+1713-692-2545",
+   "rating": 4.5,
+   "reviews": 108,
+   "n_answers": 10,
+   "highlights_es": [
+    "Hay estacionamiento privado para los invitados. Una reseña dice que está atrás del salón y otra que hubo lugar para todos los invitados de su evento.",
+    "Una persona que fue a una fiesta cuenta que el aire acondicionado sí funcionaba."
+   ],
+   "highlights_en": [
+    "Guests mention a private parking lot behind the hall. One reviewer said there was room for everyone at the event they attended.",
+    "One guest said the AC was working during their visit."
+   ]
+  },
+  {
+   "slug": "dukessa",
+   "hub": "salones-de-fiestas",
+   "name": "Dukessa",
+   "address": "2840 Chimney Rock Rd, Houston, TX 77056",
+   "phone": "+1832-982-4852",
+   "rating": 4.5,
+   "reviews": 94,
+   "n_answers": 10,
+   "highlights_es": [
+    "Tres reseñas dicen que había estacionamiento de sobra y otra dice que era limitado. En una boda, el valet venía incluido para los invitados, pero las reseñas no aclaran si el estacionamiento es gratis.",
+    "Una pareja hizo su boda con 50 personas, y otra reseña recomienda el salón para bodas chicas o medianas. No se menciona el cupo máximo."
+   ],
+   "highlights_en": [
+    "Three reviewers found plenty of parking, while one said spots were limited. One wedding had valet included for guests, and none of the reviews say whether parking itself is free.",
+    "One couple had 50 people at their wedding, and another reviewer said it worked well for a small to midsize wedding. The reviews don’t give a maximum guest count."
+   ]
+  },
+  {
+   "slug": "the-space-htx",
+   "hub": "salones-de-fiestas",
+   "name": "The Space HTX",
+   "address": "2005 Commerce St, Houston, TX 77002",
+   "phone": "+1832-455-5880",
+   "rating": 3.2,
+   "reviews": 82,
+   "n_answers": 10,
+   "highlights_es": [
+    "Una persona batalló para estacionarse y otra encontró varias opciones si podía caminar unas cuadras. El valet funcionó bien en algunas bodas, pero en otras no llegó a tiempo o de plano no hubo, y en una cobraron $1,500 obligatorios por el servicio.",
+    "A una persona la zona le dio mala espina."
+   ],
+   "highlights_en": [
+    "One guest had trouble finding parking, while another found plenty of options within a few blocks. Some wedding guests had a good experience with valet, but others reported late or missing service, and one reviewer paid a mandatory $1,500 valet fee.",
+    "One reviewer felt uneasy about the area."
+   ]
+  },
+  {
+   "slug": "3-stories-a-rooftop",
+   "hub": "salones-de-fiestas",
+   "name": "3 Stories, a Rooftop",
+   "address": "2206 Emancipation Ave, Houston, TX 77003",
+   "phone": "+1713-533-1455",
+   "rating": 4.9,
+   "reviews": 65,
+   "n_answers": 10,
+   "highlights_es": [
+    "Hay estacionamiento privado. Una persona batalló un poco para estacionarse por obras de la ciudad. Las reseñas no dicen cuántos lugares hay ni si cobran.",
+    "En una fiesta de fin de año recibieron a 450 invitados. La reseña no dice cuál es el cupo máximo."
+   ],
+   "highlights_en": [
+    "The venue has a private lot, and one guest had a little trouble parking because of city construction. The reviews don’t say how many spots there are or whether parking is free.",
+    "One group hosted a holiday party for 450 guests here. The reviewer didn’t give a maximum capacity."
+   ]
+  },
+  {
+   "slug": "eado-events-houston-event-venue-hall-space-rental-wedding-re",
+   "hub": "salones-de-fiestas",
+   "name": "EADO Events- Houston Event Venue Hall Space Rental, Wedding Reception Venue, & Small Party Venue",
+   "address": "3420 Rusk St B, Houston, TX 77003",
+   "phone": "+1832-470-2871",
+   "rating": 4.7,
+   "reviews": 59,
+   "n_answers": 10,
+   "highlights_es": [
+    "Varias personas dicen que hay bastante estacionamiento en el salón y en los alrededores. Una comentó que le habría gustado que hubiera más espacios pavimentados, y ninguna dice si estacionarse es gratis.",
+    "Una persona cuenta que pasaron cientos de asistentes por un evento comunitario. La reseña no dice cuántos invitados caben al mismo tiempo."
+   ],
+   "highlights_en": [
+    "Reviewers found plenty of parking at and around the venue, though one wished more of the lot was paved. No one mentions whether parking is free.",
+    "One reviewer saw hundreds of people come through during a community event. They didn’t give a headcount for how many guests can fit at once."
+   ]
+  },
+  {
+   "slug": "wedding-venues-arellano-palace-salones-de-fiesta",
+   "hub": "salones-de-fiestas",
+   "name": "Wedding Venues Arellano Palace Salones de Fiesta",
+   "address": "9823 Rowlett Rd, Houston, TX 77075",
+   "phone": "+1713-910-2020",
+   "rating": 4.4,
+   "reviews": 51,
+   "n_answers": 10,
+   "highlights_es": [
+    "Dos personas dijeron que había mucho estacionamiento. No comentaron si era gratis.",
+    "En una quinceañera, el salón ya estaba fresco cuando empezó la fiesta. En otro evento, lo prendieron una hora antes, hizo calor durante la cena y el salón llegó a 70 °F hasta que cayó el sol."
+   ],
+   "highlights_en": [
+    "Two guests said there was plenty of parking. Neither mentioned whether there was a fee.",
+    "One family said the hall was already cool when their quince started. Another reviewer said the AC came on an hour before the event, dinner was hot, and the room didn’t reach 70°F until sundown."
+   ]
+  },
+  {
+   "slug": "diana-s-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Diana's Reception Hall",
+   "address": "11509 Veterans Memorial Dr, Houston, TX 77067",
+   "phone": "+1713-822-2124",
+   "rating": 5,
+   "reviews": 32,
+   "n_answers": 10,
+   "highlights_es": [
+    "Una reseña dice que el estacionamiento está bien. No dice cuántos carros caben ni si es gratis.",
+    "En un evento, 150 personas cupieron cómodamente en el salón."
+   ],
+   "highlights_en": [
+    "One reviewer liked the parking, but didn’t say how many spaces there are or whether it’s free.",
+    "One reviewer said the hall comfortably held 150 people for their event."
+   ]
+  },
+  {
+   "slug": "anais-event-company",
+   "hub": "salones-de-fiestas",
+   "name": "ANAIS Event Company",
+   "address": "10510 Harwin Dr. Suite B, Houston, TX 77036",
+   "phone": "+1281-933-0331",
+   "rating": 4.7,
+   "reviews": 150,
+   "n_answers": 9,
+   "highlights_es": [
+    "Una reseña describe el salón como muy amplio, pero otras dicen que se sintió chico o que queda bien para fiestas pequeñas. Ninguna da un cupo exacto.",
+    "Una pareja dice que su paquete de boda incluía toda la decoración. Otra reseña menciona un paquete negociado con el DJ que incluía chispas, pero dice que no le respetaron el precio acordado."
+   ],
+   "highlights_en": [
+    "One reviewer found the hall roomy, while others found it small or said it worked well for small parties. No one gives a guest limit.",
+    "One wedding reviewer says full décor was part of the package. Another was quoted a DJ deal with spark effects, but says the agreed price wasn’t honored."
+   ]
+  },
+  {
+   "slug": "real-de-minas-banquet-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Real De Minas Banquet Hall",
+   "address": "8107 Airline Dr, Houston, TX 77037",
+   "phone": "+1281-389-8925",
+   "rating": 4.6,
+   "reviews": 93,
+   "n_answers": 9,
+   "highlights_es": [
+    "Una reseña dice que hay amplio estacionamiento.",
+    "En una fiesta de 200 invitados, una persona contó que faltaron asientos."
+   ],
+   "highlights_en": [
+    "One reviewer said there was plenty of parking.",
+    "One reviewer attended an event with 200 guests and said there weren’t enough seats for everyone."
+   ]
+  },
+  {
+   "slug": "houston-party-house",
+   "hub": "salones-de-fiestas",
+   "name": "Houston Party House",
+   "address": "2013 Rosedale St, Houston, TX 77004",
+   "phone": "+1713-865-6441",
+   "rating": 4.6,
+   "reviews": 48,
+   "n_answers": 9,
+   "highlights_es": [
+    "A varios clientes se les hizo fácil estacionarse, pero uno calculó que solo cabían unos 8 carros y otro dijo que el estacionamiento fue el único problema. Una persona contó que pagó por estacionarse ahí un domingo.",
+    "Una persona contó que el termostato marcaba 82 °F durante su fiesta, aun con las puertas cerradas."
+   ],
+   "highlights_en": [
+    "Some guests had an easy time parking, while one estimated there was room for only about 8 cars and another said parking was their only issue. One reviewer paid to park there on a Sunday.",
+    "One guest said the thermostat read 82°F during their event, even with the doors closed."
+   ]
+  },
+  {
+   "slug": "the-seremoni-venue-brick-house-formerly-soiree-event-venue",
+   "hub": "salones-de-fiestas",
+   "name": "The Seremoni Venue – Brick House (formerly Soiree Event Venue)",
+   "address": "1125 Providence St, Houston, TX 77002",
+   "phone": "+1346-348-4226",
+   "rating": 4.8,
+   "reviews": 47,
+   "n_answers": 9,
+   "highlights_es": [
+    "Una reseña dice que había bastante estacionamiento y espacio para que te recogiera un Uber. Otra cuenta que pudo estacionarse cerca, pero ninguna menciona si es gratis.",
+    "Una organizadora cuenta que en su conferencia cupieron cómodamente cientos de mujeres. No da un número exacto ni dice cuál es el cupo máximo."
+   ],
+   "highlights_en": [
+    "One guest found plenty of parking and room for Uber pickups. Another said guests didn’t have far to walk, and neither review says whether parking is free.",
+    "One organizer said the room comfortably held hundreds of women for a conference. She didn’t give an exact headcount or a maximum capacity."
+   ]
+  },
+  {
+   "slug": "ct-s-creative-art-space",
+   "hub": "salones-de-fiestas",
+   "name": "CT's Creative Art Space",
+   "address": "1304 S Loop W, Houston, TX 77054",
+   "phone": "+1713-742-2425",
+   "rating": 4.9,
+   "reviews": 42,
+   "n_answers": 9,
+   "highlights_es": [
+    "Dos reseñas dicen que había bastante estacionamiento, incluso para una fiesta de 40 personas. Otra cuenta que pudo estacionarse justo enfrente del edificio.",
+    "Una familia hizo una fiesta de 40 personas y dice que el espacio les quedó perfecto. Usaron la planta baja para la fiesta y el segundo piso para las fotos."
+   ],
+   "highlights_en": [
+    "Guests had plenty of room to park at a party of 40. Another reviewer said parking was right in front of the building.",
+    "One reviewer said the space worked perfectly for their group of 40. They held the party downstairs and took photos upstairs."
+   ]
+  },
+  {
+   "slug": "estrellita-party-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Estrellita Party Hall",
+   "address": "609 E Witcher Ln, Houston, TX 77076",
+   "phone": "+1281-330-6777",
+   "rating": 4.6,
+   "reviews": 38,
+   "n_answers": 9,
+   "highlights_es": [
+    "Un cliente tuvo problemas con el estacionamiento y cuenta que su carro salió dañado.",
+    "Un cliente cuenta que el aire acondicionado falló durante su fiesta en verano."
+   ],
+   "highlights_en": [
+    "One guest had trouble with the parking situation and said their car was damaged.",
+    "One reviewer said the AC wasn’t working right during their summer party."
+   ]
+  },
+  {
+   "slug": "alegrias-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Alegrias Reception Hall",
+   "address": "513 S Allen-Genoa Rd, South Houston, TX 77587",
+   "phone": "+1832-206-9380",
+   "rating": 4.2,
+   "reviews": 34,
+   "n_answers": 9,
+   "highlights_es": [
+    "Un cliente dice que hay buen estacionamiento.",
+    "Una clienta dice que el salón le pareció perfecto para una fiesta de 80 invitados. Otros clientes también lo recomiendan para fiestas pequeñas."
+   ],
+   "highlights_en": [
+    "One guest said the parking was good.",
+    "One reviewer said the hall was just right for a party of 80. Several others described it as a good spot for a small gathering."
+   ]
+  },
+  {
+   "slug": "verandas-events",
+   "hub": "salones-de-fiestas",
+   "name": "Verandas Events",
+   "address": "3101 Airline Dr, Houston, TX 77022",
+   "phone": null,
+   "rating": 4.4,
+   "reviews": 9,
+   "n_answers": 9,
+   "highlights_es": [
+    "Una reseña dice que hay bastante estacionamiento. Otra calcula que caben entre 10 y 15 carros y que después se complica encontrar lugar.",
+    "Una persona que rentó el salón para una graduación contó que hay dos baños y que estaban limpios."
+   ],
+   "highlights_en": [
+    "One guest found plenty of parking. Another said it worked fine for about 10 to 15 cars but got tricky after that.",
+    "A graduation party reviewer counted two restrooms and said both were clean."
+   ]
+  },
+  {
+   "slug": "imperio-ballrooms-by-photomundo-event-planner",
+   "hub": "salones-de-fiestas",
+   "name": "Imperio Ballrooms by Photomundo Event Planner",
+   "address": "55 Cooper Rd, Houston, TX 77076",
+   "phone": "+1713-697-4365",
+   "rating": 4.4,
+   "reviews": 184,
+   "n_answers": 8,
+   "highlights_es": [
+    "Una reseña dice que el estacionamiento es amplio. No menciona si es gratis.",
+    "A una persona le gustó mucho el aire acondicionado, pero otra dijo que hacía mucho calor."
+   ],
+   "highlights_en": [
+    "One reviewer said there was plenty of parking. They didn’t say whether it was free.",
+    "One guest gave the AC five stars, while another said the hall was really hot."
+   ]
+  },
+  {
+   "slug": "los-alcatraces-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Los Alcatraces Reception Hall",
+   "address": "11939 Eastex Freeway Feeder Rd, Houston, TX 77039",
+   "phone": "+1832-744-4739",
+   "rating": 4.2,
+   "reviews": 173,
+   "n_answers": 8,
+   "highlights_es": [
+    "El estacionamiento se comparte con otros negocios. Algunos clientes dicen que sí hay espacio suficiente, pero a otros les pareció limitado.",
+    "Dos reseñas cuentan que el aire acondicionado falló o no enfrió lo suficiente durante la fiesta. Una persona se tuvo que ir temprano."
+   ],
+   "highlights_en": [
+    "Parking is shared with other businesses. Some guests said there was enough room, while others found the lot tight.",
+    "One guest left early because the AC wasn’t working. Another said it couldn’t keep the room cool with everyone there."
+   ]
+  },
+  {
+   "slug": "david-alexander-events",
+   "hub": "salones-de-fiestas",
+   "name": "DAVID ALEXANDER EVENTS",
+   "address": "4343 Telephone Rd, Houston, TX 77087",
+   "phone": "+1713-320-0535",
+   "rating": 5,
+   "reviews": 83,
+   "n_answers": 8,
+   "highlights_es": [
+    "Una reseña dice que hay amplio estacionamiento y otra menciona servicio de valet. No dicen si alguno es gratis.",
+    "Una familia contó que hubo personal de seguridad en su quinceañera. Las reseñas no dicen qué tan segura es la zona."
+   ],
+   "highlights_en": [
+    "One reviewer says there’s plenty of parking, and another mentions valet service. Neither says whether parking or valet is free.",
+    "One family mentioned having security staff at their quinceañera. The reviews don’t say anything about safety in the neighborhood."
+   ]
+  },
+  {
+   "slug": "the-ballroom-at-bayou-place",
+   "hub": "salones-de-fiestas",
+   "name": "The Ballroom at Bayou Place",
+   "address": "500 Texas Ave, Houston, TX 77002",
+   "phone": "+1713-400-1299",
+   "rating": 4.5,
+   "reviews": 364,
+   "n_answers": 7,
+   "highlights_es": [
+    "Hay valet y se puede estacionar en la calle. A unos les fue bien con el valet, pero otros dicen que es caro y tarda mucho, con una espera de 45 minutos en un caso. Varios batallaron para encontrar estacionamiento.",
+    "Una pareja hizo su recepción con unos 500 invitados y otra reseña cuenta de un evento para 480 atletas y familiares. En Curtain Call, el salón más chico, una familia celebró con 85 invitados y dice que el espacio les quedó perfecto."
+   ],
+   "highlights_en": [
+    "The venue offers valet, and one guest parked on the street. Some guests found valet efficient, while others called it pricey or slow, including one who waited 45 minutes. Several said parking was hard to find or confusing.",
+    "One wedding reception had about 500 guests, and another group brought 480 athletes and family members. A family who booked the smaller Curtain Call space said it was a great fit for their 85 guests."
+   ]
+  },
+  {
+   "slug": "jardines-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "JARDINES RECEPTION HALL",
+   "address": "6959 Harwin Dr. Ste 103, Houston, TX 77036",
+   "phone": "+1832-613-5296",
+   "rating": 4.8,
+   "reviews": 49,
+   "n_answers": 7,
+   "highlights_es": [
+    "Una reseña menciona que hay estacionamiento. No dice si hay suficientes lugares ni si es gratis.",
+    "Una clienta contrató un paquete con todo incluido. En distintos eventos, las familias cuentan que tuvieron comida, pastel, DJ y meseros, pero no detallan qué trae cada paquete."
+   ],
+   "highlights_en": [
+    "One reviewer mentions parking at the hall. They don’t say how many spots there are or whether it’s free.",
+    "One customer says she booked an all-inclusive package. Across different parties, reviewers mention food, cake, a DJ, and servers, though they don’t spell out what comes with each package."
+   ]
+  },
+  {
+   "slug": "los-angeles-event-center",
+   "hub": "salones-de-fiestas",
+   "name": "Los Angeles Event Center",
+   "address": "10080 Veterans Memorial Dr, Houston, TX 77038",
+   "phone": "+1832-361-8531",
+   "rating": 4.5,
+   "reviews": 39,
+   "n_answers": 7,
+   "highlights_es": [
+    "El salón chico tiene espacio para 100 personas, según una familia que lo rentó para un cumpleaños.",
+    "Una familia agradeció tener aire acondicionado para una fiesta infantil, pero otra persona contó que adentro hacía mucho calor durante una boda."
+   ],
+   "highlights_en": [
+    "One family who rented the smaller room for a birthday said it holds 100 people.",
+    "The AC was a plus for one family’s birthday party. A wedding guest said it got very hot inside."
+   ]
+  },
+  {
+   "slug": "majestic-events",
+   "hub": "salones-de-fiestas",
+   "name": "Majestic Events",
+   "address": "828 Lathrop St, Houston, TX 77020",
+   "phone": "+1832-736-7374",
+   "rating": 4.9,
+   "reviews": 35,
+   "n_answers": 7,
+   "highlights_es": [
+    "Los clientes dicen que hay buen espacio para estacionarse. A una familia le alcanzó para su fiesta. Las reseñas no dicen si es gratis.",
+    "Una persona que hizo ahí su baby shower dice que el aire acondicionado funcionó bien."
+   ],
+   "highlights_en": [
+    "Guests say there’s plenty of parking, and one reviewer had enough spots for a private family event. Nobody mentioned whether parking is free.",
+    "One guest said the AC worked well during their baby shower."
+   ]
+  },
+  {
+   "slug": "galena-park-event-center",
+   "hub": "salones-de-fiestas",
+   "name": "Galena Park Event Center",
+   "address": "101 N Main St, Galena Park, TX 77547",
+   "phone": "+1713-547-4888",
+   "rating": 5,
+   "reviews": 34,
+   "n_answers": 7,
+   "highlights_es": [
+    "Sí, hay buen espacio para estacionarse. En una boda alcanzó para todos los invitados y, en un baby shower con más de 70 personas, nadie batalló para estacionarse.",
+    "En un baby shower se juntaron más de 70 personas y todavía quedaba espacio para unas cuantas más."
+   ],
+   "highlights_en": [
+    "Guests say there’s plenty of parking, even for a baby shower with more than 70 people. One wedding guest said there was room for everyone to park.",
+    "One family held a baby shower here with more than 70 people and said they still had room for a few more."
+   ]
+  },
+  {
+   "slug": "vanessas-recepcion-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Vanessa’s Recepcion Hall",
+   "address": "11763 Vickery St Unit A, Houston, TX 77039",
+   "phone": "+1713-855-6227",
+   "rating": 4.8,
+   "reviews": 31,
+   "n_answers": 7,
+   "highlights_es": [
+    "Una familia cuenta que había alguien ayudando a estacionar los carros. No dicen si había suficientes lugares ni si el estacionamiento era gratis.",
+    "Un cliente dijo que los baños estaban limpios."
+   ],
+   "highlights_en": [
+    "One family said someone was out in the lot helping guests park. They didn’t say how much parking there was or whether it was free.",
+    "One reviewer said the restrooms were clean."
+   ]
+  },
+  {
+   "slug": "the-event-place-weddings-quinceaneras-events-in-houston-texa",
+   "hub": "salones-de-fiestas",
+   "name": "The Event Place - Weddings, Quinceaneras, Events in Houston, Texas",
+   "address": "508 James St, Houston, TX 77009",
+   "phone": "+1713-303-3921",
+   "rating": 4.8,
+   "reviews": 25,
+   "n_answers": 7,
+   "highlights_es": [
+    "A varios les pareció bueno el estacionamiento, pero una persona contó que el lote es chico y se llena rápido. También dijo que se puede estacionar en las calles cercanas, aunque hay poco espacio.",
+    "Una clienta contó que el salón puede conseguirte personal de seguridad para tu evento o que puedes contratar al tuyo."
+   ],
+   "highlights_en": [
+    "Several reviewers liked the parking, but one said the lot is small and fills up fast. That reviewer also said street parking is allowed on nearby side streets, where space is tight.",
+    "One customer said the venue can provide security officers for your event, or you can hire your own."
+   ]
+  },
+  {
+   "slug": "the-houston-hive",
+   "hub": "salones-de-fiestas",
+   "name": "The Houston Hive",
+   "address": "2304 Everett St, Houston, TX 77009",
+   "phone": "+1281-928-3738",
+   "rating": 5,
+   "reviews": 15,
+   "n_answers": 7,
+   "highlights_es": [
+    "En una reunión de Thanksgiving, todos los invitados se pudieron estacionar sin problema.",
+    "En una fiesta infantil, el aire enfrió tan bien que adentro ni se sintió el calor de afuera."
+   ],
+   "highlights_en": [
+    "One Thanksgiving host said parking was easy for all their guests.",
+    "One parent said the AC kept the room cool during their kid’s birthday party, even with the heat outside."
+   ]
+  },
+  {
+   "slug": "bayou-city-event-center",
+   "hub": "salones-de-fiestas",
+   "name": "Bayou City Event Center",
+   "address": "9401 Knight Rd, Houston, TX 77045",
+   "phone": "+1281-501-6720",
+   "rating": 4.6,
+   "reviews": 1796,
+   "n_answers": 6,
+   "highlights_es": [
+    "Hay bastante estacionamiento y una reseña dice que es gratis. Otra menciona que hay cajones accesibles.",
+    "Una reseña cuenta que hubo una boda con más de 1,100 invitados, y otra dice que en una cena de 500 a 600 personas sobró espacio."
+   ],
+   "highlights_en": [
+    "Reviewers describe a big parking lot with plenty of spaces. One says parking was free, and another mentions accessible spots.",
+    "One guest attended a wedding here with upward of 1,100 people. Another said there was plenty of room at a dinner for 500 to 600."
+   ]
+  },
+  {
+   "slug": "real-de-14-party-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Real de 14 Party Hall",
+   "address": "9351 Long Point Rd Ste c, Houston, TX 77055",
+   "phone": "+1832-267-3543",
+   "rating": 4.4,
+   "reviews": 48,
+   "n_answers": 6,
+   "highlights_es": [
+    "Tres reseñas hablan de fiestas de unas 100 personas, y otra dice que el salón queda bien para 120 invitados.",
+    "Una reseña dice que los baños estaban limpios y otra cuenta que el baño funcionaba bien."
+   ],
+   "highlights_en": [
+    "Three reviewers describe the hall as a good fit for about 100 guests. Another says it works well for 120.",
+    "One reviewer found the restrooms clean, and another said the bathroom worked well."
+   ]
+  },
+  {
+   "slug": "la-5ta-luna-event-hall",
+   "hub": "salones-de-fiestas",
+   "name": "La 5ta Luna - Event Hall",
+   "address": "14303 Lillja Rd, Houston, TX 77060",
+   "phone": null,
+   "rating": 4.5,
+   "reviews": 46,
+   "n_answers": 6,
+   "highlights_es": [
+    "Una persona contó que tuvo muchos problemas con el estacionamiento.",
+    "Una persona que fue a una quinceañera de 200 invitados calculó que ahí cabrían unas 400 personas sin problema."
+   ],
+   "highlights_en": [
+    "One reviewer said they had a lot of trouble with parking.",
+    "A guest at a 200-person quinceañera figured the venue could comfortably fit 400 people."
+   ]
+  },
+  {
+   "slug": "le-grand-lieu-event-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Le Grand Lieu Event Hall",
+   "address": "408 Engel St, Houston, TX 77011",
+   "phone": "+1832-881-0534",
+   "rating": 4.8,
+   "reviews": 42,
+   "n_answers": 6,
+   "highlights_es": [
+    "Hay opiniones encontradas: una persona dijo que había suficiente estacionamiento y otra dijo que no había. Dos reseñas mencionan servicio de valet, y en una de esas fiestas fue gratis.",
+    "Una persona contó que sus 200 invitados se movían a gusto entre el salón y el patio. En otro evento había unos cientos de invitados y el lugar no se sentía lleno."
+   ],
+   "highlights_en": [
+    "One reviewer found enough parking, while another said there was none. Two guests mentioned valet service, and one said it was free at the birthday party they attended.",
+    "One host had 200 guests with room to move around indoors and out. Another reviewer said the venue never felt crowded at an event with a few hundred people."
+   ]
+  },
+  {
+   "slug": "diamante-party-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Diamante Party Hall",
+   "address": "10911 Bauman Rd, Houston, TX 77076",
+   "phone": "+1832-630-4798",
+   "rating": 4.5,
+   "reviews": 37,
+   "n_answers": 6,
+   "highlights_es": [
+    "Un cliente calcula que caben unas 2,000 personas.",
+    "Un cliente cuenta que había un guardia afuera del salón."
+   ],
+   "highlights_en": [
+    "One reviewer guessed the hall could hold about 2,000 people.",
+    "One guest said there was a security guard outside the hall."
+   ]
+  },
+  {
+   "slug": "tulip-event-venue",
+   "hub": "salones-de-fiestas",
+   "name": "Tulip Event Venue",
+   "address": "7601 W Sam Houston Pkwy S Ste 700, Houston, TX 77072",
+   "phone": "+1281-846-8744",
+   "rating": 4.8,
+   "reviews": 26,
+   "n_answers": 6,
+   "highlights_es": [
+    "Varias personas dicen que hay bastante estacionamiento. Las reseñas no dicen si es gratis.",
+    "Una familia hizo un baby shower con 150 invitados y dice que estuvieron a gusto, sin sentirse apretados. Otra reseña recomienda el salón para hasta 120 personas, y a un grupo de 100 le quedó perfecto."
+   ],
+   "highlights_en": [
+    "Guests say there’s plenty of room to park. The reviews don’t say whether parking is free.",
+    "One group hosted a baby shower for 150 and said it didn’t feel crowded. Another reviewer recommends the space for up to 120, and a birthday party with 100 guests found it just right."
+   ]
+  },
+  {
+   "slug": "herreras-event-hall-5-6",
+   "hub": "salones-de-fiestas",
+   "name": "Herreras Event Hall 5&6",
+   "address": "4503 E Mt Houston Rd, Houston, TX 77093",
+   "phone": "+1281-590-7137",
+   "rating": 4,
+   "reviews": 25,
+   "n_answers": 6,
+   "highlights_es": [
+    "Sí hay seguridad en los eventos. Una reseña cuenta que se robaron tres camionetas pese a que había agentes del sheriff y guardias, y otras dos se quejan de cómo trabajaron los guardias durante la fiesta.",
+    "Dos familias cuentan que pagaron extra y llevaron su propio licor. Una también llevó cerveza y refrescos, y contrató a su propio grupo musical. Otra reseña también menciona un cargo por llevar bebidas."
+   ],
+   "highlights_en": [
+    "Reviewers saw security guards at events. One reported that three trucks were stolen despite the security presence, and two others complained about guards getting in the way on the dance floor.",
+    "Two families said they brought their own liquor and paid extra, and another reviewer also mentioned a fee for bringing drinks. One family brought beer and soda too and hired its own band."
+   ]
+  },
+  {
+   "slug": "the-root-house-venue",
+   "hub": "salones-de-fiestas",
+   "name": "The Root House Venue",
+   "address": "5227 Hartwick Rd, Houston, TX 77093",
+   "phone": "+1832-294-4047",
+   "rating": 5,
+   "reviews": 11,
+   "n_answers": 6,
+   "highlights_es": [
+    "Una reseña dice que hay bastante estacionamiento privado. No dice si es gratis.",
+    "Una reseña dice que los baños estaban muy limpios. No menciona si había suficientes."
+   ],
+   "highlights_en": [
+    "One guest found plenty of private parking. They didn’t say whether it was free.",
+    "One guest said the restrooms were spotless. They didn’t say how many there were or whether there were enough."
+   ]
+  },
+  {
+   "slug": "majestic-metro",
+   "hub": "salones-de-fiestas",
+   "name": "Majestic Metro",
+   "address": "911 Preston St, Houston, TX 77002",
+   "phone": "+1713-224-7226",
+   "rating": 4.8,
+   "reviews": 237,
+   "n_answers": 5,
+   "highlights_es": [
+    "Una reseña dice que el salón queda muy bien para eventos de 200 a 250 invitados. Otra cuenta que hizo un evento con alrededor de 300 personas.",
+    "Una persona contó que hacía tanto calor adentro que estuvo sudando todo el rato y que hacía falta arreglar el aire acondicionado."
+   ],
+   "highlights_en": [
+    "One reviewer says the space is a good fit for 200–250 guests. Another hosted about 300 people there.",
+    "One guest said they were sweating the whole time and that the AC needed to be fixed."
+   ]
+  },
+  {
+   "slug": "paradis-event-rentals",
+   "hub": "salones-de-fiestas",
+   "name": "PARADIS Event Rentals",
+   "address": "8282 Bellaire Blvd #140, Houston, TX 77036",
+   "phone": "+1346-240-4412",
+   "rating": 4.6,
+   "reviews": 71,
+   "n_answers": 5,
+   "highlights_es": [
+    "Un cliente comentó que el estacionamiento le quedó muy chico. Las reseñas no dicen si es gratis.",
+    "Una clienta dice que ofrecen un paquete completo y otra cuenta que lo pudo ajustar a su boda. Para un baby shower, el personal se encargó de la decoración, el pastel, la comida y la limpieza."
+   ],
+   "highlights_en": [
+    "One reviewer felt the parking lot was much too small. There’s no mention of whether parking is free.",
+    "A wedding reviewer says the all-inclusive packages can be customized. At one baby shower, the team handled the decorations, cake, food, and cleanup."
+   ]
+  },
+  {
+   "slug": "alberto-s-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Alberto's Reception Hall",
+   "address": "Houston, Texas 77063",
+   "phone": null,
+   "rating": 4.5,
+   "reviews": 11,
+   "n_answers": 5,
+   "highlights_es": [
+    "Una persona batalló para estacionarse porque el mecánico de al lado tenía el espacio ocupado con carros descompuestos.",
+    "Sí, hay cocina con refrigerador. Una persona encontró los dos sucios."
+   ],
+   "highlights_en": [
+    "One guest said there was nowhere to park because the mechanic next door had filled the space with broken-down cars.",
+    "The hall has a kitchen and a fridge. One guest said both were dirty."
+   ]
+  },
+  {
+   "slug": "jacinto-city-event-center",
+   "hub": "salones-de-fiestas",
+   "name": "Jacinto City Event Center",
+   "address": "10326 Palestine St, Jacinto City, TX 77029",
+   "phone": "+1832-921-6158",
+   "rating": 4.8,
+   "reviews": 10,
+   "n_answers": 5,
+   "highlights_es": [
+    "Hay estacionamiento adicional, y a un cliente le alivianó mucho tener ese espacio extra. La reseña no dice si es gratis.",
+    "Hay baños separados para hombres y mujeres. La reseña que los menciona no dice si estaban limpios ni si eran suficientes."
+   ],
+   "highlights_en": [
+    "One guest said the extra parking made things easier for their group. They didn’t say whether it was free.",
+    "A guest liked that there were separate men’s and women’s restrooms. They didn’t comment on how clean the restrooms were or whether there were enough."
+   ]
+  },
+  {
+   "slug": "andy-s-golden-saloncito",
+   "hub": "salones-de-fiestas",
+   "name": "Andy's Golden Saloncito",
+   "address": "2720 Beatty St, Houston, TX 77023",
+   "phone": "+1713-645-6569",
+   "rating": 4.5,
+   "reviews": 10,
+   "n_answers": 5,
+   "highlights_es": [
+    "Según una reseña, la renta incluye una bocina, un refrigerador, un asador, una mesa y sillas.",
+    "Una persona que rentó el salón dice que venía con una mesa y sillas."
+   ],
+   "highlights_en": [
+    "One reviewer says the rental comes with a speaker, a fridge, a barbecue pit, a table, and chairs.",
+    "A reviewer says a table and chairs are included."
+   ]
+  },
+  {
+   "slug": "las-dalias-party-events",
+   "hub": "salones-de-fiestas",
+   "name": "Las Dalias Party Events",
+   "address": "3107 Blalock Rd, Houston, TX 77080",
+   "phone": "+1832-884-3054",
+   "rating": 4.5,
+   "reviews": 31,
+   "n_answers": 4,
+   "highlights_es": [
+    "Para su quinceañera, una mamá contó que el salón decoró como ella lo pidió. Otra clienta dijo que la decoradora la ayudó con varios detalles. Las reseñas no aclaran si la decoración viene incluida o si puedes llevar la tuya.",
+    "Un cliente destacó el audio, al DJ y al animador de su evento. La reseña no dice si el DJ o el equipo de sonido vienen incluidos al rentar el salón."
+   ],
+   "highlights_en": [
+    "One parent got the decorations she picked for her daughter’s quinceañera, and another reviewer said the decorator helped her out. The reviews don’t say whether decorating is included or whether you can bring your own decorations.",
+    "One guest praised the sound and gave the DJ and emcee a shout-out. They didn’t say what comes with the rental."
+   ]
+  },
+  {
+   "slug": "memorie-s-reception-hall",
+   "hub": "salones-de-fiestas",
+   "name": "Memorie's Reception Hall",
+   "address": "10060 Veterans Memorial Dr, Houston, TX 77038",
+   "phone": "+1832-512-2051",
+   "rating": 4.3,
+   "reviews": 30,
+   "n_answers": 4,
+   "highlights_es": [
+    "Una reseña cuenta que rentaron el salón chico para un grupo de hasta 100 personas.",
+    "Sí, una reseña menciona que el salón tiene cocina."
+   ],
+   "highlights_en": [
+    "One reviewer rented the smaller room for a gathering of 100 people or fewer.",
+    "Yes, a guest lists a kitchen among the hall’s amenities."
+   ]
+  },
+  {
+   "slug": "jardin-escondido-hidden-garden",
+   "hub": "salones-de-fiestas",
+   "name": "Jardin escondido/ Hidden garden",
+   "address": "7405 Nodding Pines Ln, Houston, TX 77044",
+   "phone": "+1281-901-8489",
+   "rating": 4.8,
+   "reviews": 17,
+   "n_answers": 4,
+   "highlights_es": [
+    "Una clienta dice que el estacionamiento es muy amplio.",
+    "Sí, hay bastante espacio al aire libre y juegos para los niños."
+   ],
+   "highlights_en": [
+    "One reviewer says there’s plenty of room to park.",
+    "Yes, there’s plenty of outdoor space, including a playground for kids."
+   ]
+  },
+  {
+   "slug": "luxe-noir-venue",
+   "hub": "salones-de-fiestas",
+   "name": "Luxe Noir Venue",
+   "address": "6920 Cook Rd #111, Houston, TX 77072",
+   "phone": "+1281-780-7651",
+   "rating": 5,
+   "reviews": 4,
+   "n_answers": 3,
+   "highlights_es": [
+    "Una clienta cuenta que el salón se mantuvo bien frío y cómodo durante su evento.",
+    "Las tres reseñas dicen que recibieron un trato amable y atento. Una clienta cuenta que la dueña estuvo al pendiente de sus preguntas y de lo que necesitaba durante la renta."
+   ],
+   "highlights_en": [
+    "One reviewer said the room was nice and cold, and guests were comfortable during the event.",
+    "All three reviewers described the service as friendly and helpful. One said Mrs. Jas made sure everything was taken care of even on short notice."
+   ]
+  }
+ ]
+}

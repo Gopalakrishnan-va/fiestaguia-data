@@ -1,0 +1,195 @@
+{
+ "slug": "tacos-quita-hambre-taquizas-texas",
+ "hub": "taquizas",
+ "name": "Tacos Quita hambre 😋 Taquizas Texas 😋",
+ "category": "Taquería",
+ "address": "5300 De Soto St, Houston, TX 77091",
+ "phone": "+1346-718-7886",
+ "website": "https://www.facebook.com/share/9ebkw21Rxk2TFea4/?mibextid=wwXIfr",
+ "rating": 4.6,
+ "reviews": 27,
+ "lat": 29.5746625,
+ "lng": -95.28709359999999,
+ "place_id": "ChIJZ_tpMdvHQIYRnvhl54uomHA",
+ "n_answers": 8,
+ "answers": [
+  {
+   "id": "taquiza",
+   "q_es": "¿Hacen taquizas para fiestas o eventos?",
+   "q_en": "Do they cater taquizas for parties?",
+   "answer_es": "Sí, hacen taquizas para fiestas. Dos clientes cuentan que los contrataron para sus fiestas, una de ellas para el cumpleaños de un niño de 3 años.",
+   "answer_en": "Yes, customers have booked them for parties, including a birthday party for a 3-year-old.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Contraté este servicio de taquiza para el cumpleaños de mi hijo de 3 años y pagué $600.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-11-24"
+    },
+    {
+     "text": "Contraté el servicio de taquiza con ellos no lo recomiendo para nada",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-09-27"
+    }
+   ]
+  },
+  {
+   "id": "servicio_sitio",
+   "q_es": "¿Llevan personal a la fiesta y sirven a los invitados?",
+   "q_en": "Do they bring staff to serve guests?",
+   "answer_es": "Una clienta cuenta que el personal fue a su casa para la fiesta, pero no sirvió las quesadillas ni las aguas frescas del paquete.",
+   "answer_en": "One customer says the crew came to their home for the party but skipped serving the quesadillas and aguas frescas that came with the package.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "realizamos el pago antes de que sus empleados ingresaran a nuestro domicilio",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-11-24"
+    },
+    {
+     "text": "no sirvieron las quesadillas ni las aguas frescas que incluía el paquete",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales a la hora acordada?",
+   "q_en": "Do they arrive on time?",
+   "answer_es": "Tres clientes dicen que llegaron tarde. Uno reportó una hora de retraso, otro más de una hora y otro dos horas.",
+   "answer_en": "Three customers reported late arrivals, with delays of one hour, more than an hour, and two hours.",
+   "stance": "no",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "llegaron muy tarde dos horas después de lo acordado",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-09-27"
+    },
+    {
+     "text": "Llegaron más de una hora tarde",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-08-26"
+    }
+   ]
+  },
+  {
+   "id": "caliente",
+   "q_es": "¿La comida llega caliente y fresca?",
+   "q_en": "Does the food arrive hot and fresh?",
+   "answer_es": "Una clienta dice que la comida llegó tibia y que los frijoles parecían echados a perder. Otro cliente dice que sus frijoles llegaron fríos.",
+   "answer_en": "One customer said the food arrived lukewarm and the beans seemed spoiled. Another said the beans came cold.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "y los frijoles por los que pagué $50 adicionales presentaban señales de estar echados a perder.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-11-24"
+    },
+    {
+     "text": "Y los frijoles venían casi vacíos y fríos",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-08-26"
+    }
+   ]
+  },
+  {
+   "id": "incluye",
+   "q_es": "¿Qué viene incluido (frijoles, arroz, bebidas)?",
+   "q_en": "What's included (beans, rice, drinks)?",
+   "answer_es": "Una clienta dice que su paquete incluía quesadillas y aguas frescas, pero no se las sirvieron. Los frijoles le costaron $50 extra.",
+   "answer_en": "One customer said quesadillas and aguas frescas were included in her package but never served. She paid an extra $50 for beans.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "no sirvieron las quesadillas ni las aguas frescas que incluía el paquete",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-11-24"
+    },
+    {
+     "text": "los frijoles por los que pagué $50 adicionales",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "porciones",
+   "q_es": "¿Las porciones alcanzan para todos?",
+   "q_en": "Is there enough food for everyone?",
+   "answer_es": "Un cliente cuenta que los frijoles llegaron casi vacíos.",
+   "answer_en": "One customer said the beans arrived nearly empty.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Y los frijoles venían casi vacíos y fríos",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-08-26"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta por persona o por paquete?",
+   "q_en": "How much per person or per package?",
+   "answer_es": "Una clienta pagó $600 por la taquiza para un cumpleaños y $50 extra por los frijoles.",
+   "answer_en": "A customer reported paying $600 for birthday party catering, plus $50 for beans.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Contraté este servicio de taquiza para el cumpleaños de mi hijo de 3 años y pagué $600.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-11-24"
+    },
+    {
+     "text": "los frijoles por los que pagué $50 adicionales",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "q_es": "¿El lugar es limpio e higiénico?",
+   "q_en": "Is the place clean?",
+   "answer_es": "Sí, un cliente dice que el lugar está súper limpio y otro destaca la higiene.",
+   "answer_en": "Yes, one reviewer said the place was very clean, and another also praised the cleanliness.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Excelente servicio, higiene y amabilidad y lo importante, muy rica la comida",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-01-15"
+    },
+    {
+     "text": "y lo más importante esque está súper limpio",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-01-14"
+    }
+   ]
+  }
+ ]
+}

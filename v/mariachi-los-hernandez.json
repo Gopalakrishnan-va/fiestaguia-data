@@ -1,0 +1,108 @@
+{
+ "slug": "mariachi-los-hernandez",
+ "hub": "mariachis",
+ "name": "Mariachi Los Hernandez",
+ "category": "Banda de música",
+ "address": null,
+ "phone": "+1713-842-2092",
+ "website": "https://mariachiloshernandezhouston.com/",
+ "rating": 5,
+ "reviews": 12,
+ "lat": 29.651486,
+ "lng": -95.4811884,
+ "place_id": "ChIJUWtESmjrQIYRl3gbyV15M7E",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí, una reseña cuenta que llegaron a tiempo.",
+   "answer_en": "One customer says the band showed up on time.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Punctual, fast response, and great singing !",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-08"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Una persona cuenta que le contestaron rápido.",
+   "answer_en": "One customer says they got a quick response.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Punctual, fast response, and great singing !",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-08"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Han tocado en cumpleaños, en una boda y en una celebración en memoria de un ser querido.",
+   "answer_en": "Customers hired them for birthday parties, a wedding, and a celebration of life.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Tocaron en mi boda y tocan muy hermoso.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-11-22"
+    },
+    {
+     "text": "The mariachi group gave a beautiful and heartfelt performance at my brother's celebration of life.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-05"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, una persona que los contrató para el cumpleaños de su mamá cuenta que uno puede escoger las alabanzas que tocan.",
+   "answer_en": "One customer says you can pick the worship songs they play. The band performed them at their mom’s birthday.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Eyos tocaron en el cumpleaños de mi mamá hermosas alabanzas y uno también las puede elegir",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-03-29"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Sí, una persona cuenta que el mariachi tocó y cantó para darle una sorpresa a su mamá en su cumpleaños.",
+   "answer_en": "Yes, one customer surprised their mom on her birthday with live music and singing from the band.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Surprised my mother on her birthday and they played and sang beautifully.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-17"
+    }
+   ]
+  }
+ ]
+}

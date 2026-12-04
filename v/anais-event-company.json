@@ -1,0 +1,212 @@
+{
+ "slug": "anais-event-company",
+ "hub": "salones-de-fiestas",
+ "name": "ANAIS Event Company",
+ "category": "Recinto para eventos",
+ "address": "10510 Harwin Dr. Suite B, Houston, TX 77036",
+ "phone": "+1281-933-0331",
+ "website": "http://www.anaisrc.com/",
+ "rating": 4.7,
+ "reviews": 150,
+ "lat": 29.717836499999997,
+ "lng": -95.55358539999999,
+ "place_id": "ChIJ2SSA66XdQIYRzBZ44VK9G74",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una reseña describe el salón como muy amplio, pero otras dicen que se sintió chico o que queda bien para fiestas pequeñas. Ninguna da un cupo exacto.",
+   "answer_en": "One reviewer found the hall roomy, while others found it small or said it worked well for small parties. No one gives a guest limit.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "El lugar está hermoso muy amplio",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-11-07"
+    },
+    {
+     "text": "Overall is okay, but way too many people for this small area.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2023-05-18"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una pareja dice que su paquete de boda incluía toda la decoración. Otra reseña menciona un paquete negociado con el DJ que incluía chispas, pero dice que no le respetaron el precio acordado.",
+   "answer_en": "One wedding reviewer says full décor was part of the package. Another was quoted a DJ deal with spark effects, but says the agreed price wasn’t honored.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Anais has some great affordable packages that include so much like full decorations",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-07-02"
+    },
+    {
+     "text": "she would give me a package deal with sparkles included for a specific price",
+     "lang": "en",
+     "rating": 3,
+     "date": "2023-10-24"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una reseña menciona que el salón tenía mantelería y sillas Chiavari. Otra cuenta que la compañía le llevó sillas para su evento.",
+   "answer_en": "One customer says the venue had linens and Chiavari chairs. Another used ANAIS to supply chairs for a memorial service.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "they had nice linens to work with and chivari chairs",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-07-22"
+    },
+    {
+     "text": "needed chairs and staff to assist in tying bows on chairs",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-10-31"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Sí, hay paquetes que incluyen toda la decoración y también se puede contratar el servicio de decoración. Una clienta usó sus propias flores con los centros de mesa del lugar.",
+   "answer_en": "Customers have hired ANAIS to decorate, and one wedding reviewer says full décor came with the package. Another reviewer used their own fresh flowers with the venue’s centerpieces.",
+   "stance": "si",
+   "mentions": 16,
+   "quotes": [
+    {
+     "text": "son capaz de instalar un gran montaje de decoración con un presupuesto accesible",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-12"
+    },
+    {
+     "text": "Anais has some great affordable packages that include so much like full decorations",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-07-02"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una clienta dice que no le respetaron el precio acordado para el paquete con DJ y chispas porque, según le dijeron, el DJ había subido su tarifa.",
+   "answer_en": "One customer says the company didn’t honor the agreed price for a DJ package with spark effects. The reason they were given was that the DJ had raised his rate.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "they were not able to keep their word bc supposedly the DJ had increased his price",
+     "lang": "en",
+     "rating": 3,
+     "date": "2023-10-24"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una clienta cuenta que negoció un paquete con DJ y chispas para su evento. La reseña habla de ese trato en particular.",
+   "answer_en": "One reviewer arranged a DJ package with spark effects for their event.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "DJ - I made a contract with Alexa and she assured me that she would give me a package deal with sparkles included",
+     "lang": "en",
+     "rating": 3,
+     "date": "2023-10-24"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, una reseña cuenta que la ceremonia se hizo en el patio. Otra también menciona que su ceremonia fue al aire libre.",
+   "answer_en": "Yes. One wedding reviewer says they held their ceremony on the patio, and another also describes an outdoor ceremony.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Everything started well with our ceremony at the patio",
+     "lang": "en",
+     "rating": 3,
+     "date": "2023-10-24"
+    },
+    {
+     "text": "The hall was exquisitely decorated, the ceremony outside well put together.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-08-15"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que el equipo fue atento y estuvo al pendiente de los detalles. Dos reseñas mencionan que hicieron falta meseros, y una cuenta que la comida y las bebidas tardaron en salir.",
+   "answer_en": "Many reviewers say the staff was attentive and quick to help. Two reviews describe too few servers, and one of them reports long waits for food and drinks.",
+   "stance": "mixto",
+   "mentions": 45,
+   "quotes": [
+    {
+     "text": "buena musica,algo que mejorar,pocos meseros.Lo recomiendo.",
+     "lang": "es",
+     "rating": 4,
+     "date": "2023-05-07"
+    },
+    {
+     "text": "Alexa and her team were so attentive and helpful.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-26"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varias personas dicen que los precios fueron accesibles o justos, aunque una encontró caras las rentas de decoración. Esa misma reseña menciona que le pidieron $300 de depósito para apartar la fecha.",
+   "answer_en": "Several customers found the pricing fair or said ANAIS worked within their budget. One reviewer thought the décor rentals were overpriced and was asked for a $300 deposit to hold the date.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "instalar un gran montaje de decoración con un presupuesto accesible",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-12"
+    },
+    {
+     "text": "request payment of deposit of $300 to save a date",
+     "lang": "en",
+     "rating": 2,
+     "date": "2021-08-24"
+    }
+   ]
+  }
+ ]
+}

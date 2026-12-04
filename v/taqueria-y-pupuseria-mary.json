@@ -1,0 +1,68 @@
+{
+ "slug": "taqueria-y-pupuseria-mary",
+ "hub": "taquizas",
+ "name": "Taqueria y Pupuseria Mary",
+ "category": "Catering móvil",
+ "address": "1701 McCarty St, Houston, TX 77029",
+ "phone": "+1832-889-6183",
+ "website": null,
+ "rating": 4.5,
+ "reviews": 23,
+ "lat": 29.760945399999997,
+ "lng": -95.2833309,
+ "place_id": "ChIJ5y9Obd-9QIYRw7m2opD5fvw",
+ "n_answers": 3,
+ "answers": [
+  {
+   "id": "caliente",
+   "q_es": "¿La comida llega caliente y fresca?",
+   "q_en": "Does the food arrive hot and fresh?",
+   "answer_es": "Un cliente dijo que los tacos estaban frescos. No comentó si estaban calientes.",
+   "answer_en": "One reviewer said the tacos tasted fresh and didn’t mention how hot they were.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Great place for some quick tacos. There really great and fresh",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-05-19"
+    }
+   ]
+  },
+  {
+   "id": "porciones",
+   "q_es": "¿Las porciones alcanzan para todos?",
+   "q_en": "Is there enough food for everyone?",
+   "answer_es": "Un cliente dijo que servían bastante comida.",
+   "answer_en": "One reviewer said there was plenty of food.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Cool taste okay and plentiful",
+     "lang": "en",
+     "rating": 3,
+     "date": "2022-05-14"
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "q_es": "¿El lugar es limpio e higiénico?",
+   "q_en": "Is the place clean?",
+   "answer_es": "Un cliente comentó que el lugar era muy higiénico.",
+   "answer_en": "One reviewer described the place as very hygienic.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Muy buen servicio muy higienico y economico",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-11-12"
+    }
+   ]
+  }
+ ]
+}

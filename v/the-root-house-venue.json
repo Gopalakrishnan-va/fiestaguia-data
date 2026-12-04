@@ -1,0 +1,125 @@
+{
+ "slug": "the-root-house-venue",
+ "hub": "salones-de-fiestas",
+ "name": "The Root House Venue",
+ "category": "Recinto para eventos",
+ "address": "5227 Hartwick Rd, Houston, TX 77093",
+ "phone": "+1832-294-4047",
+ "website": null,
+ "rating": 5,
+ "reviews": 11,
+ "lat": 29.8851721,
+ "lng": -95.3131631,
+ "place_id": "ChIJR46hnIe3QIYRTC7joN1LS0A",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que hay bastante estacionamiento privado. No dice si es gratis.",
+   "answer_en": "One guest found plenty of private parking. They didn’t say whether it was free.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Super cute place + plenty of parking!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una reseña dice que los baños estaban muy limpios. No menciona si había suficientes.",
+   "answer_en": "One guest said the restrooms were spotless. They didn’t say how many there were or whether there were enough.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Cleanliness of the pool, outdoor, indoor and restrooms was on point.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una reseña dice que puedes decorar a tu gusto. No menciona si la renta incluye decoración.",
+   "answer_en": "A guest liked that the white walls and natural wood tones gave them the freedom to decorate however they wanted. They didn’t mention whether decorations come with the rental.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the white walls w/natural wood tones that allows you to decorate any which way your heart desires.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, una reseña dice que el área al aire libre es amplia y moderna, y también menciona la alberca.",
+   "answer_en": "Yes. One guest described the outdoor event space as spacious and modern and called out the pool as a favorite.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Spacious and modern event space (inside and outside)",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Los clientes dicen que los anfitriones son amables, se comunican bien y ayudan con las dudas y los preparativos. Las reseñas no dicen cuántas personas atienden durante el evento.",
+   "answer_en": "Guests found the owners welcoming and easy to reach, and one guest said the crew was helpful from the tour through setup. The reviews don’t say whether there were enough staff on hand during the event.",
+   "stance": "si",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "los anfitriones son super amables y te ayudan a que tu evento sea una experiencia única",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-08"
+    },
+    {
+     "text": "Melannie and her crew were awesome and very informative from touring, booking, set up and finalizing our event.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Un cliente dice que el precio le pareció muy bueno por el tiempo que les dieron y lo que venía con la renta. No dio una cifra.",
+   "answer_en": "One guest felt they got a good deal for the time they had and what came with the venue. They didn’t say how much they paid.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the prices are great for the amount of time they give and everything that comes with the venue",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-27"
+    }
+   ]
+  }
+ ]
+}

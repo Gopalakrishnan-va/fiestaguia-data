@@ -1,0 +1,275 @@
+{
+ "slug": "la-finca-arizbel-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "La Finca Arizbel Reception Hall",
+ "category": "Recinto para eventos",
+ "address": "906 Blue Bell Rd, Houston, TX 77038",
+ "phone": "+1713-545-3579",
+ "website": null,
+ "rating": 3.2,
+ "reviews": 56,
+ "lat": 29.904746099999997,
+ "lng": -95.41758999999999,
+ "place_id": "ChIJjzpoy0vIQIYRD838oxy5wbM",
+ "n_answers": 12,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Dos reseñas dicen que no había dónde estacionarse.",
+   "answer_en": "Two reviewers said there was no parking available.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "en el lugar. Ni parqueadero habia.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-08-15"
+    },
+    {
+     "text": "This is trash no parking no ac",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-09"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Varios invitados cuentan que no funcionó el aire y que la gente estaba sudando. Una reseña dice que no hay aire central y otra menciona que tampoco había aire en los baños.",
+   "answer_en": "Guests reported sweating through events because the AC wasn’t working. One reviewer said there was no central air, and another reported no AC in the restrooms.",
+   "stance": "no",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "El aire no funciono durante toda la fiesta",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-08-15"
+    },
+    {
+     "text": "The AC did not work and people were sweating.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-09"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Hay quejas de baños sucios o descompuestos, con arañas, sin agua o sin papel. Una persona menciona que solo había un baño para hombres.",
+   "answer_en": "Reviewers reported dirty or broken restrooms, spiders, no running water, and missing toilet paper or paper towels. One reviewer said there was only one men’s restroom.",
+   "stance": "no",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "No tienen agua en el baño",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-12-12"
+    },
+    {
+     "text": "Dirty and broken restrooms. No a/c in restrooms (single one for men next to band/dj area).",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-08-16"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "En una quinceañera, la comida venía incluida en el paquete, pero la persona que escribió la reseña dijo que estaba cruda y sin sabor. Otras dos reseñas hablan de los paquetes en general.",
+   "answer_en": "One guest said the quinceañera package included food, which they described as undercooked and bland. Two other reviewers mentioned packages in general.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "la comida iba incluida en el paquete y estaba horrible cruda y sin ningún sabor.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-08-10"
+    },
+    {
+     "text": "very good packages everything that was promise we got",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-07-05"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una persona que rentó la piscina contó que decoró para su fiesta. Otras elogiaron la decoración de sus eventos o dijeron que Sandra les orientó para escogerla.",
+   "answer_en": "A customer who rented the pool said they decorated for their party. Other reviewers liked the event decorations or said Sandra helped them choose what to use.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "me tocó pagar para que me ayudaran a limpiar para poder decorar",
+     "lang": "es",
+     "rating": 1,
+     "date": "2023-08-26"
+    },
+    {
+     "text": "Sandra was great in guiding us on what type of decorations and catering to offer our guests.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-09-13"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, una persona que fue a una quinceañera menciona que el salón tiene cocina.",
+   "answer_en": "Yes. A guest who attended a quinceañera mentioned a kitchen at the venue.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "there were big flying roaches near our table and in the kitchen",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-09"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una persona dice que le quisieron cobrar más después de acordar el contrato. Otra cuenta que pagó $300 extra por una mesa de fruta que nunca le pusieron.",
+   "answer_en": "One customer said the venue tried to charge more after they’d agreed on the contract. Another said they paid an extra $300 for a fruit table that never showed up.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "she tried to charge more after the contract was agreed upon",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-08-26"
+    },
+    {
+     "text": "nos cobró una mesa de fruta que fueron 300$ mas y no no la puso en nuestra fiesta",
+     "lang": "es",
+     "rating": 1,
+     "date": "2018-12-22"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "Una persona cuenta que la encargada no quería devolverle el depósito.",
+   "answer_en": "One reviewer said the woman in charge didn’t want to give their deposit back.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "y no quiere devolver el depósito.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-08-26"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una persona quedó encantada con el DJ de su boda y otra recomendó al DJ JRS. También hay una reseña que dice que la dueña tiene contactos de DJs.",
+   "answer_en": "One couple’s wedding review praised the DJ, and another reviewer recommended DJ JRS. A third said the owner has DJ contacts.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Fue maravilloso, el Dj también fue increíble.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-12-05"
+    },
+    {
+     "text": "I LIKE THE DJ JRS HE'S GOOD PLAYS ALL KINDS OF MUSIC EVEN SOCA",
+     "lang": "en",
+     "rating": 5,
+     "date": "2018-08-14"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, una persona cuenta que rentó la piscina para un cumpleaños y que ese mismo día estaban cortando el pasto.",
+   "answer_en": "Yes. One customer rented the pool for a birthday and said the yard was being mowed on the day of the party.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "el propio día del pary le estaban cortando la yarda",
+     "lang": "es",
+     "rating": 1,
+     "date": "2023-08-26"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Algunos clientes dicen que los atendieron con amabilidad y que la administración estuvo al pendiente de los detalles. Otros cuentan que la encargada quiso hacer todo sola, que no hubo bartender o que no les hicieron caso cuando pidieron ayuda.",
+   "answer_en": "Some reviewers found the staff friendly, helpful, and attentive to details. Others reported rude service, ignored requests, or no bartender at their event.",
+   "stance": "mixto",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "son muy Responsables se preocupan en todo detalle",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-11-12"
+    },
+    {
+     "text": "The service was bad and never did the orders we wanted to do",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-07-25"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una persona dice que los paquetes son accesibles y otra comenta que la administración se ajusta a tu presupuesto. Ninguna de las dos da un precio del paquete.",
+   "answer_en": "One reviewer called the packages affordable, and another said management worked with their budget. Neither gave a package price.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Te ofrece paquetes completos y a un precio accesible.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-04-05"
+    },
+    {
+     "text": "they work with your budget very good packages",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-07-05"
+    }
+   ]
+  }
+ ]
+}

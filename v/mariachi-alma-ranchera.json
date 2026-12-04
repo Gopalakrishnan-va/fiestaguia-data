@@ -1,0 +1,137 @@
+{
+ "slug": "mariachi-alma-ranchera",
+ "hub": "mariachis",
+ "name": "Mariachi Alma Ranchera",
+ "category": "Musician",
+ "address": "7132 Garden St, Houston, TX 77087",
+ "phone": "+1832-960-4110",
+ "website": "https://mariachialmaranchera.com/",
+ "rating": 3.5,
+ "reviews": 11,
+ "lat": 29.7122559,
+ "lng": -95.29101469999999,
+ "place_id": "ChIJUd7My3i9QIYReytQrBIJ2-U",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Dos clientes dicen que llegaron a tiempo. En una quinceañera, llegaron 45 minutos tarde.",
+   "answer_en": "Two reviewers say the band showed up on time. One parent says they were 45 minutes late to their daughter’s quinceañera.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Me encantó este mariachi puntual y a tiempo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-28"
+    },
+    {
+     "text": "They arrived 45 minutes late",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-04-24"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Una persona cuenta que dejaron de contestarle los mensajes cuando no llegaron al cumpleaños de su mamá.",
+   "answer_en": "One customer says the band stopped replying to their messages after failing to show up for their mom’s birthday.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Lamentablemente, nunca llegaron y dejaron de responder mis mensajes, sin dar ninguna explicación.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-10-28"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "En una boda, todo salió como la familia esperaba. Otra persona cuenta que el grupo nunca llegó al cumpleaños de su mamá y no dio ninguna explicación.",
+   "answer_en": "One reviewer says their sister’s wedding went as planned. Another says the band never showed up for their mom’s birthday and gave no explanation.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Llegaron a la boda de mi hermana y todo resultó como lo esperábamos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-28"
+    },
+    {
+     "text": "Lamentablemente, nunca llegaron y dejaron de responder mis mensajes, sin dar ninguna explicación.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-10-28"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Según las reseñas, han tocado en una boda, una quinceañera y un servicio fúnebre. También los contrataron para un cumpleaños al que no llegaron.",
+   "answer_en": "Reviewers describe the band playing at a wedding, a quinceañera, and a funeral service. One customer also booked them for a birthday party and says they never showed up.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "los contraté para un servicio del fallecimiento de mi abuelo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-20"
+    },
+    {
+     "text": "I did rent out the mariachi band for my daughter's quinceañera",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-04-24"
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "answer_es": "Una familia los contrató por una hora y pagó por dos horas más.",
+   "answer_en": "One customer booked the band for an hour and ended up paying for two extra hours.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "los contraté una hora y tan bello momento nos hicieron pasar que pagamos dos más",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-20"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "A una persona le pareció muy bueno el precio, pero no dice cuánto pagó.",
+   "answer_en": "One reviewer was happy with the price and didn’t give a dollar amount.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "el precio súper vie exelentes 10-10",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-20"
+    }
+   ]
+  }
+ ]
+}

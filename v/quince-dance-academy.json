@@ -1,0 +1,212 @@
+{
+ "slug": "quince-dance-academy",
+ "hub": "chambelanes",
+ "name": "Quince Dance Academy",
+ "category": "Academia de baile",
+ "address": "4800 W 34th St Ste C18A, Houston, TX 77092",
+ "phone": null,
+ "website": "https://quincedanceacademy.com/",
+ "rating": 4.9,
+ "reviews": 176,
+ "lat": 29.819967199999997,
+ "lng": -95.46095269999999,
+ "place_id": "ChIJoXkjycG5QIYR9qaG4XHth8Q",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan a tiempo a los ensayos y al evento?",
+   "q_en": "Are they on time for rehearsals and the event?",
+   "answer_es": "Una familia cuenta que llegó temprano a la fiesta para preparar todo. Otra dice que faltó al primer ensayo y que llegó más de una hora tarde a una reunión por Zoom.",
+   "answer_en": "One reviewer says he got to the party early to set up. Another says the team missed their first practice and was over an hour late to a Zoom meeting.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "He shows up early to your Event ready to set up.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-12-31"
+    },
+    {
+     "text": "They missed our first practice, more than an hour late to a zoom meeting",
+     "lang": "en",
+     "rating": 2,
+     "date": "2024-01-12"
+    }
+   ]
+  },
+  {
+   "id": "dia_evento",
+   "q_es": "¿Van el día de la fiesta?",
+   "q_en": "Do they show up on the party day?",
+   "answer_es": "Sí, hay familias que cuentan que el equipo fue al quince para bailar con la quinceañera. En otras fiestas, Micah estuvo ahí como maestro de ceremonias o para coordinar la ceremonia.",
+   "answer_en": "Yes. Families describe the crew performing at the quince, and some had Micah there to emcee or coordinate the ceremony.",
+   "stance": "si",
+   "mentions": 8,
+   "quotes": [
+    {
+     "text": "Emma and his dance crew were “on fire” during our entire presentation.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-03-19"
+    },
+    {
+     "text": "Micah coordinated the ceremony for the day of the event and made it perfect.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-04-26"
+    }
+   ]
+  },
+  {
+   "id": "vals_sorpresa",
+   "q_es": "¿Hacen el vals y el baile sorpresa?",
+   "q_en": "Do they do the waltz and the surprise dance?",
+   "answer_es": "Sí, hacen el vals y el baile sorpresa. Varias familias cuentan que hicieron los dos en su fiesta.",
+   "answer_en": "Yes, they do both. Families mention having a waltz and a surprise dance at the same quince.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Beautiful performance during her vals and surprise dance.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-09-07"
+    },
+    {
+     "text": "The waltz and surprise dance were amazing.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-05-25"
+    }
+   ]
+  },
+  {
+   "id": "adaptan",
+   "q_es": "¿Adaptan la coreografía y la música a mis gustos?",
+   "q_en": "Will they adapt the choreography and music to my taste?",
+   "answer_es": "Sí, hay familias que cuentan que armaron los pasos según los gustos musicales y el nivel del grupo. Una pidió una mezcla de Mickey Mouse y otra dice que incluyeron pasos de K-pop.",
+   "answer_en": "Yes. Reviewers say the team tailored the moves to what the group liked and could do. One family got the Mickey Mouse mix they asked for, and another had K-pop choreography worked into the dance.",
+   "stance": "si",
+   "mentions": 11,
+   "quotes": [
+    {
+     "text": "They did an amazing job customizing the dance coreograhy to our group of girl's musical tastes",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-12-08"
+    },
+    {
+     "text": "the Mickey Mouse mix was exactly what I asked for",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-01-26"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta y hay plan de pagos?",
+   "q_en": "How much, and is there a payment plan?",
+   "answer_es": "Una reseña dice que sí les dieron un plan de pagos para terminar de pagar antes de la fiesta. Las reseñas no dan un precio.",
+   "answer_en": "One customer says they could pay in installments and finish paying before the event. The reviews don’t give a dollar amount.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "He will also allow you to do a payment plan, and finish it before your Event.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-12-31"
+    }
+   ]
+  },
+  {
+   "id": "sin_experiencia",
+   "q_es": "¿Sirve si mi hija o la corte no tienen experiencia?",
+   "q_en": "Does it work if my daughter or the court has no dance experience?",
+   "answer_es": "Sí, les enseñan aunque nunca hayan bailado. Una familia cuenta que ninguno de los muchachos tenía experiencia y que Emmanuel los ayudó a sentirse cómodos bailando frente a la gente.",
+   "answer_en": "Yes. One reviewer says the guys had never danced before, and Emmanuel helped them get comfortable performing in public. Other families also describe good experiences with first-time dancers.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "None of them had any dance Experience.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-01-17"
+    },
+    {
+     "text": "They choreographed everything and were extremely patient with our lack of experience.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-16"
+    }
+   ]
+  },
+  {
+   "id": "aviso",
+   "q_es": "¿Con cuánto tiempo de aviso pueden trabajar?",
+   "q_en": "How much notice do they need?",
+   "answer_es": "Una familia dice que aceptaron con un mes de aviso y alcanzaron a preparar a la quinceañera y a su corte. Otra cuenta que también les ayudaron con poco aviso.",
+   "answer_en": "One family booked them on a month’s notice and says they got the quinceañera and her court ready in time. Another says the team made it work on short notice.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "accepting the 1-month challenge in getting her and her court ready for her special day.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-12-05"
+    },
+    {
+     "text": "given the pressure of only having such a short notice.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-01-11"
+    }
+   ]
+  },
+  {
+   "id": "padre_hija",
+   "q_es": "¿Hacen baile de padre e hija?",
+   "q_en": "Do they do a father-daughter dance?",
+   "answer_es": "Sí, hacen coreografía para el baile de papá e hija. Una clienta cuenta que su papá casi nunca baila y que los dos aprendieron los pasos rápido.",
+   "answer_en": "Yes, they choreograph father-daughter dances. One reviewer says her dad doesn’t dance, but the team put together something they could both learn quickly.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "They worked with me and my daughter for the dad daughter dance",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-10-13"
+    },
+    {
+     "text": "I had a father/daughter choreography dance and my dad does not dance in the slightest and they made it look so good!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-09-20"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Llevan vestuario o accesorios?",
+   "q_en": "Do they bring outfits or accessories?",
+   "answer_es": "Una abuela cuenta que Micah puso flores y confeti en el quince de su nieta. Las reseñas no mencionan vestuario.",
+   "answer_en": "One grandmother says Micah added flowers and confetti at her granddaughter’s quince. The reviews don’t mention costumes.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "all the other stuff you put into it...the flowers the confetti",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-10-07"
+    }
+   ]
+  }
+ ]
+}

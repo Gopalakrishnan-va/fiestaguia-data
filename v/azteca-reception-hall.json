@@ -1,0 +1,229 @@
+{
+ "slug": "azteca-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Azteca Reception Hall",
+ "category": "Recinto para eventos",
+ "address": "8713 Jensen Dr, Houston, TX 77093",
+ "phone": "+1713-692-2545",
+ "website": "http://www.aztecareceptionhall.com/home/",
+ "rating": 4.5,
+ "reviews": 108,
+ "lat": 29.8386952,
+ "lng": -95.34302389999999,
+ "place_id": "ChIJUQItPre5QIYRGOkr8b-l8VY",
+ "n_answers": 10,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Hay estacionamiento privado para los invitados. Una reseña dice que está atrás del salón y otra que hubo lugar para todos los invitados de su evento.",
+   "answer_en": "Guests mention a private parking lot behind the hall. One reviewer said there was room for everyone at the event they attended.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "con parqueadero privado para los invitados.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-06-16"
+    },
+    {
+     "text": "A big plus was the private, secured parking lot for all the guest.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2018-04-07"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una persona que fue a una fiesta cuenta que el aire acondicionado sí funcionaba.",
+   "answer_en": "One guest said the AC was working during their visit.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Security was present, AC was working, plenty of room to accommodate parties along with a dance floor.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-07-14"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Dos reseñas dicen que los baños estaban limpios. Una de ellas menciona que había cuatro cubículos.",
+   "answer_en": "Two reviewers found the restrooms clean, and one counted four stalls.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "los baños también muy limpios y bonitos.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-10-07"
+    },
+    {
+     "text": "4 stalls in the bathrooms and they were clean.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-07-14"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una persona vio personal de seguridad durante el evento. Otra dice que el estacionamiento privado era seguro.",
+   "answer_en": "One guest reported seeing security on site, and another described the private lot as secured.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Security was present, AC was working, plenty of room to accommodate parties along with a dance floor.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-07-14"
+    },
+    {
+     "text": "A big plus was the private, secured parking lot for all the guest.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2018-04-07"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una reseña dice que su paquete incluía al DJ Tampico. Una familia escogió la opción 2 de comida y tuvo entre 3 y 4 personas que ayudaron a servir, limpiar y atender la barra.",
+   "answer_en": "One reviewer says DJ Tampico came with their package. Another party booked food option 2 and had about three to four staff members helping with serving, cleanup, and bartending.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "that’s the dj that comes with their package",
+     "lang": "en",
+     "rating": 1,
+     "date": "2019-02-02"
+    },
+    {
+     "text": "We had about 3-4 staff the day of that helped with serving, cleaning and bartending and other small needs we had.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-29"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una persona vio mesas redondas y sillas cómodas. A otra le ayudaron a combinar los manteles con los colores de su fiesta en el salón Maya.",
+   "answer_en": "One guest described round tables and comfortable chairs. A family who booked the Maya hall said the staff helped match the tablecloths to their colors.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Comfortable chairs that leaned back with round tables.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-07-14"
+    },
+    {
+     "text": "they helped making sure the table clothes matched our colors",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-29"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una familia cuenta que pudo pedir la decoración para su fiesta y que quedó tal como la quería.",
+   "answer_en": "One family said the decorations turned out just as they’d ordered for their celebration.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The decor was everything we ordered and expected.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-20"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una familia dice que el paquete de su quinceañera incluía al DJ Tampico.",
+   "answer_en": "One reviewer says DJ Tampico came with the package for their sister’s quinceañera.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "that’s the dj that comes with their package",
+     "lang": "en",
+     "rating": 1,
+     "date": "2019-02-02"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varias personas dicen que Brandi y el personal fueron amables y atentos. Una fiesta contó con entre 3 y 4 personas para servir, limpiar y atender la barra, aunque otras reseñas se quejan del trato o del servicio.",
+   "answer_en": "Several guests found Brandi and the staff helpful, and one party had about three to four people handling serving, cleanup, and the bar. Others said the staff were rude or that the service could have been better.",
+   "stance": "mixto",
+   "mentions": 18,
+   "quotes": [
+    {
+     "text": "el personal el día de la fiesta muy atentos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-09-18"
+    },
+    {
+     "text": "The staff is so rude here! They complain about EVERYTHING!",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-16"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Tres reseñas hablan de precios accesibles, y una se refiere al salón más chico. Ninguna da una cantidad.",
+   "answer_en": "Reviewers describe the prices as reasonable, including for the smaller hall. They don’t give a dollar amount.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Salon muy bonito para eventos pasen a verlo,presio acsesible.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-03-25"
+    },
+    {
+     "text": "The smaller venue is nice and affordable.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2024-06-20"
+    }
+   ]
+  }
+ ]
+}

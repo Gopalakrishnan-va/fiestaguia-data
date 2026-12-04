@@ -1,0 +1,91 @@
+{
+ "slug": "jardin-escondido-hidden-garden",
+ "hub": "salones-de-fiestas",
+ "name": "Jardin escondido/ Hidden garden",
+ "category": "Sala de baile",
+ "address": "7405 Nodding Pines Ln, Houston, TX 77044",
+ "phone": "+1281-901-8489",
+ "website": null,
+ "rating": 4.8,
+ "reviews": 17,
+ "lat": 29.8318348,
+ "lng": -95.224148,
+ "place_id": "ChIJTzJu-V6lQIYRCicMfdoc9pc",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una clienta dice que el estacionamiento es muy amplio.",
+   "answer_en": "One reviewer says there’s plenty of room to park.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "El parqueadero es muy amplio",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-07-29"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, hay bastante espacio al aire libre y juegos para los niños.",
+   "answer_en": "Yes, there’s plenty of outdoor space, including a playground for kids.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Al aire libre bajo la naturaleza",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-06-12"
+    },
+    {
+     "text": "plenty of outdoor space and playground area for the kids to entertain.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-08-19"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Una clienta que hizo ahí las quinceañeras de sus dos hijos dice que la dueña es muy amable.",
+   "answer_en": "A reviewer who’s rented the venue for family parties says the owner is very kind.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "la dueña es muy amable",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-07-29"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una clienta dice que los precios son muy económicos, aunque no da una cantidad.",
+   "answer_en": "One reviewer found the venue very affordable and didn’t give a dollar amount.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "y tienen precios muy económicos.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-07-29"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "slug": "mariachi-martinez",
+ "hub": "mariachis",
+ "name": "Mariachi Martínez",
+ "category": "Musician",
+ "address": null,
+ "phone": "+1832-203-3853",
+ "website": "https://www.facebook.com/profile.php?id=100087327562818&mibextid=ZbWKwL",
+ "rating": 1,
+ "reviews": 4,
+ "lat": 29.836095,
+ "lng": -95.44617439999999,
+ "place_id": "ChIJf_BLy2nEuigRYL_SQ17VRTU",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Para unos quince años llegaron 4 horas tarde. En otras dos reseñas, los clientes dicen que nunca llegaron.",
+   "answer_en": "They showed up four hours late to a quinceañera. Two other reviews say they never showed up at all.",
+   "stance": "no",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Llegaron a mi evento 4 horas después y con muchas excusas",
+     "lang": "es",
+     "rating": 1,
+     "date": "2024-04-16"
+    },
+    {
+     "text": "they never showed up or called to give an explanation",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-06-18"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Dos clientes cuentan que no les contestaron las llamadas ni los mensajes. Uno dice que intentó comunicarse varias veces el día del evento.",
+   "answer_en": "Two reviewers say their calls and texts went unanswered. One tried several times on the day of the event.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Ni siquiera tienen la educación de contestar llamadas,Mensajes o alguna explicación",
+     "lang": "es",
+     "rating": 1,
+     "date": "2023-06-20"
+    },
+    {
+     "text": "they stopped answering calls or texts after several attempts",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-06-18"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Una familia dice que sí llegaron a los quince años, pero 4 horas tarde. Dos reseñas dicen que se quedaron esperando al mariachi para una propuesta de matrimonio y que nunca llegó ni avisó.",
+   "answer_en": "One family says the band came to their quinceañera four hours late. Two reviews describe no-shows for marriage proposals without a call to let them know.",
+   "stance": "no",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "nunca llegaron,nunca nos avisaron y nos dejaron esperando para una propuesta de matrimonio",
+     "lang": "es",
+     "rating": 1,
+     "date": "2023-06-19"
+    },
+    {
+     "text": "They guaranteed they will be there and the day off they stopped answering calls or texts",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-06-18"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Una familia cuenta que el mariachi tocó en los quince años de su hija. Otras dos reseñas mencionan propuestas de matrimonio para las que el grupo nunca llegó.",
+   "answer_en": "A parent says the band performed at their daughter’s quinceañera. Two other reviews mention bookings for marriage proposals where the band never showed.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "eran los quince años de mi hija me dañaron toda la programación ese día , cantaron súper mal",
+     "lang": "es",
+     "rating": 1,
+     "date": "2024-04-16"
+    },
+    {
+     "text": "we needed them to arrive at a certain time for a proposal",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-06-18"
+    }
+   ]
+  }
+ ]
+}

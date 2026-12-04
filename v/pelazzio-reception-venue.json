@@ -1,0 +1,269 @@
+{
+ "slug": "pelazzio-reception-venue",
+ "hub": "salones-de-fiestas",
+ "name": "Pelazzio Reception Venue",
+ "category": "Salón de bodas",
+ "address": "12121 Westheimer Rd Ste 127, Houston, TX 77077",
+ "phone": "+1281-531-0008",
+ "website": "https://pelazzio.com/",
+ "rating": 4.7,
+ "reviews": 1342,
+ "lat": 29.734619499999997,
+ "lng": -95.59356179999999,
+ "place_id": "ChIJzwYKa_LcQIYR_PdzUyNzKmQ",
+ "n_answers": 12,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una pareja cuenta que no tuvo problemas para estacionarse el día de su boda.",
+   "answer_en": "One couple said parking was easy at their wedding.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "No issues with parking and security made rounds throughout the parking lot",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una persona celebró su aniversario ahí con 135 invitados. La reseña no indica el cupo máximo.",
+   "answer_en": "One reviewer hosted a 135-guest anniversary party there. They didn’t give the venue’s maximum capacity.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I was so nervous about hosting 135 guests, but she assured me everything was going to be okay",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-05"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "En una boda, el personal de seguridad hizo rondines por el estacionamiento y también había alguien de guardia adentro.",
+   "answer_en": "A wedding guest reported that security patrolled the parking lot and had someone stationed inside.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "security made rounds throughout the parking lot while also having someone on standby inside",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "El paquete Signature que contrató una pareja incluía comida, decoración, DJ, pastel, coordinación y fotografía. Otra reseña del paquete todo incluido también menciona meseros durante el evento.",
+   "answer_en": "A couple who booked the Signature package got food, décor, a DJ, cake, a coordinator, and photography. Another reviewer who booked an all-inclusive package also mentions servers at their event.",
+   "stance": "dato",
+   "mentions": 8,
+   "quotes": [
+    {
+     "text": "We bought the Signature package which includes, food, decoration, dj, cake, coordinator, and photography.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-08"
+    },
+    {
+     "text": "The servers at night are very kind and polite too.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-31"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Dos clientes cuentan que pudieron escoger la mantelería. Uno también menciona que eligió las servilletas.",
+   "answer_en": "Reviewers describe choosing from several linen options. One anniversary host also got to choose the napkins.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "he explained everything so thoroughly and walked us through every linen option, centerpiece, decoration, and extra available.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-20"
+    },
+    {
+     "text": "We enjoyed selecting linens, color schemes, napkins, and décor with the team’s thoughtful guidance.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-12-23"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "La decoración venía incluida en el paquete Signature de una pareja. En otra boda, el salón dejó que la pareja llevara sus propios adornos y el personal se encargó de ponerlos.",
+   "answer_en": "Décor came with the Signature package one couple booked. Another couple brought their own decorations and had the venue staff set them up.",
+   "stance": "si",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "We bought the Signature package which includes, food, decoration, dj, cake, coordinator, and photography.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-08"
+    },
+    {
+     "text": "They let us bring our own decorations and set them up for us.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-07-17"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Hay parejas que llevaron sus propios proveedores y una llevó sus pasteles. Otra reseña dice que puedes llevar tu propio licor, aunque en la barra libre no sirven shots.",
+   "answer_en": "Couples report bringing in outside vendors and their own cakes. One reviewer says you can bring your own liquor, but the open bar won’t serve shots.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "They allow you to bring your own vendors but also have a list of trusted vendors they already work with",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-12-03"
+    },
+    {
+     "text": "when it comes to open bar they do not service shots, even if you bring your own liquor.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-30"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una pareja dice que pagó un extra por elegir opciones de cena mejoradas.",
+   "answer_en": "One couple paid extra to upgrade their dinner selections.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "we did pay for the upgraded dinner options",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-05"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "En una boda, la barra estaba programada hasta las 12:30 a. m., pero según la reseña empezaron a cerrarla a las 11:20 p. m.",
+   "answer_en": "At one wedding, the bar was scheduled to stay open until 12:30 a.m., but the reviewer says it started closing at 11:20 p.m.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The bar was scheduled to be open until 12:30am.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-06-11"
+    },
+    {
+     "text": "One of my guest made me aware the bartender was shutting down at 11:20pm.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-06-11"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "El paquete Signature que contrató una pareja incluía DJ.",
+   "answer_en": "A DJ was included in the Signature package one couple booked.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "We bought the Signature package which includes, food, decoration, dj, cake, coordinator, and photography.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-08"
+    },
+    {
+     "text": "The other venues would’ve cost the same amount-if not more but would not have included cake, DJ, photographer, limo, de orations, etc.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-14"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que el personal fue amable y estuvo al pendiente. Una persona dijo que faltaba mucho personal y otra contó que los meseros y la persona de la barra trataron mal a los invitados.",
+   "answer_en": "Many reviewers found the staff friendly and attentive. One said the reception was seriously understaffed, and another described poor treatment from the servers and bartender.",
+   "stance": "mixto",
+   "mentions": 66,
+   "quotes": [
+    {
+     "text": "el servicio de los meseros y la persona de el bar fue un demasiado desagradable",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-06-03"
+    },
+    {
+     "text": "From the moment we arrived, your team was attentive, professional, warm, and on top of every detail.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-03-03"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una persona contó que su sobrina pagó $15,000 por su quinceañera y que la fiesta de una amistad salió en $20,000. Varios clientes dicen que el precio les pareció razonable por lo que incluía.",
+   "answer_en": "One reviewer reported two quinceañeras that cost $15,000 and $20,000. Several other reviewers felt they got good value for what was included.",
+   "stance": "dato",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "My niece paid $15,000 and my friends was $20,000.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-12"
+    },
+    {
+     "text": "it’s very affordable for all that you get",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-16"
+    }
+   ]
+  }
+ ]
+}

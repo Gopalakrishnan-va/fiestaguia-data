@@ -1,0 +1,263 @@
+{
+ "slug": "imperial-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Imperial Reception Hall",
+ "category": "Sala de banquetes",
+ "address": "6400 Southwest Fwy Ste k, Houston, TX 77074",
+ "phone": "+1713-789-9090",
+ "website": "http://www.superimperialhall.com/",
+ "rating": 4.4,
+ "reviews": 145,
+ "lat": 29.7203093,
+ "lng": -95.4966603,
+ "place_id": "ChIJoRIbOzXCQIYRJfRxRfiEsQ8",
+ "n_answers": 12,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Dos clientes dicen que hay bastante estacionamiento.",
+   "answer_en": "Two reviewers say there’s plenty of parking.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Bastante estacionamiento, salón muy grande y bonito y con seguridad",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-07-18"
+    },
+    {
+     "text": "is easy to get to and there is plenty of parking.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-04-04"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una persona cuenta que tuvo más de 200 invitados en su boda.",
+   "answer_en": "One reviewer had more than 200 guests at their wedding here.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "my guest of over 200 are still amazed by the beauty and professionalism.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-02-04"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Un cliente dice que el aire acondicionado no enfriaba lo suficiente el salón.",
+   "answer_en": "One reviewer said the AC couldn’t keep the ballroom cool.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "A/C wasn't keeping ballroom cool",
+     "lang": "en",
+     "rating": 3,
+     "date": "2023-09-04"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Un cliente comenta que los baños estaban limpios.",
+   "answer_en": "One reviewer said the restrooms were clean.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Nice place athrooms are clean.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2023-09-04"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Varios clientes mencionan que hubo seguridad en sus eventos. Otra persona dice que no había nadie de seguridad cuando le forzaron el carro en diciembre de 2018.",
+   "answer_en": "Several reviewers mention security at their events. One guest says their vehicle was broken into in December 2018 and nobody was working security.",
+   "stance": "mixto",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "A y por cierto la seguridad exelente también hacen un muy buen trabajo la policia de Houston!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-02-03"
+    },
+    {
+     "text": "My vehicle got broken into, nobody sees anything. No one working security.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2019-02-19"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "En los eventos que describen los clientes hubo comida, pastel, DJ y meseros. Una pareja también menciona una mesa de dulces y una cabina de fotos en su boda.",
+   "answer_en": "Reviewers describe events with food, cake, a DJ, and servers. One wedding review also mentions a candy buffet and a photo booth.",
+   "stance": "dato",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "Martha fue súper amable con nosotros a la hora de escoger la comida, el pastel, la mantelería y decoración!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-02-03"
+    },
+    {
+     "text": "From the decorations, food, cake, candy buffet, photo-booth we loved everything.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-11-21"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una clienta cuenta que escogió el color de la mantelería para su boda y que Martha le permitió cambiarlo después.",
+   "answer_en": "One bride says she picked out the linens with Martha and was able to change the colors later.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "pedí que si lo podíamos cambiar y ella sin ningún problema y muy amablemente me dijo que estaba bien",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-02-03"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Clientes cuentan que el equipo del salón se encargó de la decoración. Una novia dice que pudo escoger los colores y los detalles con Martha.",
+   "answer_en": "Reviewers describe the hall’s team handling the decorations. One bride says she shared her ideas and color choices with Martha, who brought them to life.",
+   "stance": "dato",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "como quieres tu decoración, tus colores, los detalles, si tienes todo esto CLARO y se lo das a Martha ella hace maravillas.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-02-03"
+    },
+    {
+     "text": "From the planning to the photo shoot to the decorations to the food and cake and to the day of the actual event.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-05-06"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Una pareja dice que pagó por usar el salón de 5 p. m. a 1 a. m. para su boda.",
+   "answer_en": "One couple paid to use the hall from 5 p.m. to 1 a.m. for their wedding.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We paid to have the space from 5pm-1am.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2018-12-11"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Tres reseñas mencionan que hubo DJ en sus eventos. En un cumpleaños dicen que puso a bailar a todos, mientras que en una boda cuentan que tardó en poner la lista que le habían pedido.",
+   "answer_en": "Three reviews mention a DJ at their events. One birthday host loved the music, while a wedding reviewer says the DJ only played their playlist after Martha stepped in.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "fotografos, personal de la cocina, Dj, seguridad, todo excelentemente bien100%",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-12-15"
+    },
+    {
+     "text": "It wasn’t until we spoke with martha and she spoke to him that he put on our playlist.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2018-12-11"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dicen que los encargados y el personal fueron atentos con ellos y con sus invitados. Una novia cuenta que Martha fue grosera el día de su boda y que el equipo los estuvo apurando durante la recepción.",
+   "answer_en": "Many reviewers say the owners and staff were attentive and helpful throughout their events. One bride says Martha was rude on her wedding day and the staff rushed them through the reception.",
+   "stance": "mixto",
+   "mentions": 35,
+   "quotes": [
+    {
+     "text": "siempre muy amables, y el personal atentos a atender a los invitados que lla están, y los que van llegando.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-27"
+    },
+    {
+     "text": "The day of the wedding Martha had an attitude and was extremely rude to myself and my cousin who was coordinating the wedding.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2018-12-11"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una persona dice que los precios le parecieron razonables para su boda de 2019. Otra cuenta que gastó mucho para cómo salió su recepción.",
+   "answer_en": "One reviewer called the prices reasonable for a 2019 wedding. Another felt they’d spent a lot for a reception they didn’t enjoy.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Es un lugar muy recomendable y tienen precios razonables",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-10-10"
+    },
+    {
+     "text": "Spent a lot of money to not have a good reception.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2018-12-11"
+    }
+   ]
+  }
+ ]
+}

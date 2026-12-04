@@ -1,0 +1,212 @@
+{
+ "slug": "cardenas-choreography",
+ "hub": "chambelanes",
+ "name": "Cardenas Choreography",
+ "category": "Compañía de danza",
+ "address": "16927 Carbridge Dr, Houston, TX 77084",
+ "phone": "+1832-334-2451",
+ "website": "http://cardenaschoreography.com/",
+ "rating": 5,
+ "reviews": 56,
+ "lat": 29.858838499999997,
+ "lng": -95.6598253,
+ "place_id": "ChIJqwx0eg7XQIYRAHlg0CDUiPk",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan a tiempo a los ensayos y al evento?",
+   "q_en": "Are they on time for rehearsals and the event?",
+   "answer_es": "Sí, varias familias cuentan que Josh siempre llegó a tiempo a los ensayos. Para el día de la fiesta, las reseñas mencionan que estuvo pendiente del horario, pero no dicen a qué hora llegó.",
+   "answer_en": "Families say Josh was always on time for rehearsals. They also say he kept things on schedule at the party, though they don’t mention when he arrived.",
+   "stance": "si",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "Josh was always on time and never missed a practice.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-09-18"
+    },
+    {
+     "text": "The day of our special day Josh was extremely attentive & spot on with our timeline as well as his other colleague",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-11-17"
+    }
+   ]
+  },
+  {
+   "id": "ensayos",
+   "q_es": "¿Cuántos ensayos hay?",
+   "q_en": "How many rehearsals are there?",
+   "answer_es": "Una familia tuvo ensayos sin límite y otra ensayó varias veces por semana. Otra cuenta que Josh estaba dispuesto a agregar un ensayo si hacía falta.",
+   "answer_en": "One family got unlimited rehearsals, while another group practiced several times a week. A third family says Josh was open to extra practice if they needed it.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "They are very flexible with practice scheduling and provided unlimited practices.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-03-25"
+    },
+    {
+     "text": "Josh spent multiple times a week, teaching the group of kids how to dance",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-12-08"
+    }
+   ]
+  },
+  {
+   "id": "dia_evento",
+   "q_es": "¿Van el día de la fiesta?",
+   "q_en": "Do they show up on the party day?",
+   "answer_es": "Sí. Varias familias cuentan que Josh estuvo el día de la quinceañera para coordinar los bailes y estar al pendiente del horario. Una familia también dice que Karen la ayudó durante la fiesta.",
+   "answer_en": "Yes. Families say Josh was there on quince day to keep things moving and handle delays. One parent also says their coordinator, Karen, stepped in when they forgot what to do.",
+   "stance": "si",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "The night of our event he was present, and everything came out great.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-02-10"
+    },
+    {
+     "text": "Our coordinator, Karen, SAVED me the day of the event because I blanked on what I was supposed to do",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-09-13"
+    }
+   ]
+  },
+  {
+   "id": "vals_sorpresa",
+   "q_es": "¿Hacen el vals y el baile sorpresa?",
+   "q_en": "Do they do the waltz and the surprise dance?",
+   "answer_es": "Sí hacen el baile sorpresa. Una familia también menciona los bailes formales, pero no dice si hubo vals.",
+   "answer_en": "Families say Josh choreographed their surprise dances. One parent mentions formal dances too, without specifically naming a waltz.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "because of their team the formal dances and surprise dance were the best part.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-28"
+    },
+    {
+     "text": "He choreographed all the surprise dances, father daughter surprise dance and presentation entrance.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-28"
+    }
+   ]
+  },
+  {
+   "id": "adaptan",
+   "q_es": "¿Adaptan la coreografía y la música a mis gustos?",
+   "q_en": "Will they adapt the choreography and music to my taste?",
+   "answer_es": "Sí, Josh adapta los pasos al estilo de la quinceañera y hace cambios para que el grupo baile a gusto. Las reseñas no dicen si también adapta la música.",
+   "answer_en": "Parents say Josh listened to what their daughters wanted and made the dances fit their style. He also tweaked steps so the dancers felt comfortable, though the reviews don’t say whether he changes the music.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Every dance was beautifully put together and truly captured her personality and style.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-02-13"
+    },
+    {
+     "text": "He listened to the guys and did little changes so they felt comfortable during the surprise dance",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-08-24"
+    }
+   ]
+  },
+  {
+   "id": "sin_experiencia",
+   "q_es": "¿Sirve si mi hija o la corte no tienen experiencia?",
+   "q_en": "Does it work if my daughter or the court has no dance experience?",
+   "answer_es": "Sí. Una familia cuenta que Karen y Miguel le enseñaron a toda la corte, que empezó sin experiencia y bailó muy bien en la fiesta. Otra dice que Josh le enseñó a su hijo, que tampoco había bailado antes.",
+   "answer_en": "Yes. One parent says their daughter’s entire court started with zero dance experience and performed beautifully after working with Karen and Miguel. Another says Josh taught their son, who had never danced before.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "They had no dancing experience whatsoever and were able to perform amazingly!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-03-25"
+    },
+    {
+     "text": "if a kid hasn’t dance before and he likes it he will do a great job on the floor when I show him how to.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-03-26"
+    }
+   ]
+  },
+  {
+   "id": "aviso",
+   "q_es": "¿Con cuánto tiempo de aviso pueden trabajar?",
+   "q_en": "How much notice do they need?",
+   "answer_es": "Una familia contrató a Josh con solo 4 semanas de aviso. Otras lo contactaron unos 2 o 3 meses antes, y otra dice que trabajó con poco aviso sin dar una fecha exacta.",
+   "answer_en": "One family booked Josh just 4 weeks before the quince. Other families reached out about 2 or 3 months ahead, and another says he made it work on short notice without saying exactly how much time he had.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "We contracted him on very short notice, 4 weeks to be exact.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-04-20"
+    },
+    {
+     "text": "I found Josh exactly 2 months prior to my daughters 15",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-02-10"
+    }
+   ]
+  },
+  {
+   "id": "padre_hija",
+   "q_es": "¿Hacen baile de padre e hija?",
+   "q_en": "Do they do a father-daughter dance?",
+   "answer_es": "Sí. Una familia cuenta que Josh preparó un baile sorpresa de papá e hija para la quinceañera.",
+   "answer_en": "Yes. One parent says Josh choreographed a surprise father-daughter dance for their daughter’s quince.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "He choreographed all the surprise dances, father daughter surprise dance and presentation entrance.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-28"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Llevan vestuario o accesorios?",
+   "q_en": "Do they bring outfits or accessories?",
+   "answer_es": "En una quinceañera, Josh compró rosas naturales para el baile. Las reseñas no mencionan que el equipo lleve vestuario.",
+   "answer_en": "One parent says Josh bought real roses for the dance. The reviews don’t say whether the team provides costumes.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I forgot to give them the flowers, but Josh bought real roses for them.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-02-13"
+    }
+   ]
+  }
+ ]
+}

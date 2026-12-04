@@ -1,0 +1,624 @@
+{
+ "slug": "taquizas",
+ "title_es": "Taquizas y comida para fiestas en Houston",
+ "title_en": "Taquizas and party catering in Houston",
+ "n_vendors": 12,
+ "quick_answers": [
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "vendors_answered": 9,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 9
+   },
+   "examples": [
+    {
+     "slug": "taqueria-la-taquiza",
+     "name": "Taqueria La Taquiza",
+     "answer_es": "Los clientes mencionan pollo y pollo asado, bistec, fajita de res, carne asada, al pastor, chicharrón, cabeza y tripa.",
+     "answer_en": "Reviewers mention steak, beef fajita, carne asada, al pastor, chicharrón, cabeza, and tripe. They also ordered chicken tacos and grilled chicken."
+    },
+    {
+     "slug": "taqueria-gris",
+     "name": "Taqueria gris",
+     "answer_es": "Los clientes mencionan tacos de puerco, pollo y pastor, además de papas con asada, gorditas de chicharrón y tocino con huevo.",
+     "answer_en": "Reviewers ordered pork, chicken, and al pastor tacos. They also mention asada fries, chicharrón gorditas, and bacon and eggs."
+    },
+    {
+     "slug": "taquiza-jireh",
+     "name": "Taquiza Jireh",
+     "answer_es": "Los clientes mencionan fajita de res, pollo, al pastor y birria.",
+     "answer_en": "Reviewers mention beef fajita, chicken, and al pastor tacos, plus birria in tacos and pupusas."
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "q_es": "¿El lugar es limpio e higiénico?",
+   "q_en": "Is the place clean?",
+   "vendors_answered": 8,
+   "stance": {
+    "si": 3,
+    "no": 2,
+    "mixto": 3,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "taquizas-el-yiyo-2",
+     "name": "Taquizas El Yiyo 2",
+     "answer_es": "Varios clientes dicen que el local está limpio. Otros mencionan una mesa que necesitaba limpiarse, un piso sucio o un olor a drenaje adentro.",
+     "answer_en": "Some customers describe the dining area as clean, while others mention a dirty floor, a table that needed wiping, or a sewer smell inside."
+    },
+    {
+     "slug": "taquiza-jireh",
+     "name": "Taquiza Jireh",
+     "answer_es": "Sí, cuatro clientes comentan que el lugar está limpio.",
+     "answer_en": "Yes. Four reviewers describe the place as clean."
+    },
+    {
+     "slug": "la-taquiza",
+     "name": "La Taquiza",
+     "answer_es": "Un cliente dijo que los platos y cubiertos estaban limpios. Otros reportaron que la comida del buffet estaba destapada y que un cocinero preparó un pedido después de limpiar sin lavarse las manos.",
+     "answer_en": "One diner praised the clean plates and utensils. Others raised concerns about uncovered buffet food and reported seeing a cook handle food without washing their hands after cleaning."
+    }
+   ]
+  },
+  {
+   "id": "caliente",
+   "q_es": "¿La comida llega caliente y fresca?",
+   "q_en": "Does the food arrive hot and fresh?",
+   "vendors_answered": 7,
+   "stance": {
+    "si": 0,
+    "no": 1,
+    "mixto": 3,
+    "dato": 3
+   },
+   "examples": [
+    {
+     "slug": "taquizas-el-yiyo-2",
+     "name": "Taquizas El Yiyo 2",
+     "answer_es": "Hay clientes que dicen que les sirvieron la comida caliente y fresca. En otra reseña, un cliente cuenta que la comida le pareció desabrida o vieja.",
+     "answer_en": "Several customers describe the food as fresh, and two say it was served hot and fresh. One reviewer thought their food tasted bland or old."
+    },
+    {
+     "slug": "alamos-taqueria-2",
+     "name": "Alamos taqueria #2",
+     "answer_es": "Hay opiniones divididas sobre qué tan fresca está la comida. Unos clientes dicen que la comida o la carne estaba fresca, y otros dicen que la comida no estaba fresca o que los tacos no salieron calientes.",
+     "answer_en": "Reviews are split on freshness. Some customers say the food or meat tasted fresh, while others say the food wasn’t fresh, and one says the tacos weren’t hot."
+    },
+    {
+     "slug": "la-taquiza",
+     "name": "La Taquiza",
+     "answer_es": "En el restaurante, un cliente recibió la comida caliente y dos dijeron que les tocó fría, hasta las tortillas. Una reseña también dijo que los chicharrones sabían rancios.",
+     "answer_en": "One diner got their food hot, while two others said even the tortillas were cold. Another customer said the chicharrones tasted stale."
+    }
+   ]
+  },
+  {
+   "id": "salsas",
+   "q_es": "¿Qué salsas traen y pican?",
+   "q_en": "What salsas do they bring, and are they spicy?",
+   "vendors_answered": 7,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 2,
+    "dato": 5
+   },
+   "examples": [
+    {
+     "slug": "taquizas-el-yiyo-2",
+     "name": "Taquizas El Yiyo 2",
+     "answer_es": "Un cliente dice que sus rollitos de birria venían con tres salsas picantes. Otra persona probó la roja y la verde y quería que la verde picara un poquito más. Una reseña reporta que le tocó salsa echada a perder.",
+     "answer_en": "One customer got three hot sauces with their birria egg rolls, and another liked the red and green sauces but wished the green had more heat. One reviewer said their salsa had gone bad."
+    },
+    {
+     "slug": "taqueria-gris",
+     "name": "Taqueria gris",
+     "answer_es": "Mencionan salsa roja y salsa verde. La roja sí pica bastante, según un cliente, y la verde la sirven con las gorditas de chicharrón.",
+     "answer_en": "One reviewer warns that the red sauce is pretty hot. Another had green salsa on their chicharrón gorditas."
+    },
+    {
+     "slug": "alamos-taqueria-2",
+     "name": "Alamos taqueria #2",
+     "answer_es": "Un cliente recomienda la salsa naranja picante con las gorditas. Otro dice que la salsa verde no picaba y sabía a agua.",
+     "answer_en": "One reviewer recommends the orange hot sauce with the gorditas. Another says the green salsa tasted watery and had no heat."
+    }
+   ]
+  },
+  {
+   "id": "porciones",
+   "q_es": "¿Las porciones alcanzan para todos?",
+   "q_en": "Is there enough food for everyone?",
+   "vendors_answered": 6,
+   "stance": {
+    "si": 1,
+    "no": 0,
+    "mixto": 2,
+    "dato": 3
+   },
+   "examples": [
+    {
+     "slug": "taquizas-el-yiyo-2",
+     "name": "Taquizas El Yiyo 2",
+     "answer_es": "Varios clientes dicen que sirven porciones generosas y que las quesabirrias vienen bien llenas de carne y queso. A otro cliente le dieron un solo taco por plato en dos órdenes de birria.",
+     "answer_en": "Several reviewers say you get plenty of food, and one couple had enough birria pizza to keep eating it the rest of the day. Another customer ordered two birria taco plates and got just one taco on each plate."
+    },
+    {
+     "slug": "taquizas-ari-food-truck",
+     "name": "Taquizas Ari (Food Truck)",
+     "answer_es": "Un cliente dijo que le dieron suficiente comida para compartir. Sobre los tacos, algunos los describen como mini o de dos mordidas, y otro dice que tienen buen tamaño para ser de troca.",
+     "answer_en": "One customer got enough food to share. Reviews vary on taco size, from two-bite minis to a decent size for a taco truck."
+    },
+    {
+     "slug": "la-taquiza",
+     "name": "La Taquiza",
+     "answer_es": "Un cliente dice que en el buffet puedes comer todo lo que quieras, y otra clienta cuenta que seguido reponían la comida. Otro cliente dijo que la comida llenaba bastante.",
+     "answer_en": "One guest describes the buffet as all-you-can-eat, and another says the staff kept refilling the food. A third diner found the meal filling."
+    }
+   ]
+  },
+  {
+   "id": "tortillas",
+   "q_es": "¿Las tortillas son caseras? ¿Maíz o harina?",
+   "q_en": "Are the tortillas homemade? Corn or flour?",
+   "vendors_answered": 5,
+   "stance": {
+    "si": 1,
+    "no": 0,
+    "mixto": 0,
+    "dato": 4
+   },
+   "examples": [
+    {
+     "slug": "alamos-taqueria-2",
+     "name": "Alamos taqueria #2",
+     "answer_es": "A un cliente le pareció que la tortilla del sope sabía a hecha a mano.",
+     "answer_en": "One customer said the tortilla in their sope tasted handmade."
+    },
+    {
+     "slug": "taqueria-la-taquiza",
+     "name": "Taqueria La Taquiza",
+     "answer_es": "Hay tortillas de maíz y de harina. Un cliente pidió tres tacos de cada tipo.",
+     "answer_en": "You can get corn or flour tortillas. One reviewer ordered three tacos on each kind."
+    },
+    {
+     "slug": "taquiza-jireh",
+     "name": "Taquiza Jireh",
+     "answer_es": "Un cliente dice que los tacos de fajita de res llevan tortillas de maíz.",
+     "answer_en": "One customer had the beef fajita tacos on corn tortillas."
+    }
+   ]
+  },
+  {
+   "id": "incluye",
+   "q_es": "¿Qué viene incluido (frijoles, arroz, bebidas)?",
+   "q_en": "What's included (beans, rice, drinks)?",
+   "vendors_answered": 5,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 5
+   },
+   "examples": [
+    {
+     "slug": "la-taquiza",
+     "name": "La Taquiza",
+     "answer_es": "En el buffet mencionan arroz, frijoles, mole, tacos, antojitos y postres. Dos clientes dicen que las bebidas se cobran aparte.",
+     "answer_en": "Reviewers list rice, beans, mole, tacos, and desserts at the buffet. Two diners say drinks cost extra, and one says their $7 drink came with refills."
+    },
+    {
+     "slug": "taquizas-el-yiyo-2",
+     "name": "Taquizas El Yiyo 2",
+     "answer_es": "Los clientes mencionan arroz y frijoles como acompañamientos. A una persona le dieron sus rollitos de birria con limón, cebolla, cilantro, consomé y tres salsas.",
+     "answer_en": "One customer got beans and rice with a birria taco plate. Another said their beef birria egg rolls came with lime, onions, cilantro, consomé, and three hot sauces."
+    },
+    {
+     "slug": "taquizas-ari-food-truck",
+     "name": "Taquizas Ari (Food Truck)",
+     "answer_es": "Varios clientes cuentan que les dieron un vasito de frijoles gratis con sus tacos. Uno los describe como frijoles charros.",
+     "answer_en": "Customers mention a free cup of beans with their tacos. One reviewer calls them charro beans."
+    }
+   ]
+  },
+  {
+   "id": "pago",
+   "q_es": "¿Aceptan tarjeta o solo efectivo?",
+   "q_en": "Do they take cards or cash only?",
+   "vendors_answered": 5,
+   "stance": {
+    "si": 2,
+    "no": 1,
+    "mixto": 1,
+    "dato": 1
+   },
+   "examples": [
+    {
+     "slug": "taqueria-gris",
+     "name": "Taqueria gris",
+     "answer_es": "Sí, aceptan tarjetas de crédito y débito.",
+     "answer_en": "You can pay with a credit or debit card."
+    },
+    {
+     "slug": "taqueria-la-taquiza",
+     "name": "Taqueria La Taquiza",
+     "answer_es": "Dos clientes mencionan que solo aceptan efectivo. Uno lo dijo con la salvedad de que era hasta donde sabía.",
+     "answer_en": "Two reviewers mentioned cash-only payment, though one said that was just as far as they knew."
+    },
+    {
+     "slug": "taquizas-ari-food-truck",
+     "name": "Taquizas Ari (Food Truck)",
+     "answer_es": "Un cliente recomienda llevar efectivo si no tienes Zelle, pero otro cuenta que no le aceptaron efectivo.",
+     "answer_en": "One reviewer says to bring cash if you don’t use Zelle. Another says the truck didn’t take cash."
+    }
+   ]
+  },
+  {
+   "id": "taquiza",
+   "q_es": "¿Hacen taquizas para fiestas o eventos?",
+   "q_en": "Do they cater taquizas for parties?",
+   "vendors_answered": 4,
+   "stance": {
+    "si": 4,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "la-taquizas-houston-taqueros",
+     "name": "La Taquizas Houston Taqueros",
+     "answer_es": "Sí, hacen taquizas para eventos de todo tipo.",
+     "answer_en": "Yes, they do taquizas for all kinds of events."
+    },
+    {
+     "slug": "tacos-quita-hambre-taquizas-texas",
+     "name": "Tacos Quita hambre 😋 Taquizas Texas 😋",
+     "answer_es": "Sí, hacen taquizas para fiestas. Dos clientes cuentan que los contrataron para sus fiestas, una de ellas para el cumpleaños de un niño de 3 años.",
+     "answer_en": "Yes, customers have booked them for parties, including a birthday party for a 3-year-old."
+    },
+    {
+     "slug": "taquiza-jireh",
+     "name": "Taquiza Jireh",
+     "answer_es": "Sí, un cliente cuenta que Taquiza Jireh fue a su evento y que todos quedaron contentos con la comida.",
+     "answer_en": "Yes. One reviewer says Taquiza Jireh came to their event, and everyone was happy with the food."
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta por persona o por paquete?",
+   "q_en": "How much per person or per package?",
+   "vendors_answered": 4,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 4
+   },
+   "examples": [
+    {
+     "slug": "la-taquiza",
+     "name": "La Taquiza",
+     "answer_es": "Un cliente pagó $40 por el brunch buffet y $7 más por la bebida. Otro pagó más de $40 por persona, y una clienta reportó una cuenta de $215 por cuatro personas y una niña.",
+     "answer_en": "One guest paid $40 for the brunch buffet plus $7 for a drink, and another reports paying over $40 per person. Diners also reported bills of $98 for two with two aguas frescas, over $100 for two with tip, and $215 for a group of five."
+    },
+    {
+     "slug": "taquizas-el-yiyo-2",
+     "name": "Taquizas El Yiyo 2",
+     "answer_es": "Un cliente menciona $4.80 por una orden de rollitos de brisket y sugiere que el paquete de tres cueste entre $11.50 y $12. Otro dice que pagó $24 por dos órdenes de tacos de birria y recibió un taco por plato.",
+     "answer_en": "One reviewer listed a single brisket egg roll order at $4.80 and suggested $11.50 to $12 for a three-pack. Another said they were charged $24 for two birria taco orders that came with one taco each."
+    },
+    {
+     "slug": "la-taquizas-houston-taqueros",
+     "name": "La Taquizas Houston Taqueros",
+     "answer_es": "A un cliente le dieron por teléfono un precio $300 más alto que el que vio en la página.",
+     "answer_en": "One reviewer was quoted $300 more over the phone than the price listed on the website."
+    }
+   ]
+  },
+  {
+   "id": "cotizar",
+   "q_es": "¿Se puede pedir o cotizar por teléfono?",
+   "q_en": "Can I order or get a quote by phone?",
+   "vendors_answered": 3,
+   "stance": {
+    "si": 3,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "taquizas-ari-food-truck",
+     "name": "Taquizas Ari (Food Truck)",
+     "answer_es": "Sí, hay clientes que hablan de pedir por teléfono. A uno le dieron su pedido correcto y otro dice que se lo prepararon mal.",
+     "answer_en": "Reviewers mention calling in orders. One got exactly what they ordered, while another said their order came out wrong."
+    },
+    {
+     "slug": "la-taquizas-houston-taqueros",
+     "name": "La Taquizas Houston Taqueros",
+     "answer_es": "Sí, un cliente cuenta que le dieron precio por teléfono.",
+     "answer_en": "Yes, one reviewer got a quote over the phone."
+    },
+    {
+     "slug": "taquizas-el-yiyo-2",
+     "name": "Taquizas El Yiyo 2",
+     "answer_es": "Sí, un cliente cuenta que llama para hacer su pedido y luego pasa a recogerlo.",
+     "answer_en": "Yes, a reviewer says you can call in an order for pickup."
+    }
+   ]
+  },
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales a la hora acordada?",
+   "q_en": "Do they arrive on time?",
+   "vendors_answered": 2,
+   "stance": {
+    "si": 1,
+    "no": 1,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "tacos-quita-hambre-taquizas-texas",
+     "name": "Tacos Quita hambre 😋 Taquizas Texas 😋",
+     "answer_es": "Tres clientes dicen que llegaron tarde. Uno reportó una hora de retraso, otro más de una hora y otro dos horas.",
+     "answer_en": "Three customers reported late arrivals, with delays of one hour, more than an hour, and two hours."
+    },
+    {
+     "slug": "la-taquizas-houston-taqueros",
+     "name": "La Taquizas Houston Taqueros",
+     "answer_es": "Sí, un cliente cuenta que llegaron a tiempo.",
+     "answer_en": "One reviewer says they showed up on time."
+    }
+   ]
+  },
+  {
+   "id": "servicio_sitio",
+   "q_es": "¿Llevan personal a la fiesta y sirven a los invitados?",
+   "q_en": "Do they bring staff to serve guests?",
+   "vendors_answered": 1,
+   "stance": {
+    "si": 1,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "tacos-quita-hambre-taquizas-texas",
+     "name": "Tacos Quita hambre 😋 Taquizas Texas 😋",
+     "answer_es": "Una clienta cuenta que el personal fue a su casa para la fiesta, pero no sirvió las quesadillas ni las aguas frescas del paquete.",
+     "answer_en": "One customer says the crew came to their home for the party but skipped serving the quesadillas and aguas frescas that came with the package."
+    }
+   ]
+  }
+ ],
+ "vendors": [
+  {
+   "slug": "taquizas-ari-food-truck",
+   "hub": "taquizas",
+   "name": "Taquizas Ari (Food Truck)",
+   "address": "2706 W Sam Houston Pkwy S, Houston, TX 77042",
+   "phone": null,
+   "rating": 4.3,
+   "reviews": 111,
+   "n_answers": 9,
+   "highlights_es": [
+    "Un cliente dijo que los tacos estaban frescos y otro comentó que la carne de las quesadillas se veía fresca.",
+    "Los clientes mencionan fajita, pollo y pastor. También han pedido tacos de birria."
+   ],
+   "highlights_en": [
+    "One customer said the tacos tasted fresh, and another said the meat in the quesadillas looked fresh.",
+    "Reviewers mention fajita, chicken, and al pastor. One customer also liked the birria tacos."
+   ]
+  },
+  {
+   "slug": "la-taquiza",
+   "hub": "taquizas",
+   "name": "La Taquiza",
+   "address": "800 Capitol St, Houston, TX 77002",
+   "phone": "+1281-846-6154",
+   "rating": 4.6,
+   "reviews": 1076,
+   "n_answers": 8,
+   "highlights_es": [
+    "En el restaurante, un cliente recibió la comida caliente y dos dijeron que les tocó fría, hasta las tortillas. Una reseña también dijo que los chicharrones sabían rancios.",
+    "Los clientes mencionan barbacoa, birria y pozole de pollo con chicharrones al lado."
+   ],
+   "highlights_en": [
+    "One diner got their food hot, while two others said even the tortillas were cold. Another customer said the chicharrones tasted stale.",
+    "Diners mention barbacoa, birria, and chicken pozole served with chicharrones."
+   ]
+  },
+  {
+   "slug": "taquizas-el-yiyo-2",
+   "hub": "taquizas",
+   "name": "Taquizas El Yiyo 2",
+   "address": "550 S 11th St, Beaumont, TX 77701",
+   "phone": "+1561-788-0901",
+   "rating": 4.7,
+   "reviews": 173,
+   "n_answers": 8,
+   "highlights_es": [
+    "Hay clientes que dicen que les sirvieron la comida caliente y fresca. En otra reseña, un cliente cuenta que la comida le pareció desabrida o vieja.",
+    "Los clientes mencionan rollitos de birria de res, rollitos de brisket y un plato de tacos al pastor."
+   ],
+   "highlights_en": [
+    "Several customers describe the food as fresh, and two say it was served hot and fresh. One reviewer thought their food tasted bland or old.",
+    "Reviewers mention beef birria egg rolls, brisket egg rolls, and a pastor taco plate."
+   ]
+  },
+  {
+   "slug": "tacos-quita-hambre-taquizas-texas",
+   "hub": "taquizas",
+   "name": "Tacos Quita hambre 😋 Taquizas Texas 😋",
+   "address": "5300 De Soto St, Houston, TX 77091",
+   "phone": "+1346-718-7886",
+   "rating": 4.6,
+   "reviews": 27,
+   "n_answers": 8,
+   "highlights_es": [
+    "Sí, hacen taquizas para fiestas. Dos clientes cuentan que los contrataron para sus fiestas, una de ellas para el cumpleaños de un niño de 3 años.",
+    "Una clienta cuenta que el personal fue a su casa para la fiesta, pero no sirvió las quesadillas ni las aguas frescas del paquete."
+   ],
+   "highlights_en": [
+    "Yes, customers have booked them for parties, including a birthday party for a 3-year-old.",
+    "One customer says the crew came to their home for the party but skipped serving the quesadillas and aguas frescas that came with the package."
+   ]
+  },
+  {
+   "slug": "taqueria-la-taquiza",
+   "hub": "taquizas",
+   "name": "Taqueria La Taquiza",
+   "address": "23294 FM1314, Porter, TX 77365",
+   "phone": "+1713-231-8391",
+   "rating": 4.3,
+   "reviews": 137,
+   "n_answers": 5,
+   "highlights_es": [
+    "Los clientes mencionan pollo y pollo asado, bistec, fajita de res, carne asada, al pastor, chicharrón, cabeza y tripa.",
+    "Hay tortillas de maíz y de harina. Un cliente pidió tres tacos de cada tipo."
+   ],
+   "highlights_en": [
+    "Reviewers mention steak, beef fajita, carne asada, al pastor, chicharrón, cabeza, and tripe. They also ordered chicken tacos and grilled chicken.",
+    "You can get corn or flour tortillas. One reviewer ordered three tacos on each kind."
+   ]
+  },
+  {
+   "slug": "taqueria-gris",
+   "hub": "taquizas",
+   "name": "Taqueria gris",
+   "address": "6524 Del Rio St, Houston, TX 77021",
+   "phone": "+1832-801-0069",
+   "rating": 4.7,
+   "reviews": 43,
+   "n_answers": 5,
+   "highlights_es": [
+    "Sí, un cliente cuenta que la dueña le dijo que hacen servicio de comida para fiestas.",
+    "Los clientes mencionan tacos de puerco, pollo y pastor, además de papas con asada, gorditas de chicharrón y tocino con huevo."
+   ],
+   "highlights_en": [
+    "Yes. One customer said the owner told them she caters parties.",
+    "Reviewers ordered pork, chicken, and al pastor tacos. They also mention asada fries, chicharrón gorditas, and bacon and eggs."
+   ]
+  },
+  {
+   "slug": "taquiza-jireh",
+   "hub": "taquizas",
+   "name": "Taquiza Jireh",
+   "address": "5706 Root Rd, Spring, TX 77389",
+   "phone": "+1337-549-9540",
+   "rating": 4.8,
+   "reviews": 26,
+   "n_answers": 5,
+   "highlights_es": [
+    "Sí, un cliente cuenta que Taquiza Jireh fue a su evento y que todos quedaron contentos con la comida.",
+    "Los clientes mencionan fajita de res, pollo, al pastor y birria."
+   ],
+   "highlights_en": [
+    "Yes. One reviewer says Taquiza Jireh came to their event, and everyone was happy with the food.",
+    "Reviewers mention beef fajita, chicken, and al pastor tacos, plus birria in tacos and pupusas."
+   ]
+  },
+  {
+   "slug": "alamos-taqueria-2",
+   "hub": "taquizas",
+   "name": "Alamos taqueria #2",
+   "address": "1703 S Sgt Macario Garcia Dr, Houston, TX 77011",
+   "phone": "+1713-249-7298",
+   "rating": 4.5,
+   "reviews": 23,
+   "n_answers": 4,
+   "highlights_es": [
+    "Hay opiniones divididas sobre qué tan fresca está la comida. Unos clientes dicen que la comida o la carne estaba fresca, y otros dicen que la comida no estaba fresca o que los tacos no salieron calientes.",
+    "Los clientes mencionan pollo en los sopes y tacos al pastor."
+   ],
+   "highlights_en": [
+    "Reviews are split on freshness. Some customers say the food or meat tasted fresh, while others say the food wasn’t fresh, and one says the tacos weren’t hot.",
+    "Reviewers mention chicken sopes and al pastor tacos."
+   ]
+  },
+  {
+   "slug": "la-taquizas-houston-taqueros",
+   "hub": "taquizas",
+   "name": "La Taquizas Houston Taqueros",
+   "address": "9661-B, Aldine Westfield Rd, Houston, TX 77093",
+   "phone": "+1832-301-7060",
+   "rating": 3.6,
+   "reviews": 17,
+   "n_answers": 4,
+   "highlights_es": [
+    "Sí, hacen taquizas para eventos de todo tipo.",
+    "Sí, un cliente cuenta que llegaron a tiempo."
+   ],
+   "highlights_en": [
+    "Yes, they do taquizas for all kinds of events.",
+    "One reviewer says they showed up on time."
+   ]
+  },
+  {
+   "slug": "taquizas-ari-food-truck-3",
+   "hub": "taquizas",
+   "name": "Taquizas Ari food truck #3",
+   "address": "8621 Westheimer Rd, Houston, TX 77063",
+   "phone": "+1281-913-9774",
+   "rating": 4.4,
+   "reviews": 16,
+   "n_answers": 4,
+   "highlights_es": [
+    "Una reseña dice que la birria estaba fresca.",
+    "Hay tacos de fajita, pastor y pollo. También mencionan la birria."
+   ],
+   "highlights_en": [
+    "One customer said the birria was fresh.",
+    "Customers mention fajita, al pastor, and chicken tacos, plus birria."
+   ]
+  },
+  {
+   "slug": "taqueria-y-pupuseria-mary",
+   "hub": "taquizas",
+   "name": "Taqueria y Pupuseria Mary",
+   "address": "1701 McCarty St, Houston, TX 77029",
+   "phone": "+1832-889-6183",
+   "rating": 4.5,
+   "reviews": 23,
+   "n_answers": 3,
+   "highlights_es": [
+    "Un cliente dijo que los tacos estaban frescos. No comentó si estaban calientes.",
+    "Un cliente dijo que servían bastante comida."
+   ],
+   "highlights_en": [
+    "One reviewer said the tacos tasted fresh and didn’t mention how hot they were.",
+    "One reviewer said there was plenty of food."
+   ]
+  },
+  {
+   "slug": "la-taquiza-taqueria-2",
+   "hub": "taquizas",
+   "name": "La taquiza taqueria 2",
+   "address": "24645 FM1314, Porter, TX 77365",
+   "phone": "+1346-501-5818",
+   "rating": 3.8,
+   "reviews": 10,
+   "n_answers": 3,
+   "highlights_es": [
+    "Hay tacos de fajita de res, tripa y lengua. También mencionan que venden pollo entero.",
+    "Un cliente dice que la salsa verde está muy buena."
+   ],
+   "highlights_en": [
+    "Customers mention beef fajita, tripe, and tongue tacos. One customer also got a whole chicken.",
+    "One reviewer loved the green salsa."
+   ]
+  }
+ ]
+}

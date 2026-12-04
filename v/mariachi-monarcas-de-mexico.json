@@ -1,0 +1,91 @@
+{
+ "slug": "mariachi-monarcas-de-mexico",
+ "hub": "mariachis",
+ "name": "Mariachi Monarcas de Mexico",
+ "category": "Musician",
+ "address": "Trailia 20, 3903 Erby St, Houston, TX 77087",
+ "phone": "+1713-245-6165",
+ "website": null,
+ "rating": 3.5,
+ "reviews": 13,
+ "lat": 29.702271,
+ "lng": -95.314567,
+ "place_id": "ChIJqzo0mgu-QIYRoUcAa9zYA1k",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Una persona cuenta que les llamó cuando no llegaron a su evento y no le contestaron.",
+   "answer_en": "One customer says they called when the group didn’t show up for their event and got no answer.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "les llame y no contestaron ni si quiera para decir disculpa",
+     "lang": "es",
+     "rating": 1,
+     "date": "2019-06-26"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Una persona dice que le cancelaron y otra cuenta que quedaron de ir a su evento y no llegaron.",
+   "answer_en": "Two customers reported problems with bookings. One said the group canceled, and the other said they never showed up.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "quedaron de llegar a mi evento y no lo hicieron",
+     "lang": "es",
+     "rating": 1,
+     "date": "2019-06-26"
+    },
+    {
+     "text": "They don't honor their commitment to service. Cancel with not credible reason's.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-05-21"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Una persona cuenta que el mariachi tocó en su oficina.",
+   "answer_en": "One reviewer says the band came and played at their workplace.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "los Mariachi Monarcas nos visitaron en nuestro despacho de trabajo—que fabuloso tocaron",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-18"
+    }
+   ]
+  },
+  {
+   "id": "viajan",
+   "q_es": "¿Viajan fuera de Houston?",
+   "q_en": "Do they travel outside Houston?",
+   "answer_es": "Una reseña dice que se trasladan por Houston y sus alrededores.",
+   "answer_en": "One reviewer says the group travels to Houston and the surrounding area.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "traslado en el area de Houston y alrededores",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-09-09"
+    }
+   ]
+  }
+ ]
+}

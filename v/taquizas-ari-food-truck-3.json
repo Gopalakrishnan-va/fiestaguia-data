@@ -1,0 +1,91 @@
+{
+ "slug": "taquizas-ari-food-truck-3",
+ "hub": "taquizas",
+ "name": "Taquizas Ari food truck #3",
+ "category": "Restaurante mexicano",
+ "address": "8621 Westheimer Rd, Houston, TX 77063",
+ "phone": "+1281-913-9774",
+ "website": null,
+ "rating": 4.4,
+ "reviews": 16,
+ "lat": 29.7380216,
+ "lng": -95.5136132,
+ "place_id": "ChIJ-zcieADDQIYRf9GlGRxf2cU",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "caliente",
+   "q_es": "¿La comida llega caliente y fresca?",
+   "q_en": "Does the food arrive hot and fresh?",
+   "answer_es": "Una reseña dice que la birria estaba fresca.",
+   "answer_en": "One customer said the birria was fresh.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Frijoles charros gratis . Birria fresca . Estan abierto asta las 3 am",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-08"
+    }
+   ]
+  },
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "answer_es": "Hay tacos de fajita, pastor y pollo. También mencionan la birria.",
+   "answer_en": "Customers mention fajita, al pastor, and chicken tacos, plus birria.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Mini tacos 1 dolar fajita pastor y pollo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-17"
+    },
+    {
+     "text": "Fajita Tacos are a hit!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-11"
+    }
+   ]
+  },
+  {
+   "id": "incluye",
+   "q_es": "¿Qué viene incluido (frijoles, arroz, bebidas)?",
+   "q_en": "What's included (beans, rice, drinks)?",
+   "answer_es": "Un cliente cuenta que dan frijoles charros gratis.",
+   "answer_en": "One reviewer says the charro beans are free.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "tacos a un dólar. Frijoles charros gratis",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-08"
+    }
+   ]
+  },
+  {
+   "id": "pago",
+   "q_es": "¿Aceptan tarjeta o solo efectivo?",
+   "q_en": "Do they take cards or cash only?",
+   "answer_es": "Sí aceptan tarjeta. Un cliente dice que le cobraron $21 con la suya.",
+   "answer_en": "They take cards. One customer reported a $21 card charge.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "me cobran $21 con tarjeta",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-11-10"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "slug": "vanessas-recepcion-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Vanessa’s Recepcion Hall",
+ "category": "Recinto para eventos",
+ "address": "11763 Vickery St Unit A, Houston, TX 77039",
+ "phone": "+1713-855-6227",
+ "website": "https://vanessasreceptionhall.com/",
+ "rating": 4.8,
+ "reviews": 31,
+ "lat": 29.8926868,
+ "lng": -95.3237915,
+ "place_id": "ChIJEe-yMkW3QIYRvdA8Qih1SBg",
+ "n_answers": 7,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una familia cuenta que había alguien ayudando a estacionar los carros. No dicen si había suficientes lugares ni si el estacionamiento era gratis.",
+   "answer_en": "One family said someone was out in the lot helping guests park. They didn’t say how much parking there was or whether it was free.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Me gusta que tuvieran una persona en el estacionamiento ayudando a los autos a estacionar.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-06-24"
+    },
+    {
+     "text": "I like that they had a person in the parking lot helping cars park.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-06-24"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Un cliente dijo que los baños estaban limpios.",
+   "answer_en": "One reviewer said the restrooms were clean.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "después de eso el lugar estaba limpio y los baños también",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-12-19"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una familia reservó meseros con el salón y otra dice que le prometieron incluirlos en el precio, pero el día de la fiesta no fue así. Hay reseñas que mencionan comida y DJ, y a una familia los dueños le recomendaron a quien hizo el pastel.",
+   "answer_en": "One family booked waitstaff through the hall. Another said they were promised servers in the price but had guests line up for food on the day. Reviewers mention food and a DJ, and one family got a cake referral from the owners.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "habían dicho que los meseros estaban incluidos en el precio y a la hora de la fiesta no era así",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-12-19"
+    },
+    {
+     "text": "We booked waiters with them as well",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-06-24"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una familia cuenta que Olga les decoró el salón y quedó muy bonito. Las reseñas no aclaran si la decoración iba incluida o si puedes llevar la tuya.",
+   "answer_en": "Guests liked how the hall was decorated, and one family said Olga did the decorating for their party. There’s no word on whether it’s included or whether you can bring your own decorations.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Nos encantó todo , la decoración, el cervicio",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-11-08"
+    },
+    {
+     "text": "Olga decorated the hall very beautifully everything looked amazing when we walked in.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-06-24"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Dos reseñas hablan bien del DJ. Una familia cuenta que le pasó sus preferencias de música y él las tomó en cuenta, aunque no dice si el DJ venía incluido.",
+   "answer_en": "Two reviewers liked the DJ, and one said he worked their music requests into the mix. Neither review says whether the DJ or sound equipment came with the rental.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "pero le dimos nuestras preferencias musicales y pudo adaptarlas como una mezcla de la música española",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-06-24"
+    },
+    {
+     "text": "Great food! Great DJ! Great staff!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-07"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varias familias dicen que los dueños y el personal fueron atentos y serviciales. Una familia quedó muy contenta con los meseros que reservó, pero otro cliente dijo que el personal fue arrogante y que sus invitados tuvieron que hacer fila para comer.",
+   "answer_en": "Several guests found the owners and staff helpful, and one family praised the servers for keeping food and drinks coming. Another reviewer found the staff rude and said guests had to line up for their food.",
+   "stance": "mixto",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "perdure a los invitados que hicieran fila por su comida , el personal es arrogante",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-12-19"
+    },
+    {
+     "text": "The owners of Vanessa’s were extremely helpful during the process of event planning.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-06-24"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Tres clientes comentan que los precios les parecieron buenos o accesibles. Ninguno dice cuánto pagó.",
+   "answer_en": "Three reviewers thought the prices were reasonable, but none gave a dollar amount.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Sus precios son económicamente amigables y le brindan un hermoso lugar para realizar un evento.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-06-24"
+    },
+    {
+     "text": "Great place and very good prices..",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-02-05"
+    }
+   ]
+  }
+ ]
+}

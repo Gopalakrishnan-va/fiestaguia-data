@@ -1,0 +1,172 @@
+{
+ "slug": "los-angeles-event-center",
+ "hub": "salones-de-fiestas",
+ "name": "Los Angeles Event Center",
+ "category": "Recinto para eventos",
+ "address": "10080 Veterans Memorial Dr, Houston, TX 77038",
+ "phone": "+1832-361-8531",
+ "website": null,
+ "rating": 4.5,
+ "reviews": 39,
+ "lat": 29.916853,
+ "lng": -95.44310159999999,
+ "place_id": "ChIJV4_pfanJQIYRFZWKbJBWLqk",
+ "n_answers": 7,
+ "answers": [
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "El salón chico tiene espacio para 100 personas, según una familia que lo rentó para un cumpleaños.",
+   "answer_en": "One family who rented the smaller room for a birthday said it holds 100 people.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We rented the small room that can hold 100 people.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-29"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una familia agradeció tener aire acondicionado para una fiesta infantil, pero otra persona contó que adentro hacía mucho calor durante una boda.",
+   "answer_en": "The AC was a plus for one family’s birthday party. A wedding guest said it got very hot inside.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "It's spectacular to have a kids party inside with air conditioning in this Houston hot weather!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-29"
+    },
+    {
+     "text": "It was so hot in there, we had to clean the place before we used it.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-24"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Dos reseñas cuentan que faltó papel de baño. No dicen cuántos baños hay ni si estaban limpios.",
+   "answer_en": "Two reviewers said there was no toilet paper in the restrooms. Neither said how clean they were or whether there were enough.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "The bathroom didn’t have toilet paper.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-24"
+    },
+    {
+     "text": "Not to mention she also did not make sure there was toilet paper in the restrooms.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-08-12"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "En las fiestas sí hubo comida y meseros, según las reseñas. No queda claro qué incluye el paquete.",
+   "answer_en": "Reviewers praised the food and waitstaff at their events. They didn’t say what came with the rental package.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "La decoración la comida, el ambiente la amabilidad de los meseros fue fenomenal!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-04-03"
+    },
+    {
+     "text": "el servicio de los meseros excelente muchas gracias por todo su apoyo.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-11-11"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Varios clientes cuentan que Brisa les decoró el salón y les gustó mucho cómo quedó. No dicen si la decoración va incluida ni si puedes llevar la tuya.",
+   "answer_en": "Several guests loved the way Brisa decorated the room for their parties. The reviews don’t say whether decorating is part of the rental or whether you can bring your own decorations.",
+   "stance": "dato",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "bien servicial te pone de lo que quieras y decora super hermosa",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-12-01"
+    },
+    {
+     "text": "She was great with the decorations!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-06-29"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varios clientes dicen que Brisa fue muy atenta y que los meseros dieron buen servicio. Una persona sintió que a la encargada le molestó que le preguntara por la limpieza.",
+   "answer_en": "Guests often described Brisa and the servers as friendly and helpful. One reviewer said the woman in charge seemed bothered when asked about cleaning.",
+   "stance": "mixto",
+   "mentions": 13,
+   "quotes": [
+    {
+     "text": "La decoración la comida, el ambiente la amabilidad de los meseros fue fenomenal!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-04-03"
+    },
+    {
+     "text": "When I asked her if she was still going to clean and also mentioned the bad smell, it seemed like she got bothered.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-08-12"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una persona vio el salón como opción para un presupuesto ajustado y otra quedó contenta con el precio para su boda. Ninguna dio una cantidad.",
+   "answer_en": "One reviewer saw it as a budget-friendly option, and another thought it was a good deal for their wedding. Neither gave a dollar amount.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Average Venue if you're on a tight budget.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2023-04-15"
+    },
+    {
+     "text": "I would recommend this place to anyone looking for something at a great price for a great result !",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-10-25"
+    }
+   ]
+  }
+ ]
+}

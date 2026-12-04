@@ -1,0 +1,143 @@
+{
+ "slug": "real-de-14-party-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Real de 14 Party Hall",
+ "category": "Sala de banquetes",
+ "address": "9351 Long Point Rd Ste c, Houston, TX 77055",
+ "phone": "+1832-267-3543",
+ "website": null,
+ "rating": 4.4,
+ "reviews": 48,
+ "lat": 29.7979077,
+ "lng": -95.5225883,
+ "place_id": "ChIJH3YJ-_bEQIYRL7T4VrqQFLc",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Tres reseñas hablan de fiestas de unas 100 personas, y otra dice que el salón queda bien para 120 invitados.",
+   "answer_en": "Three reviewers describe the hall as a good fit for about 100 guests. Another says it works well for 120.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Exelente lugar para 120 invitados",
+     "lang": "es",
+     "rating": 4,
+     "date": "2025-05-23"
+    },
+    {
+     "text": "It’s a cute small hall, for 100 people .",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-05-16"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una reseña dice que los baños estaban limpios y otra cuenta que el baño funcionaba bien.",
+   "answer_en": "One reviewer found the restrooms clean, and another said the bathroom worked well.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Muy bonito y todo baños limpios",
+     "lang": "es",
+     "rating": 5,
+     "date": "2017-11-19"
+    },
+    {
+     "text": "the bathroom worked very well",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-14"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "Una persona cuenta que le dijeron que le devolverían el depósito si todo quedaba bien, pero dice que no le regresaron nada.",
+   "answer_en": "One reviewer says they were told the deposit would be refunded if everything was in good shape. They say they never got it back.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "según dicen que te regresan el depósito si todo está bien pero no te regresan nada",
+     "lang": "es",
+     "rating": 1,
+     "date": "2023-05-14"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, hay un patio privado al aire libre. Una reseña cuenta que el jardín de atrás es tan amplio que cabe un brincolín.",
+   "answer_en": "Yes, there's a private outdoor patio. A reviewer says the backyard has enough room for a bounce house.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "atras hay un jardín muy espacioso hasta un brincolin cabe",
+     "lang": "es",
+     "rating": 5,
+     "date": "2017-11-19"
+    },
+    {
+     "text": "There is a private patio outside for brincoline, electrical bull, BBQ, tacos...",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-26"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Una persona quedó muy contenta con el trato de los dueños y dice que se comunicaron muy bien.",
+   "answer_en": "One reviewer had a great experience with the owners and praised how well they communicated.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Owners are fantastic people. Great communication",
+     "lang": "en",
+     "rating": 5,
+     "date": "2018-04-25"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Dos reseñas dicen que el salón es económico y otra cuenta que no tuvo problemas con el precio. Ninguna da una cantidad.",
+   "answer_en": "Two reviewers found it affordable, and another had no issues with the price. They didn't give a dollar amount.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Bueno, bonito y barato ahí célebre el cumpleaños de mi hijo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2017-11-19"
+    },
+    {
+     "text": "and had no problems with price",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-14"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "slug": "la-5ta-luna-event-hall",
+ "hub": "salones-de-fiestas",
+ "name": "La 5ta Luna - Event Hall",
+ "category": "Recinto para eventos",
+ "address": "14303 Lillja Rd, Houston, TX 77060",
+ "phone": null,
+ "website": null,
+ "rating": 4.5,
+ "reviews": 46,
+ "lat": 29.9060134,
+ "lng": -95.3920555,
+ "place_id": "ChIJAQAwtNW3QIYRgPXc-oJSDXU",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una persona contó que tuvo muchos problemas con el estacionamiento.",
+   "answer_en": "One reviewer said they had a lot of trouble with parking.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Lindo lugar, acogedor, solo con muchos problemas con el estacionamiento.",
+     "lang": "es",
+     "rating": 4,
+     "date": "2023-08-14"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una persona que fue a una quinceañera de 200 invitados calculó que ahí cabrían unas 400 personas sin problema.",
+   "answer_en": "A guest at a 200-person quinceañera figured the venue could comfortably fit 400 people.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "this venue could easily accommodate 400 people, our party 🥳🎉 was two 🕝🕑 hundred",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-03-29"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una persona contó que durante su visita hacía mucho calor, no había aire acondicionado y los ventiladores tampoco funcionaban.",
+   "answer_en": "One visitor said there was no AC, none of the fans were working, and it got hot enough that they were sweating.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "it WAS HOT. NO AC. ALL FANS NOT WORKING. WE WERE SWEATING REALLY BAD.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-08-02"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una persona que fue a una quinceañera dijo que los baños estaban muy limpios.",
+   "answer_en": "A quinceañera guest said the restrooms were very clean.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the restrooms were very clean",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-03-29"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varias personas dijeron que el personal fue atento y servicial. Otras contaron que los meseros tardaron mucho en servir, que para una fiesta de 200 invitados hubo una sola persona en la barra sin ayudante o que les cambiaron el presupuesto al ir a cerrar el trato.",
+   "answer_en": "Several reviewers praised the staff, and one family said the owner was helpful before their quinceañera even though meal service was slow that night. Another guest reported one bartender with no barback for 200 people, and one customer said their quote changed when they came in to book.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "cuando voy lista con el dinero para cerrar el trato me cambia el precio",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-02-07"
+    },
+    {
+     "text": "The entire staff was super attentive, hardworking and paid lots of attention to detail.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-27"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "A una persona le parecieron buenos los precios de los paquetes, y otra contó que le cambiaron el presupuesto cuando fue a cerrar el trato. Ninguna dio un monto.",
+   "answer_en": "One reviewer liked the package pricing. Another said the price they’d been texted changed when they went in to book, and neither shared a dollar amount.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "las tres veses me mando el precio por texto y todo lo que incluía y cuando voy lista con el dinero para cerrar el trato",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-02-07"
+    },
+    {
+     "text": "the packets are really good in price I really recommend this place",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-01-28"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "slug": "the-space-htx",
+ "hub": "salones-de-fiestas",
+ "name": "The Space HTX",
+ "category": "Recinto para eventos",
+ "address": "2005 Commerce St, Houston, TX 77002",
+ "phone": "+1832-455-5880",
+ "website": null,
+ "rating": 3.2,
+ "reviews": 82,
+ "lat": 29.758508799999998,
+ "lng": -95.35042179999999,
+ "place_id": "ChIJQwuh8ti-QIYRzI8ICG9wkOw",
+ "n_answers": 10,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una persona batalló para estacionarse y otra encontró varias opciones si podía caminar unas cuadras. El valet funcionó bien en algunas bodas, pero en otras no llegó a tiempo o de plano no hubo, y en una cobraron $1,500 obligatorios por el servicio.",
+   "answer_en": "One guest had trouble finding parking, while another found plenty of options within a few blocks. Some wedding guests had a good experience with valet, but others reported late or missing service, and one reviewer paid a mandatory $1,500 valet fee.",
+   "stance": "mixto",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "crowded, small, hard to park, and needs upkeep on the outside.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2022-09-13"
+    },
+    {
+     "text": "Extensive parking choices if you're able to walk a few blocks",
+     "lang": "en",
+     "rating": 4,
+     "date": "2017-05-20"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "A una persona la zona le dio mala espina.",
+   "answer_en": "One reviewer felt uneasy about the area.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The area is sketchy and the owner loves to take your money!",
+     "lang": "en",
+     "rating": 1,
+     "date": "2019-01-08"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una familia que hizo ahí su recepción de boda cuenta que el salón tenía un paquete de bar con licor.",
+   "answer_en": "A wedding host mentioned a bar package and liked the liquor they served.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The Space has a great bar package for the type of liquor served.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-02-18"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "En un evento, Expensive Taste Catering se encargó de la decoración y la comida.",
+   "answer_en": "One guest said Expensive Taste Catering handled both the decor and the food at their event.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "And the decor and food by expensive taste catering was everything!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-11-19"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí hay cocina, aunque una persona dice que no había agua cuando fue.",
+   "answer_en": "There’s a kitchen, but one reviewer said it had no running water during their visit.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Very nice small no water in kitchen",
+     "lang": "en",
+     "rating": 3,
+     "date": "2018-05-18"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Una familia llevó a sus propios proveedores para la boda y el coordinador los dejó entrar temprano. En otro evento, Expensive Taste Catering puso la comida y la decoración.",
+   "answer_en": "One wedding host brought in their own vendors and got early access for them. A guest at another event said Expensive Taste Catering provided the food and decor.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "He bent over backwards to let my vendors in as early as possible",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-02-18"
+    },
+    {
+     "text": "And the decor and food by expensive taste catering was everything!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-11-19"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Sí hay reportes de cargos extra: una pareja dice que le cobraron $1,500 más dos semanas antes de la boda, y en otra reseña mencionan un cobro obligatorio de $1,500 por valet. También hubo quejas por el costo de servicios adicionales y porque las botellas salían más caras después de las 11 p. m. en una noche de club.",
+   "answer_en": "One couple said they were told they owed another $1,500 two weeks before their wedding, and another reviewer reported a mandatory $1,500 valet fee. Reviews also mentioned wedding add-ons and higher bottle prices after 11 p.m. on a club night.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "only to find out two weeks before the wedding that we still owed 1500 dollars more.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2019-01-08"
+    },
+    {
+     "text": "I had to pay a mandatory $1,500 fee for valet parking",
+     "lang": "en",
+     "rating": 1,
+     "date": "2019-01-08"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Para una boda, el coordinador dejó entrar temprano a los proveedores. En dos rentas para sesiones hubo retrasos al entrar: una estaba reservada de 10 a. m. a mediodía y dieron acceso a las 10:25 a. m.; en la otra no quisieron extender la reserva.",
+   "answer_en": "One wedding host got early access for their vendors. A photographer who booked 10 a.m. to noon got in at 10:25 a.m., and another renter said the venue declined to extend their shoot after letting them in late.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "He bent over backwards to let my vendors in as early as possible",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-02-18"
+    },
+    {
+     "text": "I arrived on time and they would not let me up till 10:25am",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-08-06"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "A varios clientes les tocó personal amable y atento que les ayudó con los preparativos y los cambios de última hora. Otros cuentan que les costó conseguir respuesta, que los trataron mal o que nadie llegó a una cita para conocer el salón.",
+   "answer_en": "Some hosts found the team responsive and willing to help with setup and last-minute changes. Others reported rude service, unanswered calls, or a missed walkthrough.",
+   "stance": "mixto",
+   "mentions": 21,
+   "quotes": [
+    {
+     "text": "Tausha is so nice, and everything we needed, she helped us every step of the way.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-11-16"
+    },
+    {
+     "text": "The owner is not responsive and the staff is disrespectful.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-08-06"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "A algunos clientes el precio les pareció justo o accesible, y otros dijeron que les salió caro con los extras. Una pareja cuenta que pagó $1,500 más de lo acordado y terminó pagando el doble, y en otra reseña dicen que el valet obligatorio costó $1,500.",
+   "answer_en": "Some reviewers thought the venue was affordable, while others felt it was overpriced once extras came into play. One couple said an extra $1,500 doubled what they paid, and another reviewer paid $1,500 for mandatory valet.",
+   "stance": "mixto",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "Prices are fair; you are getting an awesome backdrop in a sought-after area in Houston.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-01-09"
+    },
+    {
+     "text": "we still owed 1500 dollars more. I seriously couldn’t believe it, we ended up paying twice as much",
+     "lang": "en",
+     "rating": 1,
+     "date": "2019-01-08"
+    }
+   ]
+  }
+ ]
+}

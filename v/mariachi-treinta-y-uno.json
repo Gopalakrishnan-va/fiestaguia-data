@@ -1,0 +1,68 @@
+{
+ "slug": "mariachi-treinta-y-uno",
+ "hub": "mariachis",
+ "name": "Mariachi Treinta y Uno",
+ "category": "Banda de música",
+ "address": null,
+ "phone": "+1346-254-5621",
+ "website": "https://mariachi31n.wixsite.com/mariachitreintayuno",
+ "rating": 3.7,
+ "reviews": 3,
+ "lat": 30.1181636,
+ "lng": -95.85152199999999,
+ "place_id": "ChIJp3s_QD5YtU4RYeEWUEnmkho",
+ "n_answers": 3,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "En una reseña cuentan que el grupo avisó que llegaría una hora tarde y al final canceló.",
+   "answer_en": "One reviewer says the group told them they’d be an hour late and then canceled altogether.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "said that they would be arriving a hour late.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-04-25"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "En una reseña cuentan que el grupo confirmó un día antes, pero canceló 30 minutos antes de la hora acordada.",
+   "answer_en": "One reviewer says the band confirmed the day before the party, then backed out 30 minutes before they were due to show up.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "30 minutes before they were supposed to show up to say that they would no longer be able to make it to the party",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-04-25"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Una persona los contrató para el cumpleaños de su mamá, pero el grupo canceló.",
+   "answer_en": "A reviewer booked them for their mom’s birthday party, but the band canceled.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I booked them for my mom's birthday party",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-04-25"
+    }
+   ]
+  }
+ ]
+}

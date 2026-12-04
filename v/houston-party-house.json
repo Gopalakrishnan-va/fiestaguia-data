@@ -1,0 +1,206 @@
+{
+ "slug": "houston-party-house",
+ "hub": "salones-de-fiestas",
+ "name": "Houston Party House",
+ "category": "Recinto para eventos",
+ "address": "2013 Rosedale St, Houston, TX 77004",
+ "phone": "+1713-865-6441",
+ "website": "https://houstonpartyhouse.com/",
+ "rating": 4.6,
+ "reviews": 48,
+ "lat": 29.725248699999998,
+ "lng": -95.37747139999999,
+ "place_id": "ChIJU35mMnq_QIYRwcNt8mJCo6o",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "A varios clientes se les hizo fácil estacionarse, pero uno calculó que solo cabían unos 8 carros y otro dijo que el estacionamiento fue el único problema. Una persona contó que pagó por estacionarse ahí un domingo.",
+   "answer_en": "Some guests had an easy time parking, while one estimated there was room for only about 8 cars and another said parking was their only issue. One reviewer paid to park there on a Sunday.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "Parking is only for maybe 8 cars.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2024-05-28"
+    },
+    {
+     "text": "Paid to park here on a Sunday funday",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-10-08"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una persona contó que el termostato marcaba 82 °F durante su fiesta, aun con las puertas cerradas.",
+   "answer_en": "One guest said the thermostat read 82°F during their event, even with the doors closed.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the thermostat read 82 degrees even with the doors closed.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-23"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, hay cocina. Dos clientes mencionaron que les sirvió para preparar la comida, y otro dijo que quedó un olor a drenaje después de que trapearon.",
+   "answer_en": "There’s a kitchen for food prep. Two reviewers found it handy for their events, and another reported a sewer smell after it was mopped.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "the location features a kitchen which made getting the final prep work done a breeze.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-23"
+    },
+    {
+     "text": "Mop used to clean the kitchen left a weird sewer smell in the kitchen.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-23"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una persona que rentó el salón para un baby shower dijo que le dejaron claro el precio desde el principio.",
+   "answer_en": "One baby shower host said the pricing was clear upfront.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "pricing was transparent and upfront",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Dos clientes dijeron que los dejaron entrar antes, a uno de ellos 15 minutos antes de empezar. Una persona pudo arreglar quedarse más tarde, y otra contó que le pidieron salir a las 7:02 p. m. aunque había pagado de 3 a 8.",
+   "answer_en": "Two reviewers got in early, one by 15 minutes, and another said it was easy to arrange extra time. One renter said they were asked to leave at 7:02 p.m. even though they’d paid for 3 to 8 p.m.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "He also called me at 7:02 pm demanding us to leave when clearly we paid for 5 hours (3-8)",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-23"
+    },
+    {
+     "text": "I had to stay later than expected and the arrangement was smooth.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-29"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "A una persona le dieron una bocina para su evento, pero dijo que se oía muy mal.",
+   "answer_en": "One renter said the venue provided a speaker for their party and the sound quality was poor.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Horrible sound quality from the speaker provided",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-23"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, dos clientes mencionaron un patio trasero amplio. Uno lo ubicó en la sucursal Central y el otro dijo que había espacio para juegos al aire libre.",
+   "answer_en": "Two reviews mention a roomy backyard. One was for the Central location, and the other described it as a good spot for outdoor games.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "The backyard space provides a great amount of room",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-06-20"
+    },
+    {
+     "text": "Spacious backyard as well for outdoor games!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-10-15"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes dijeron que el personal estuvo al pendiente, contestó rápido y ayudó a montar, atender la fiesta o recoger. A una persona le incomodó que los dueños pasaran por el salón a distintas horas durante su evento.",
+   "answer_en": "Guests often described the staff as friendly and easy to reach, with some saying they helped set up, clean up, or handle requests during the party. One renter felt awkward about the owners walking through during the event.",
+   "stance": "mixto",
+   "mentions": 26,
+   "quotes": [
+    {
+     "text": "Very friendly they help with everything help set up even help cleaned up",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-07-12"
+    },
+    {
+     "text": "it was awkward having the owners walking around at random times during our event.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-23"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varios clientes dijeron que el precio les pareció accesible, y uno contó que Steve respetó su presupuesto. A otra persona se le hizo caro.",
+   "answer_en": "Several reviewers found the rental affordable, and one said Steve worked within their budget. Another thought the venue was overpriced.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "I was asked my budget and Steve made sure we stayed in range.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-29"
+    },
+    {
+     "text": "Over priced venue. Mop used to clean the kitchen left a weird sewer smell in the kitchen.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-07-23"
+    }
+   ]
+  }
+ ]
+}

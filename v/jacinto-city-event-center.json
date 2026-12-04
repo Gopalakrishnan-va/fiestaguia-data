@@ -1,0 +1,114 @@
+{
+ "slug": "jacinto-city-event-center",
+ "hub": "salones-de-fiestas",
+ "name": "Jacinto City Event Center",
+ "category": "Recinto para eventos",
+ "address": "10326 Palestine St, Jacinto City, TX 77029",
+ "phone": "+1832-921-6158",
+ "website": null,
+ "rating": 4.8,
+ "reviews": 10,
+ "lat": 29.766421599999997,
+ "lng": -95.24596079999999,
+ "place_id": "ChIJFX0WtQq9QIYRzrgXSSiVFa8",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Hay estacionamiento adicional, y a un cliente le alivianó mucho tener ese espacio extra. La reseña no dice si es gratis.",
+   "answer_en": "One guest said the extra parking made things easier for their group. They didn’t say whether it was free.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The additional parking helps a lot with no worry about your vehicles.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Hay baños separados para hombres y mujeres. La reseña que los menciona no dice si estaban limpios ni si eran suficientes.",
+   "answer_en": "A guest liked that there were separate men’s and women’s restrooms. They didn’t comment on how clean the restrooms were or whether there were enough.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the men’s and women’s restroom separate is a plus.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Un cliente dice que tienen buen DJ. No aclara si viene incluido en la renta.",
+   "answer_en": "One reviewer said the venue has a good DJ. There’s no mention of whether the DJ comes with the rental.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Also they have a good DJ",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-02-04"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Los clientes cuentan que el personal es amable y atento, y que les ayudó con los preparativos y durante la fiesta. No dicen cuántas personas estaban atendiendo.",
+   "answer_en": "Guests said the staff was friendly and hands-on, from helping with the room setup to staying through the celebration. The reviews don’t say how many staff members were on hand.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "la señora muy amable estubo con nosotros en todo el evento",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-07-14"
+    },
+    {
+     "text": "Owner and ladies working there are nice , attentive and make you feel comfortable",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-02-04"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Dos clientes hablan bien de los precios de los paquetes, pero ninguno dice cuánto pagó.",
+   "answer_en": "Two reviewers thought the party packages were priced well. Neither gave a dollar amount.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "De los mejores packetes y precios!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-05-15"
+    },
+    {
+     "text": "they offer good prices on packages for your party.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-02-04"
+    }
+   ]
+  }
+ ]
+}

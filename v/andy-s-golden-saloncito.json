@@ -1,0 +1,114 @@
+{
+ "slug": "andy-s-golden-saloncito",
+ "hub": "salones-de-fiestas",
+ "name": "Andy's Golden Saloncito",
+ "category": "Sala de banquetes",
+ "address": "2720 Beatty St, Houston, TX 77023",
+ "phone": "+1713-645-6569",
+ "website": null,
+ "rating": 4.5,
+ "reviews": 10,
+ "lat": 29.7085549,
+ "lng": -95.3120969,
+ "place_id": "ChIJ4evUCHW-QIYRxqv8XXeO5CY",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Según una reseña, la renta incluye una bocina, un refrigerador, un asador, una mesa y sillas.",
+   "answer_en": "One reviewer says the rental comes with a speaker, a fridge, a barbecue pit, a table, and chairs.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "comes with a speaker, refrigerator, bbq pit table & chairs.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-07-23"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una persona que rentó el salón dice que venía con una mesa y sillas.",
+   "answer_en": "A reviewer says a table and chairs are included.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "comes with a speaker, refrigerator, bbq pit table & chairs.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-07-23"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una reseña dice que la renta incluye una bocina.",
+   "answer_en": "One guest says a speaker comes with the rental.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "comes with a speaker, refrigerator, bbq pit table & chairs.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-07-23"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Una reseña dice que el personal fue muy amable. Otra cuenta que Ashley, una de las dueñas, fue muy atenta y servicial.",
+   "answer_en": "One guest found the staff very friendly. Another says Ashley, one of the owners, was attentive and helpful.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Beautiful establishment ..stafff was very friendly... would definitely come back",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-26"
+    },
+    {
+     "text": "Ashley one of the owners is great to interact with and is very attentive and helpful..",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-10-18"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "A dos clientes se les hizo un poquito caro y ninguno dijo cuánto pagó.",
+   "answer_en": "Two reviewers thought it was a little pricey, and neither gave a dollar amount.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Little expensive but great time",
+     "lang": "en",
+     "rating": 4,
+     "date": "2021-06-17"
+    },
+    {
+     "text": "Great but little expensive",
+     "lang": "en",
+     "rating": 4,
+     "date": "2021-06-13"
+    }
+   ]
+  }
+ ]
+}

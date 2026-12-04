@@ -1,0 +1,97 @@
+{
+ "slug": "las-dalias-party-events",
+ "hub": "salones-de-fiestas",
+ "name": "Las Dalias Party Events",
+ "category": "Recinto para eventos",
+ "address": "3107 Blalock Rd, Houston, TX 77080",
+ "phone": "+1832-884-3054",
+ "website": null,
+ "rating": 4.5,
+ "reviews": 31,
+ "lat": 29.8229713,
+ "lng": -95.5232558,
+ "place_id": "ChIJpeqBQAbFQIYRsY1UyW0kC00",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Para su quinceañera, una mamá contó que el salón decoró como ella lo pidió. Otra clienta dijo que la decoradora la ayudó con varios detalles. Las reseñas no aclaran si la decoración viene incluida o si puedes llevar la tuya.",
+   "answer_en": "One parent got the decorations she picked for her daughter’s quinceañera, and another reviewer said the decorator helped her out. The reviews don’t say whether decorating is included or whether you can bring your own decorations.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "la decoración como la elegí y me sorprendieron con más sorpresas",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-05"
+    },
+    {
+     "text": "la decoradora me ayudo en muchas cosas enla decoración",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Un cliente destacó el audio, al DJ y al animador de su evento. La reseña no dice si el DJ o el equipo de sonido vienen incluidos al rentar el salón.",
+   "answer_en": "One guest praised the sound and gave the DJ and emcee a shout-out. They didn’t say what comes with the rental.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "mención especial para el Dj y el animador a todos felicitaciones",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-02-16"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Sí, varios clientes dicen que el personal fue atento, contestó rápido y estuvo al pendiente de los invitados. Las reseñas no dicen cuántas personas hay para atender un evento.",
+   "answer_en": "Customers say the staff were helpful, quick to answer questions, and attentive to guests during the party. The reviews don’t give a staffing count.",
+   "stance": "si",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "Cada pregunta o duda que tuve siempre fueron amables y respondían muy rápidamente.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-11"
+    },
+    {
+     "text": "Ms. Carlos was really helpful in answering all my questions!!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-22"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Un cliente dijo que los paquetes tenían precios razonables, pero no dio ninguna cantidad.",
+   "answer_en": "One reviewer thought the packages were reasonably priced. They didn’t mention a dollar amount.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Great service with very reasonably-priced packages.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-03-14"
+    }
+   ]
+  }
+ ]
+}

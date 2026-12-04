@@ -1,0 +1,160 @@
+{
+ "slug": "the-houston-hive",
+ "hub": "salones-de-fiestas",
+ "name": "The Houston Hive",
+ "category": "Recinto para eventos",
+ "address": "2304 Everett St, Houston, TX 77009",
+ "phone": "+1281-928-3738",
+ "website": "https://www.thehoustonhive.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=15037366655460861217",
+ "rating": 5,
+ "reviews": 15,
+ "lat": 29.7816896,
+ "lng": -95.3622084,
+ "place_id": "ChIJbVIHQ0O5QIYRYmi0UYJiZao",
+ "n_answers": 7,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "En una reunión de Thanksgiving, todos los invitados se pudieron estacionar sin problema.",
+   "answer_en": "One Thanksgiving host said parking was easy for all their guests.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Parking was convenient and stress-free for all of our guests.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-17"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "En una fiesta infantil, el aire enfrió tan bien que adentro ni se sintió el calor de afuera.",
+   "answer_en": "One parent said the AC kept the room cool during their kid’s birthday party, even with the heat outside.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The AC was cold so I did not feel the heat outside at all!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Hay dos baños. Una persona que hizo ahí la fiesta de su hijo dijo que estaban muy limpios.",
+   "answer_en": "A baby shower host counted two bathrooms, and another guest said the restrooms were very clean.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Very clean restrooms & kitchen.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-22"
+    },
+    {
+     "text": "I love the space, kitchen and two bathrooms.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-27"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una persona contó que la renta para su fiesta infantil incluyó una alberca de pelotas y un brincolín adentro.",
+   "answer_en": "For one toddler’s birthday party, the rental came with an indoor ball pit and bounce house.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Came with a kids ball pit and bounce house inside.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Marisa tiene varias decoraciones para escoger. También le recomendó a una clienta proveedores de globos y fondos para la fiesta.",
+   "answer_en": "The host has plenty of party decorations to choose from. Marisa also gave one customer recommendations for balloon and backdrop vendors.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "The host has tons of party decor to choose from to make your event just the way you want it.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-29"
+    },
+    {
+     "text": "She also had great recommendations for balloon and backdrop vendors",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-30"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, el salón tiene cocina. Una persona dijo que estaba muy limpia y otra contó que le facilitó organizar su reunión.",
+   "answer_en": "There’s a kitchen, and one Thanksgiving host said having it made hosting easier.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Very clean restrooms & kitchen.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-22"
+    },
+    {
+     "text": "The kitchen area and restrooms were a huge plus and made hosting so much easier.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-17"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Los clientes cuentan que los dueños son amables y que Marisa contesta rápido. En una reunión, los dueños estuvieron ahí para resolver dudas.",
+   "answer_en": "Guests said the owners were friendly and easy to work with. One host said the owners were there in person and happy to answer questions.",
+   "stance": "si",
+   "mentions": 11,
+   "quotes": [
+    {
+     "text": "Marissa was fast at responding to all my questions and concern.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-28"
+    },
+    {
+     "text": "The owners were incredibly welcoming, on-site, and happy to help with any questions.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-17"
+    }
+   ]
+  }
+ ]
+}

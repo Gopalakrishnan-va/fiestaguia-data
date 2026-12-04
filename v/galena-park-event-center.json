@@ -1,0 +1,154 @@
+{
+ "slug": "galena-park-event-center",
+ "hub": "salones-de-fiestas",
+ "name": "Galena Park Event Center",
+ "category": "Recinto para eventos",
+ "address": "101 N Main St, Galena Park, TX 77547",
+ "phone": "+1713-547-4888",
+ "website": "http://galenaparkeventcenter.com/",
+ "rating": 5,
+ "reviews": 34,
+ "lat": 29.7327072,
+ "lng": -95.2400187,
+ "place_id": "ChIJjVcT8Ii9QIYRJ0EqsyzhjS4",
+ "n_answers": 7,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Sí, hay buen espacio para estacionarse. En una boda alcanzó para todos los invitados y, en un baby shower con más de 70 personas, nadie batalló para estacionarse.",
+   "answer_en": "Guests say there’s plenty of parking, even for a baby shower with more than 70 people. One wedding guest said there was room for everyone to park.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "the parking space was big enough for all the guests",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-08-14"
+    },
+    {
+     "text": "Good amount of space for cars to park.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-22"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "En un baby shower se juntaron más de 70 personas y todavía quedaba espacio para unas cuantas más.",
+   "answer_en": "One family held a baby shower here with more than 70 people and said they still had room for a few more.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "our large 70+ family gathering for our baby shower, we could’ve fit a few more",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-01-07"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una persona que fue a una boda contó que los baños estaban impecables.",
+   "answer_en": "A wedding guest said the restrooms were spotless.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "it was very clean and the restrooms were spotless.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-08-14"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una reseña cuenta que había muchas mesas y sillas en el salón.",
+   "answer_en": "One reviewer said there were plenty of tables and chairs in the hall.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "suficiente espacio y muchas mesas y sillas.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-11-28"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Sí, una familia puso su propia decoración para un baby shower.",
+   "answer_en": "One family used their own decorations for a baby shower here.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They had their own decorations and also had a floral wall for selfies",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-09-18"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Los clientes dicen que el personal es amable y atento. Una familia agradeció que les dieran flexibilidad para el montaje de su baby shower.",
+   "answer_en": "Reviewers describe the staff as friendly and accommodating. One family said the team was flexible about getting set up for their baby shower.",
+   "stance": "si",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "Muy bien la atencion de las personas.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-11-28"
+    },
+    {
+     "text": "the staff is really nice & accommodating.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-23"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varios clientes dicen que el precio es accesible. Una persona que rentó para un baby shower cuenta que hay un par de opciones según el presupuesto y el tamaño del grupo.",
+   "answer_en": "Several reviewers found it affordable. One baby shower host mentioned a couple of options depending on your budget and how many people you’re inviting.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "there’s a couple of options depending on the budget and family size.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-01-07"
+    },
+    {
+     "text": "please book any reservation for the venue!! good prices and services",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-22"
+    }
+   ]
+  }
+ ]
+}

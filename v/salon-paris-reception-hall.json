@@ -1,0 +1,263 @@
+{
+ "slug": "salon-paris-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Salon Paris Reception Hall",
+ "category": "Recinto para eventos",
+ "address": "7208 Nordling Rd, Houston, TX 77076",
+ "phone": "+1832-571-3463",
+ "website": null,
+ "rating": 3.7,
+ "reviews": 36,
+ "lat": 29.8659067,
+ "lng": -95.3908711,
+ "place_id": "ChIJBR-Ct0G3QIYRIQ9c57iP4TQ",
+ "n_answers": 12,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que hay estacionamiento amplio. No menciona si es gratis.",
+   "answer_en": "One guest said there was plenty of parking. They didn’t say whether it was free.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "tiene estacionamiento amplio y se acomodan a mi presupuesto",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-05-14"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Una persona cuenta que el salón estaba caliente durante su evento y que solo había ventiladores de techo.",
+   "answer_en": "One guest said it was hot during their event and that there was no AC, just ceiling fans.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the place was Hot there was no air condition only ceiling fans",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-05-30"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una reseña cuenta que en los baños faltaban jabón y papel de baño. No dice si estaban limpios ni si había suficientes.",
+   "answer_en": "One guest said the restrooms were out of soap and toilet paper. They didn’t say how clean the bathrooms were or whether there were enough of them.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the restrooms didn't had soap or toilet paper",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-01-22"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una familia dice que cerró el portón cuando llegaron todos para que los niños no salieran a la calle. Las reseñas no dicen si hay guardias ni cómo es la seguridad de la zona.",
+   "answer_en": "One family said they shut the gate after everyone arrived so the kids couldn’t run into the street. The reviews don’t say whether there are security guards or how safe the neighborhood is.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "cerramos el portón para que los niños no salieran a la calle",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-05-24"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una clienta pagó un paquete con decoración y meseros, y otra rentó uno con tren y brincolín de agua y también le compró comida al salón. En otro evento, el contrato incluía servicio y les prometieron aguas frescas que nunca sirvieron.",
+   "answer_en": "One customer paid for a package with decorations and waitstaff, while another booked a kids’ package with a train and an inflatable water bounce house and also bought food from the venue. A third customer said serving was in the contract and that the promised aguas frescas never came out.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "rente un paquete con Tren Brincolin de agua el cual lo pusieron en la parte de atrás",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-05-24"
+    },
+    {
+     "text": "I payed for everything like the decorations, waitress and more is like pack",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-01-22"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "El salón ha decorado eventos y una clienta pagó un paquete con decoración, pero otra se quedó sin centros de mesa porque no venían incluidos. Una persona llevó sus adornos para que el personal los pusiera y encontró el salón sin decorar. Otra tuvo que hacer su propia decoración cuando le cancelaron la que le habían prometido.",
+   "answer_en": "The venue has decorated parties, and one customer paid for decorations in a package, but another found out that centerpieces weren’t included. One customer brought decorations for staff to put up and arrived to an undecorated room, while another had to make their own decorations after the venue backed out.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "Terminé sin centros de mesa porque nunca me dijeron que no estaban incluidos.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2026-02-04"
+    },
+    {
+     "text": "last minute we had to make our own decoration",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-02-07"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "A una clienta le devolvieron el depósito casi un mes después, aunque le habían dicho que tardaría de 2 a 3 días. Otra seguía esperando sus $100 al mes del evento, aunque le habían dicho que se los regresarían en una semana si dejaba todo limpio.",
+   "answer_en": "One customer got their deposit back after almost a month, despite being told it would take 2–3 days. Another was still waiting for their $100 a month after the party and said the venue had promised to return it after a week if everything was left clean.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "tardó casi un mes en regresar el depósito, cuando dijo que sería en 2–3 días.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2026-02-04"
+    },
+    {
+     "text": "we left everything clean it’s been a month and she hasn’t gave the deposit back",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-02-07"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Una persona cuenta que le pidieron salir temprano porque habían reservado el salón para otra fiesta ese mismo día. No dio horas concretas para entrar a preparar ni para salir.",
+   "answer_en": "One customer said they had to leave early so another party booked for the same day could set up. They didn’t give a setup time or an end time.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "we had to leave early from the ballroom, that way the others can come and set up",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-02-07"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Dos personas mencionan que hubo DJ en su evento. No dicen si venía incluido en el paquete ni si el salón ofrece equipo de sonido por separado.",
+   "answer_en": "Two reviewers had a DJ at their events. Neither said whether the DJ came with the rental or whether sound equipment was available separately.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "muy recommendable, el dj excelente",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-07-28"
+    },
+    {
+     "text": "Other than that the Dj was the only thing that was ok",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-05-30"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, tiene un patio cerrado. Una familia cuenta que puso un brincolín de agua en la parte de atrás.",
+   "answer_en": "Yes, there’s an enclosed outdoor area. One family used the space out back for an inflatable water bounce house.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "cuenta con patio el cual está cerrado y los niños pueden jugar",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-05-24"
+    },
+    {
+     "text": "nice venue off to it self in and outdoors area",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-11-20"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varias personas dicen que las atendieron bien y que la dueña fue muy servicial. Otras cuentan que el personal no sabía que tenía que servir o que los meseros no hicieron su trabajo, y nadie indica cuántas personas había atendiendo.",
+   "answer_en": "Several guests praised the service, and one said the owner was very helpful. Others reported problems with the waitstaff, including staff who didn’t know they were supposed to serve, and no one gave a staffing count.",
+   "stance": "mixto",
+   "mentions": 11,
+   "quotes": [
+    {
+     "text": "muy buena jente la dueña i muy servicial",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-02-10"
+    },
+    {
+     "text": "the waitress didn't do their job",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-01-22"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varias personas dicen que los precios son accesibles y que encontraron paquetes que se acomodaban a su presupuesto. No dieron el precio exacto de la renta ni del paquete.",
+   "answer_en": "Several customers found the prices affordable, and some said the venue worked with their budget. None gave an exact rental or package price.",
+   "stance": "dato",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "buen servicio y presios bien economicos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2022-05-25"
+    },
+    {
+     "text": "they have very reasonable packages",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-02-18"
+    }
+   ]
+  }
+ ]
+}

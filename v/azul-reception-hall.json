@@ -1,0 +1,258 @@
+{
+ "slug": "azul-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Azul Reception Hall",
+ "category": "Recinto para eventos",
+ "address": "6555 W Bellfort Ave, Houston, TX 77035",
+ "phone": "+1713-867-8900",
+ "website": "https://azulreceptionhall.com/",
+ "rating": 4.4,
+ "reviews": 116,
+ "lat": 29.655511399999998,
+ "lng": -95.5061666,
+ "place_id": "ChIJLXS-5TvCQIYRkFtGJmKdsOI",
+ "n_answers": 11,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que el estacionamiento es gratis y varias mencionan que hay valet. Dos clientes señalan que hay pocos lugares.",
+   "answer_en": "One guest says parking is free, and several mention valet service. Two reviewers say parking spaces are limited.",
+   "stance": "dato",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "las personas que te atienden muy amables y el parqueo es gratis",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-10-14"
+    },
+    {
+     "text": "The Hall it's nice , but not enough parking",
+     "lang": "en",
+     "rating": 3,
+     "date": "2021-10-17"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "A un cliente le pareció que el aire acondicionado funcionaba muy bien. En otro evento, los invitados se quejaron del calor y la persona que escribió la reseña dijo que se sentía como a 85 grados.",
+   "answer_en": "One reviewer loved the AC. At another event, guests complained about the heat, and the reviewer said it felt like about 85 degrees.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "La temperatura se sentia como a 85 grados, todos los envitados quejandose de la calor.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2018-06-03"
+    },
+    {
+     "text": "the venue is a medium size with great AC and good accommodations",
+     "lang": "en",
+     "rating": 4,
+     "date": "2020-09-21"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Un cliente dice que los baños son de buen tamaño. Otra persona dice que el baño de mujeres es demasiado chico, sobre todo para entrar con un vestido grande.",
+   "answer_en": "One guest thought the restrooms were a reasonable size. Another found the women’s room cramped and wondered how the guest of honor managed in her dress.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "El baño de mujeres demasiado pequeño, falta espacio",
+     "lang": "es",
+     "rating": 3,
+     "date": "2023-07-18"
+    },
+    {
+     "text": "a DJ booth, and reasonably sized restrooms",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-01"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Dos reseñas dicen que el salón cuenta con seguridad. Una persona que hizo ahí su boda dice que hubo seguridad todo el tiempo.",
+   "answer_en": "Two reviewers mention security at the venue. One says security was there throughout their wedding.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "además tiene seguridad en todo momento",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-01-29"
+    },
+    {
+     "text": "El lugar cuenta con valet parking y seguridad.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-07-18"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una persona que estaba pensando en rentar el salón dice que el paquete incluía comida y pastel. En una quinceañera, otra familia contó que también hubo DJ y meseros.",
+   "answer_en": "One reviewer who considered booking says the package included food and cake. A family who held a quinceañera there also had a DJ and servers at their event.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "la comida y el pastel que viene incluido en el paquete",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-07-11"
+    },
+    {
+     "text": "The servers were great. Decorations, DJ and the valet parking was great too. The food and cake were delicious too.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-03-11"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Varias familias quedaron contentas con la decoración. Una cuenta que el salón tiene decoraciones y materiales para arreglar el espacio al gusto de la familia.",
+   "answer_en": "Several guests liked the decorations. One family says the venue has a decorator and supplies to tailor the room to the look you want.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "Bueno nos encantó la decoración la iluminación que ni se diga todo a media luz estuvo espectacular.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-12-24"
+    },
+    {
+     "text": "they have all the tools and decorations to make the venue look and feel how you want.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-01"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, una familia que hizo ahí una fiesta de graduación dice que la cocina es amplia.",
+   "answer_en": "Yes. One family who threw a graduation party there says there’s plenty of kitchen space.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The hall is a nice size and flexible, with ample kitchen space",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-01"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Una persona cuenta que llevó cosas que había comprado para su evento y menciona cerveza en su queja. Otra sugiere contratar a un fotógrafo por fuera cuando sea posible.",
+   "answer_en": "One guest mentions beer in a complaint about items they bought and brought to the reception. Another suggests hiring an outside photographer if possible.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "the reception steals beers and everything the client buys estas ratas roban todo lo ke tray uno",
+     "lang": "en",
+     "rating": 1,
+     "date": "2020-12-27"
+    },
+    {
+     "text": "the only suggestion I have, would be to hire an outside photographer when possible",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-06-02"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Varias reseñas cuentan que hubo DJ en sus fiestas. El salón tiene cabina, y un DJ que trabajó ahí comentó que queda demasiado lejos de la pista.",
+   "answer_en": "Several guests mention having a DJ at their event. There’s a DJ booth, though one DJ who reviewed the venue thought it was too far from the dance floor.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "DJ, y el servicio, limpieza y atención de los trabajadores, exelente.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-07-18"
+    },
+    {
+     "text": "DJ booth too far from main dance floor.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2025-11-22"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchas familias dicen que Dolores y su equipo fueron atentos y que los meseros dieron buen servicio. Una persona quedó inconforme con el trato de las meseras.",
+   "answer_en": "Many reviewers say Dolores and her team were attentive, and several praise the servers. One reviewer had a bad experience with the waitstaff.",
+   "stance": "mixto",
+   "mentions": 21,
+   "quotes": [
+    {
+     "text": "No sirven para nada esas meseras borrachas.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2020-12-27"
+    },
+    {
+     "text": "They paid attention to every detail and made sure everything was the way we wanted it!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-06-14"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "A una persona que pensaba rentar el salón le pareció caro el paquete para la comida y el pastel que incluía.",
+   "answer_en": "One reviewer who considered booking felt the hall was pricey given the food and cake included in the package.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "el precio del salón es alto para la comida y el pastel que viene incluido en el paquete",
+     "lang": "es",
+     "rating": 1,
+     "date": "2021-07-11"
+    }
+   ]
+  }
+ ]
+}

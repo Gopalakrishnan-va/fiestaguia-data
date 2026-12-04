@@ -1,0 +1,74 @@
+{
+ "slug": "la-taquiza-taqueria-2",
+ "hub": "taquizas",
+ "name": "La taquiza taqueria 2",
+ "category": "Restaurante mexicano",
+ "address": "24645 FM1314, Porter, TX 77365",
+ "phone": "+1346-501-5818",
+ "website": null,
+ "rating": 3.8,
+ "reviews": 10,
+ "lat": 30.104883599999997,
+ "lng": -95.2373595,
+ "place_id": "ChIJhxEyMgBNR4YRfmeDfaSMBlM",
+ "n_answers": 3,
+ "answers": [
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "answer_es": "Hay tacos de fajita de res, tripa y lengua. También mencionan que venden pollo entero.",
+   "answer_en": "Customers mention beef fajita, tripe, and tongue tacos. One customer also got a whole chicken.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "me dieron un pollo entero para dos personas.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-03-07"
+    },
+    {
+     "text": "The fajita, tripa, and lengua were all delicious.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-27"
+    }
+   ]
+  },
+  {
+   "id": "salsas",
+   "q_es": "¿Qué salsas traen y pican?",
+   "q_en": "What salsas do they bring, and are they spicy?",
+   "answer_es": "Un cliente dice que la salsa verde está muy buena.",
+   "answer_en": "One reviewer loved the green salsa.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Excellent green salsa. New favorite taco spot",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-22"
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "q_es": "¿El lugar es limpio e higiénico?",
+   "q_en": "Is the place clean?",
+   "answer_es": "Un cliente reportó haber visto cucarachas dentro del local y en su comida.",
+   "answer_en": "One customer reported finding roaches inside the restaurant and in their food.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "was roaches around inside and in my food",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-11-24"
+    }
+   ]
+  }
+ ]
+}

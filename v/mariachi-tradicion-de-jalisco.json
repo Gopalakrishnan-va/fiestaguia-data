@@ -1,0 +1,235 @@
+{
+ "slug": "mariachi-tradicion-de-jalisco",
+ "hub": "mariachis",
+ "name": "Mariachi Tradición de Jalisco",
+ "category": "Banda de música",
+ "address": "8236 Lenore St, Houston, TX 77017",
+ "phone": "+1832-878-5343",
+ "website": "http://www.mariachitradicion.com/",
+ "rating": 4.6,
+ "reviews": 34,
+ "lat": 29.679543799999998,
+ "lng": -95.25895299999999,
+ "place_id": "ChIJg5SZTteXQIYRV99fxTTaHk4",
+ "n_answers": 10,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí, varios clientes dicen que llegaron a tiempo. En una boda hasta llegaron con tiempo de sobra.",
+   "answer_en": "Customers say the group showed up on time, and one wedding reviewer said they got there early.",
+   "stance": "si",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "Los mejores mariachis en Houston, son puntuales cantan hermoso!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-22"
+    },
+    {
+     "text": "They were easy to communicate with, on time (with time to spare) and offered flexible, affordable pricing.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-27"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Depende de cómo los contactes y de a quién le preguntes. Un cliente dice que le contestaron rápido por correo, pero otros cuentan que no les contestaron las llamadas o los mensajes.",
+   "answer_en": "One customer got quick replies by email, and others said the group was easy to reach. Some callers never heard back, and one reviewer said their texts went unanswered too.",
+   "stance": "mixto",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "Super responsive to emails, flexible on timeframe and even fit in my favorite song.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-01-13"
+    },
+    {
+     "text": "I tried to book but they don't answer the phone or text back.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2021-12-14"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "En una boda cumplieron a tiempo con lo que pedía el salón. Otro cliente cuenta que le cancelaron siete días antes porque el lugar quedaba muy lejos, aunque ya habían confirmado dos veces.",
+   "answer_en": "One couple said the group met all their venue’s requirements on time. Another customer said the group canceled seven days before the event, citing the distance after confirming twice.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "they delivered on all the venue’s requests in a timely manner.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-02"
+    },
+    {
+     "text": "seven days before the event he canceled said it was too far after we confirmed twice",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-12-15"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Han tocado en cumpleaños, bodas, funerales y una fiesta de jubilación. Una pareja cuenta que el mariachi tocó cuando salieron de la iglesia después de casarse.",
+   "answer_en": "Reviewers hired them for birthdays, weddings, funerals, and a retirement party. One couple had them play as they walked out of church after the wedding.",
+   "stance": "dato",
+   "mentions": 14,
+   "quotes": [
+    {
+     "text": "playing for us as we exited the church from our wedding.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-27"
+    },
+    {
+     "text": "They played a funeral for my father and it definitely lightened up the mood.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2021-03-06"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, hay clientes que dicen que aceptaron peticiones. A uno le tocaron su canción favorita y en un funeral el grupo se ofreció a tocar lo que les pidieran.",
+   "answer_en": "The group takes song requests, according to reviewers. One customer said they worked in a favorite song, and another said the musicians asked if the family had any requests.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Super responsive to emails, flexible on timeframe and even fit in my favorite song.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-01-13"
+    },
+    {
+     "text": "They asked if I had any requests but I couldn’t come up with anything at the time",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-10-11"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Sí, varios clientes lograron contratarlos con poco aviso. En un cumpleaños hasta entraron al quite cuando otro mariachi no llegó.",
+   "answer_en": "Several reviewers booked them on short notice. They even stepped in for a 60th birthday party after another mariachi group didn’t show.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "They were available with super late notice after another mariachi didn’t show up",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-04-19"
+    },
+    {
+     "text": "They were available with short notice and they showed up promptly on time.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-06-02"
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "answer_es": "Un cliente los contrató por una hora y dice que en ese rato tocaron muchas canciones. En una boda también tocaron durante una hora.",
+   "answer_en": "Two reviewers describe hour-long performances, including one for a wedding.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Los contratamos por 1 hora y tocaron muchas canciones en solo 1 hora",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-22"
+    },
+    {
+     "text": "kept guests entertained for the entire hour they were with us.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-06-02"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Qué traje o vestuario usan?",
+   "q_en": "What do they wear?",
+   "answer_es": "Un cliente cuenta que los vio con moño y sombreros, con el estilo clásico de mariachi.",
+   "answer_en": "One reviewer liked their classic mariachi look, complete with bow ties and hats.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Me dio mucho gusto ver un mariachi original con su moño y sombreros bien puestos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2018-12-17"
+    }
+   ]
+  },
+  {
+   "id": "ingles",
+   "q_es": "¿Pueden cantar en inglés o tocar música que no sea mariachi?",
+   "q_en": "Can they sing in English or play non-mariachi music?",
+   "answer_es": "Sí, tocan música de otros géneros. En un cumpleaños tocaron «Imagine» de John Lennon, entre otras canciones.",
+   "answer_en": "They played several styles at a first birthday party, including John Lennon’s “Imagine.”",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They performed songs from several genres, including John Lennon's \"Imagine,\" which had all of our friends talking.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-02-16"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "Varios clientes dicen que el precio les pareció razonable y que hay opciones según el tipo de presentación. Las reseñas no dan una cantidad en dólares.",
+   "answer_en": "Reviewers describe the rates as fair and say the group offers flexible pricing. None of them gives a dollar amount.",
+   "stance": "dato",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "Profesionales, Puntuales y con un precio Excelente.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-05-09"
+    },
+    {
+     "text": "they have lots of pricing and performance variations to fit all events.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-01-13"
+    }
+   ]
+  }
+ ]
+}

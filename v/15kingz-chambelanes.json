@@ -1,0 +1,103 @@
+{
+ "slug": "15kingz-chambelanes",
+ "hub": "chambelanes",
+ "name": "15Kingz Chambelanes",
+ "category": "Compañía de danza",
+ "address": "8501 Long Point Rd, Houston, TX 77055",
+ "phone": "+1832-341-9625",
+ "website": "https://linktr.ee/15Kingz",
+ "rating": 4,
+ "reviews": 10,
+ "lat": 29.8026746,
+ "lng": -95.4974043,
+ "place_id": "ChIJs5BEXN3FQIYRqKUU7PAz_AQ",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan a tiempo a los ensayos y al evento?",
+   "q_en": "Are they on time for rehearsals and the event?",
+   "answer_es": "Una mamá cuenta que los ensayos y los tiempos iban bien, pero el día de la fiesta el grupo quedó de llegar a las 6:30 p. m. y llegó a las 7:45 p. m.",
+   "answer_en": "One mom said rehearsals and timing had been going well. On party day, the group agreed to show up at 6:30 p.m. and got there at 7:45 p.m.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Everything was going great, rehearsals, choreography, communication and timing.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2024-08-08"
+    },
+    {
+     "text": "I asked Erick the choreographer if they can please be there at 630. He said yes. They arrived at 745pm.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2024-08-08"
+    }
+   ]
+  },
+  {
+   "id": "dia_evento",
+   "q_es": "¿Van el día de la fiesta?",
+   "q_en": "Do they show up on the party day?",
+   "answer_es": "Sí, una mamá cuenta que los chambelanes fueron a la quinceañera de su hija y bailaron en la fiesta.",
+   "answer_en": "Yes. One mom said the chambelanes showed up and performed at her daughter's quinceañera.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The other 3 chambelanes did a great job. They really remembered all the steps and gave it their all during the performance.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2024-08-08"
+    }
+   ]
+  },
+  {
+   "id": "vals_sorpresa",
+   "q_es": "¿Hacen el vals y el baile sorpresa?",
+   "q_en": "Do they do the waltz and the surprise dance?",
+   "answer_es": "Sí, una mamá cuenta que en la quinceañera de su hija hicieron el vals y un baile sorpresa con bailes desde los años 60 hasta los 2020.",
+   "answer_en": "One mom said her daughter's quince included both a waltz and a surprise dance featuring moves from the '60s through the 2020s.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "For baile sorpresa it was the evolution of dancing. 60s-2020s.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2024-08-08"
+    },
+    {
+     "text": "Also, during the vals he messed up a lot.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2024-08-08"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Llevan vestuario o accesorios?",
+   "q_en": "Do they bring outfits or accessories?",
+   "answer_es": "Una mamá cuenta que el grupo debía usar listones en el vals, pero no los llevó. También dice que al coreógrafo se le olvidó la pancita de embarazada para el baile de mamá e hija.",
+   "answer_en": "One mom said the group showed up without the ribbons for the waltz. The choreographer also forgot the fake baby bump for the mother-daughter dance.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "It was so weird and awkward since they didn't take the ribbons.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2024-08-08"
+    },
+    {
+     "text": "until my 15 year old stepped in at the end.. he forgot the \"pregnant belly\"",
+     "lang": "en",
+     "rating": 3,
+     "date": "2024-08-08"
+    }
+   ]
+  }
+ ]
+}

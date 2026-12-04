@@ -1,0 +1,189 @@
+{
+ "slug": "la-taquiza",
+ "hub": "taquizas",
+ "name": "La Taquiza",
+ "category": "Restaurante mexicano",
+ "address": "800 Capitol St, Houston, TX 77002",
+ "phone": "+1281-846-6154",
+ "website": "https://taquizahtx.com/",
+ "rating": 4.6,
+ "reviews": 1076,
+ "lat": 29.75952,
+ "lng": -95.3650286,
+ "place_id": "ChIJwSzif6-_QIYRb8YfvgRkGrY",
+ "n_answers": 8,
+ "answers": [
+  {
+   "id": "caliente",
+   "q_es": "¿La comida llega caliente y fresca?",
+   "q_en": "Does the food arrive hot and fresh?",
+   "answer_es": "En el restaurante, un cliente recibió la comida caliente y dos dijeron que les tocó fría, hasta las tortillas. Una reseña también dijo que los chicharrones sabían rancios.",
+   "answer_en": "One diner got their food hot, while two others said even the tortillas were cold. Another customer said the chicharrones tasted stale.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "La comida estaba media fría y las tortillas ni se digan.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-06-14"
+    },
+    {
+     "text": "The food was delicious and hot.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-10-12"
+    }
+   ]
+  },
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "answer_es": "Los clientes mencionan barbacoa, birria y pozole de pollo con chicharrones al lado.",
+   "answer_en": "Diners mention barbacoa, birria, and chicken pozole served with chicharrones.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "y sobre todo la birria es increíble",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-31"
+    },
+    {
+     "text": "The Pozole came with a side of chicharrones and (2) mini tostadas.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-08-15"
+    }
+   ]
+  },
+  {
+   "id": "salsas",
+   "q_es": "¿Qué salsas traen y pican?",
+   "q_en": "What salsas do they bring, and are they spicy?",
+   "answer_es": "Una clienta dice que había muchísimas salsas.",
+   "answer_en": "One diner says there were lots of salsas to choose from.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "La comida muy sabrosa, muchísimas salsas y personal muy amable",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-03"
+    }
+   ]
+  },
+  {
+   "id": "incluye",
+   "q_es": "¿Qué viene incluido (frijoles, arroz, bebidas)?",
+   "q_en": "What's included (beans, rice, drinks)?",
+   "answer_es": "En el buffet mencionan arroz, frijoles, mole, tacos, antojitos y postres. Dos clientes dicen que las bebidas se cobran aparte.",
+   "answer_en": "Reviewers list rice, beans, mole, tacos, and desserts at the buffet. Two diners say drinks cost extra, and one says their $7 drink came with refills.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "El buffet tiene una variedad increíble: mole, arroz, frijoles, tacos, antojitos, café de olla",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-26"
+    },
+    {
+     "text": "Drinks aren’t included in the price of the buffet",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-23"
+    }
+   ]
+  },
+  {
+   "id": "porciones",
+   "q_es": "¿Las porciones alcanzan para todos?",
+   "q_en": "Is there enough food for everyone?",
+   "answer_es": "Un cliente dice que en el buffet puedes comer todo lo que quieras, y otra clienta cuenta que seguido reponían la comida. Otro cliente dijo que la comida llenaba bastante.",
+   "answer_en": "One guest describes the buffet as all-you-can-eat, and another says the staff kept refilling the food. A third diner found the meal filling.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "y siempre estaban reponiendo la comida.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-26"
+    },
+    {
+     "text": "Really nice set up. All you can eat.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-30"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta por persona o por paquete?",
+   "q_en": "How much per person or per package?",
+   "answer_es": "Un cliente pagó $40 por el brunch buffet y $7 más por la bebida. Otro pagó más de $40 por persona, y una clienta reportó una cuenta de $215 por cuatro personas y una niña.",
+   "answer_en": "One guest paid $40 for the brunch buffet plus $7 for a drink, and another reports paying over $40 per person. Diners also reported bills of $98 for two with two aguas frescas, over $100 for two with tip, and $215 for a group of five.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "en 4 personas y una niña $215.00 dlls",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-03"
+    },
+    {
+     "text": "$40 not including a drink. The drink was another $7",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-28"
+    }
+   ]
+  },
+  {
+   "id": "pago",
+   "q_es": "¿Aceptan tarjeta o solo efectivo?",
+   "q_en": "Do they take cards or cash only?",
+   "answer_es": "En el brunch, a un cliente le dijeron que no podían agregar la propina a la tarjeta. Le preguntaron si traía efectivo y luego le pidieron sus datos de Zelle.",
+   "answer_en": "A brunch customer says their server told them they couldn’t tip on the card. The server asked for cash and then for their Zelle information.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "the server informed me that tips couldn’t be added to the card and immediately asked if I had cash.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2026-06-08"
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "q_es": "¿El lugar es limpio e higiénico?",
+   "q_en": "Is the place clean?",
+   "answer_es": "Un cliente dijo que los platos y cubiertos estaban limpios. Otros reportaron que la comida del buffet estaba destapada y que un cocinero preparó un pedido después de limpiar sin lavarse las manos.",
+   "answer_en": "One diner praised the clean plates and utensils. Others raised concerns about uncovered buffet food and reported seeing a cook handle food without washing their hands after cleaning.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Food is amazing and so is the cleanliness of the plates and utencils.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-30"
+    },
+    {
+     "text": "I literally watched the cook stop cleaning and prepare an order for someone without washing hands.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-08-07"
+    }
+   ]
+  }
+ ]
+}

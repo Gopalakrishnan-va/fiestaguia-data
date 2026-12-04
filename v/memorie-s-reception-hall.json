@@ -1,0 +1,85 @@
+{
+ "slug": "memorie-s-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Memorie's Reception Hall",
+ "category": "Salón para eventos",
+ "address": "10060 Veterans Memorial Dr, Houston, TX 77038",
+ "phone": "+1832-512-2051",
+ "website": "https://www.facebook.com/MemoriesReceptionHall/",
+ "rating": 4.3,
+ "reviews": 30,
+ "lat": 29.9162918,
+ "lng": -95.4429335,
+ "place_id": "ChIJ0RoeSQTJQIYRs7r5N-H3OyA",
+ "n_answers": 4,
+ "answers": [
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una reseña cuenta que rentaron el salón chico para un grupo de hasta 100 personas.",
+   "answer_en": "One reviewer rented the smaller room for a gathering of 100 people or fewer.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "We rented the small room for 100 or less.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-01-08"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, una reseña menciona que el salón tiene cocina.",
+   "answer_en": "Yes, a guest lists a kitchen among the hall’s amenities.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "and professional. Restroom kitchen dance floor",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-07-13"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "En las reseñas describen al personal como amable y profesional.",
+   "answer_en": "Guests describe the staff as friendly and professional.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Very clean affordable low price and professional.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-07-13"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Dos reseñas dicen que es económico rentar el salón.",
+   "answer_en": "Two reviewers say the hall is affordable.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Very clean affordable low price",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-07-13"
+    }
+   ]
+  }
+ ]
+}

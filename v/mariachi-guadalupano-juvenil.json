@@ -1,0 +1,114 @@
+{
+ "slug": "mariachi-guadalupano-juvenil",
+ "hub": "mariachis",
+ "name": "Mariachi Guadalupano Juvenil",
+ "category": "Musician",
+ "address": null,
+ "phone": "+1713-498-8305",
+ "website": "http://www.mariachiguadalupanojuvenil.com/",
+ "rating": 2.6,
+ "reviews": 5,
+ "lat": 29.6490154,
+ "lng": -95.2768957,
+ "place_id": "ChIJ5X51zuN-bKIRF99QZuTtVrk",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Un cliente cuenta que llegaron bastante puntuales.",
+   "answer_en": "One reviewer said the group showed up right on time.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Fueron bastante puntuales y tuvimos un buen tiempo todos presentes!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-04-16"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Dos clientes dicen que no les contestaron el teléfono. Uno llamó para confirmar y tampoco le regresaron la llamada.",
+   "answer_en": "Two reviewers said their calls went unanswered, including one who was trying to confirm a booking.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "ni siquiera avisan que no se van a presentar nunca contestan el teléfono",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-05-27"
+    },
+    {
+     "text": "able para confirme y no contestaban ni me llamaron",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-08-23"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "A dos clientes les quedaron mal. Uno dice que no se presentaron ni avisaron, y el otro tuvo que llamar a otro mariachi. Otro cliente cuenta que sí llegaron puntuales.",
+   "answer_en": "One reviewer said the group arrived on time. Two others said the group let them down, and one had to call another mariachi.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "me quedaron mal en mi evento ni siquiera avisan que no se van a presentar",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-05-27"
+    },
+    {
+     "text": "Fueron bastante puntuales y tuvimos un buen tiempo todos presentes!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-04-16"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Un cliente los recomienda para fiestas familiares.",
+   "answer_en": "One reviewer recommended them for family parties.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Excelente para fiestas familiares! Muchas gracias!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-04-16"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "answer_es": "Un cliente dio un anticipo y canceló 23 días antes del evento. Quiso dejarlo para otra fecha, pero le dijeron que había perdido el depósito.",
+   "answer_en": "One customer who paid a deposit canceled 23 days before the event. They asked to put it toward a future booking and were told the deposit was forfeited.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "le ofrecí que lo dejara como un depósito para otra ocasión y con una muy mala actitud respondió que no, que el depósito se perdió.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2023-04-20"
+    }
+   ]
+  }
+ ]
+}

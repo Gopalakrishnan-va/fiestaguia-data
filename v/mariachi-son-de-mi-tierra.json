@@ -1,0 +1,126 @@
+{
+ "slug": "mariachi-son-de-mi-tierra",
+ "hub": "mariachis",
+ "name": "Mariachi Son de Mi Tierra",
+ "category": "Musician",
+ "address": null,
+ "phone": "+1713-653-3873",
+ "website": "http://www.mariachisondemitierra.com/",
+ "rating": 2.9,
+ "reviews": 9,
+ "lat": 36.4997125,
+ "lng": -82.965679,
+ "place_id": "ChIJXYjkBjS8QIYR7vjM3tOFWtE",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "En dos reseñas cuentan que quedaron en una hora y nunca llegaron. Una familia los esperaba a las 6:30 p. m.",
+   "answer_en": "Two reviewers say the group agreed to a time and never showed up. One family was expecting them at 6:30 p.m.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "dijo que si estarian presente a las 6:30pm en el Marriott y NO LLEGARON!",
+     "lang": "es",
+     "rating": 2,
+     "date": "2013-05-28"
+    },
+    {
+     "text": "They agreed to a time and never showed up.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-11-24"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Una familia dice que el día de la fiesta no contestaron llamadas ni mensajes. Otra cuenta que llamó varias veces y nunca le regresaron la llamada.",
+   "answer_en": "One reviewer says their calls and texts went unanswered on the day of the party. Another says they called several times and never got a callback.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "el dia del evento solo no contesto llamadas ni mensajes y no llegaron",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-11-01"
+    },
+    {
+     "text": "Yo le llame varias veces al ver que no llegaban y el Senor Eduardo Vega no me regreso la LLAMADA.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2013-05-28"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Tres clientes cuentan que quedaron con el grupo para un evento y que el mariachi nunca llegó. Una familia dice que había hecho el trato con dos meses de anticipación.",
+   "answer_en": "All three reviewers say the band agreed to play their event and then didn’t show. One had made the booking two months ahead.",
+   "stance": "no",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "El acuerdo para servicios de los Marciachis se sino con 2 meses de anticipacion del evento.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2013-05-28"
+    },
+    {
+     "text": "They continued to tell me they were on their way evey 30 minutes. They never showed",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-11-24"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Los clientes dicen que los contrataron para un cumpleaños, una quinceañera y una fiesta para una hija. En los tres casos cuentan que el grupo no llegó.",
+   "answer_en": "Reviewers booked them for a mom’s birthday, a quinceañera, and a party for a daughter. Each reviewer says the band didn’t show up.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Anoche no llegaron a la Quinceanera de mi hija en el Marriott South east.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2013-05-28"
+    },
+    {
+     "text": "They never showed and made mothers birthday an embarrassment.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-11-24"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Una familia dice que contrató al grupo para darle una serenata sorpresa a su hija. El mariachi no llegó y la sorpresa no se pudo hacer.",
+   "answer_en": "One reviewer booked them to surprise their daughter with a serenade. The reviewer says the band never arrived, so the surprise fell through.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "me dejaron sin poderle dar la sorpresa de la serenata a mi hija",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-11-01"
+    }
+   ]
+  }
+ ]
+}

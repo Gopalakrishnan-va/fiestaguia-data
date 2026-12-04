@@ -1,0 +1,228 @@
+{
+ "slug": "mariachi-los-peregrinos",
+ "hub": "mariachis",
+ "name": "Mariachi Los Peregrinos",
+ "category": "Banda de música",
+ "address": "7617 1/2 Appleton St, Houston, TX 77022",
+ "phone": "+1832-266-3433",
+ "website": "https://mariachilosperegrinosdehoustontx.com/",
+ "rating": 5,
+ "reviews": 20,
+ "lat": 29.8309081,
+ "lng": -95.3679683,
+ "place_id": "ChIJ-22pdzW5QIYRP2hbUjypSB0",
+ "n_answers": 11,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Cinco reseñas dicen que llegaron puntuales. Otra describe la llegada como más o menos a tiempo y menciona un pequeño malentendido.",
+   "answer_en": "Five reviewers say the group showed up on time. One other reviewer gave a less clear account of the timing and mentioned a small miscommunication.",
+   "stance": "si",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "Llegaron puntuales y hicieron los 15 años de mi hija muy especiales!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-08-22"
+    },
+    {
+     "text": "They showed up on time and they were excellent and very polite!!!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-04-09"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Una persona les escribió un domingo por la tarde y le contestaron de inmediato.",
+   "answer_en": "One customer reached out on a Sunday evening and heard back right away.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I reached out to them on Sunday evening and they responded to my request immediately.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Han tocado en fiestas de cumpleaños y en una quinceañera.",
+   "answer_en": "Customers booked them for birthday celebrations and a quinceañera.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "Llegaron puntuales y hicieron los 15 años de mi hija muy especiales!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-08-22"
+    },
+    {
+     "text": "Surprised my mom with an 8am Mariachi visit on her birthday and she loved it.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-07-24"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí. Una persona cuenta que tocaron todas las canciones que les pidió y otra dice que se sabían todas las que les pidieron.",
+   "answer_en": "One customer says the band played every request. Another says the musicians knew all the songs they asked for.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "they played all of our request and even added their own flair.",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-02-17"
+    },
+    {
+     "text": "All had great voices and knew all the songs we requested.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-09-18"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "answer_es": "A una persona que los contrató de último minuto no le pidieron depósito.",
+   "answer_en": "One customer booked at the last minute and didn't have to put down a deposit.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I didn't have to make a deposit they trusted me that I was going to show up and pay!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-04"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Sí, una persona logró contratarlos de último minuto para el cumpleaños 57 de su mamá.",
+   "answer_en": "They took a last-minute booking for a customer's mom's 57th birthday.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Was last minute since I had issues with another mariachis calmecac.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-04"
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "answer_es": "Una persona los contrató por 2 horas para el cumpleaños 35 de su esposo.",
+   "answer_en": "One customer booked a two-hour set for her husband's 35th birthday.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Hired them for 2 hours for my husbands 35th",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-02-17"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Sí, una persona sorprendió a su mamá con el mariachi a las 8 de la mañana en su cumpleaños.",
+   "answer_en": "One customer surprised their mom with an 8 a.m. mariachi visit on her birthday.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Surprised my mom with an 8am Mariachi visit on her birthday and she loved it.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-07-24"
+    }
+   ]
+  },
+  {
+   "id": "musicos",
+   "q_es": "¿Cuántos músicos vienen?",
+   "q_en": "How many musicians come?",
+   "answer_es": "Una persona cuenta que llegaron 7 músicos.",
+   "answer_en": "One reviewer says seven musicians came to the event.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They came as a group of 7",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-02-17"
+    }
+   ]
+  },
+  {
+   "id": "ingles",
+   "q_es": "¿Pueden cantar en inglés o tocar música que no sea mariachi?",
+   "q_en": "Can they sing in English or play non-mariachi music?",
+   "answer_es": "Sí, en una quinceañera cantaron una canción en inglés para el esposo de la persona que dejó la reseña.",
+   "answer_en": "A reviewer says the group sang a song in English for her husband at their daughter's quinceañera.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "y hasta cantaron una canción en inglés para mi esposo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-08-22"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "Una persona pagó $300 por 7 canciones. Otra dice que el precio le pareció justo.",
+   "answer_en": "One customer paid $300 for seven songs. Another thought the price was fair.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "I paid $300 for 7 songs",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-08-04"
+    },
+    {
+     "text": "priced fairly and they showed up on time.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-15"
+    }
+   ]
+  }
+ ]
+}

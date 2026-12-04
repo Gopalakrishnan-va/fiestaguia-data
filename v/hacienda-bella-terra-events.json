@@ -1,0 +1,327 @@
+{
+ "slug": "hacienda-bella-terra-events",
+ "hub": "salones-de-fiestas",
+ "name": "Hacienda Bella Terra Events",
+ "category": "Recinto para eventos",
+ "address": "425 E Little York Rd Bldg a, Houston, TX 77076",
+ "phone": "+1832-519-9756",
+ "website": "https://haciendabellaterra.com/",
+ "rating": 4,
+ "reviews": 303,
+ "lat": 29.870777099999998,
+ "lng": -95.3938088,
+ "place_id": "ChIJhwag-_23QIYRe1uT-heYekk",
+ "n_answers": 14,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "A un cliente le pareció que había bastante estacionamiento, pero dos dicen que el lote es chico para los tres salones y otro se quejó de los espacios. Un cliente contó que se llevaron su carro con grúa.",
+   "answer_en": "Parking got mixed reviews. One guest found plenty of space, two said the shared lot was too small for three venues, and another complained about the spaces.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Parking lot to small for 3 venues",
+     "lang": "en",
+     "rating": 3,
+     "date": "2025-11-20"
+    },
+    {
+     "text": "beautiful decor ample of parkinf,neatly organized.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-19"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Un invitado dice que en el salón de la boda cabían 250 personas. En ese evento, el personal paró la entrada porque decía que ya estaba lleno.",
+   "answer_en": "A wedding guest said that particular hall was supposed to hold 250 people. Staff stopped letting guests in after saying the room was over capacity.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Hall is supposed to hold 250 people!",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-10-03"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "En una quinceañera, el aire no enfrió lo suficiente para el tamaño del salón. En una boda, una clienta cuenta que lo prendieron ya muy tarde, y otra reseña solo dice que hacía calor.",
+   "answer_en": "One guest said it was hot. Two others described specific AC problems: it was too weak to keep guests comfortable at one event and came on late at another.",
+   "stance": "no",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "el aire acondicionado no prendio asta ya bien tarde.",
+     "lang": "es",
+     "rating": 3,
+     "date": "2024-12-05"
+    },
+    {
+     "text": "the air conditioning was not strong enough for the size of the hall, leaving guests uncomfortable.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-09-03"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Sí hay guardias, pero varias personas se quejaron de cómo trataron a los invitados o de que había poca seguridad. Una reseña describe el lugar como seguro y otra cuestiona la seguridad de la zona.",
+   "answer_en": "Guests reported seeing security guards, though several complained about how they handled entry or said there weren’t enough of them. One reviewer called the venue safe, while another felt there were safer parts of town.",
+   "stance": "mixto",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Precioso lugar, muy amplio y seguro.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-10-06"
+    },
+    {
+     "text": "the security guard made everything so uncomfortable from the bride and groom to the guest!",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-10-03"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Una reseña menciona platillos del paquete y otra dice que su contrato VIP prometía 6 meseros y 2 bartenders. También hubo quien pagó por un marco dentro del paquete y quien dijo que su VIP solo cubría la decoración de la mesa de la quinceañera.",
+   "answer_en": "One package included meals, and a VIP customer said their contract promised six servers and two bartenders. Other customers reported paying for a photo frame through their package or having VIP décor limited to the quinceañera’s table.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "No dan los platillo completos del paquete",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-11-02"
+    },
+    {
+     "text": "On the contract, they promised six waiters +2 bartenders.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-05-31"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Una clienta dice que su VIP solo incluía la decoración de la mesa de la quinceañera y que lo demás se cobraba aparte. A otra familia sí le dieron permiso de llevar sus propios adornos para las mesas.",
+   "answer_en": "One VIP customer said the package covered décor for the quinceañera’s table, with other décor costing extra. Another reviewer said the décor they were shown wasn’t in the contract, and a different family got permission to bring their own table decorations.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "La decoracion solo era Para la Mesa de LA quince era lo demas era extra.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2024-08-25"
+    },
+    {
+     "text": "accommodate our request to bring our own table decorations, despite it being unconventional.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-02-03"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, un cliente cuenta que su familia entró a la cocina para sacar platos y servir a los invitados.",
+   "answer_en": "Yes. One reviewer said their family went into the kitchen to bring out plates and help serve guests.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "my family had to go inside the kitchen and start serving people and taking plates out",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-05-31"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "A una familia le dejaron llevar sus cosas para el bar, botanas y un paletero. Otra pagó extra por llevar su DJ, y otras reseñas cuentan que les negaron una mesa de postres propia o la entrada a una proveedora de una mesa de frutas.",
+   "answer_en": "One family got permission to bring bar supplies, snacks, and a popsicle vendor. Another paid extra to bring in a DJ, while other reviewers reported being denied an outside dessert table or having a fruit-table vendor turned away.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "no puede llevar mi Mesa de postres, porque tenia que ser de ellos",
+     "lang": "es",
+     "rating": 2,
+     "date": "2024-08-25"
+    },
+    {
+     "text": "Hacienda Bella allowed this I brought snacks to and the bartenders took care of everything.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-08-22"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Sí, varios clientes reportan cobros extra por decoración, DJ, bartender y Wi-Fi. Una clienta dice que le cobraron $400 más para que el DJ hablara, y dos reseñas mencionan cobros de Wi-Fi de $7 la hora y $500.",
+   "answer_en": "Reviewers reported extra charges for décor, DJs, bartenders, and Wi-Fi, with some saying the charges caught them by surprise. One customer paid an extra $400 for the DJ to speak at the event, and Wi-Fi quotes included $7 an hour and $500.",
+   "stance": "si",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "en el contrato no desia Pago extra por traer DJ por fuera o otros vendors.",
+     "lang": "es",
+     "rating": 3,
+     "date": "2024-12-05"
+    },
+    {
+     "text": "wanted us to pay $500 for wifi.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-03-23"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "Dos clientes dicen que les pusieron como condición dejar una buena reseña para devolverles el depósito. Otra persona cuenta que canceló su evento y perdió lo que ya había pagado.",
+   "answer_en": "Two customers said management tied the deposit return to leaving a positive review. A third said they forfeited the money they’d paid when they canceled their event.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "que si ponia in buen review, me regresaban El deposit, lo cual hize.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2024-08-25"
+    },
+    {
+     "text": "Management did not want to give deposit unless we gave a good review",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-03-23"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Una clienta dice que los sacaron antes de tiempo. En otra quinceañera, los meseros empezaron a limpiar a las 8 p. m.",
+   "answer_en": "One reviewer said their group was made to leave early. At a separate quinceañera, the servers started cleaning up at 8 p.m.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "te sacan antes de tiempo",
+     "lang": "es",
+     "rating": 1,
+     "date": "2026-04-01"
+    },
+    {
+     "text": "los meseros comenzaron a limpiar a las 8 pm",
+     "lang": "es",
+     "rating": 1,
+     "date": "2024-07-31"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "El salón ofrece DJ, y hay clientes que cuentan que pagaron por ese servicio, por llevar a su propio DJ o para que el DJ hablara durante la fiesta. Una reseña reporta un cargo de $400 solo para que hablara.",
+   "answer_en": "The venue offers a DJ, but reviewers reported paying for the service, to bring in their own DJ, or to have the DJ make announcements. One customer said the announcements cost an extra $400.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "El dj, tuve que pagar 400 dollares Mas, Para que hablara en la fiesta",
+     "lang": "es",
+     "rating": 2,
+     "date": "2024-08-25"
+    },
+    {
+     "text": "We had to pay for a DJ and he was never there!",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-03-23"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchas familias dicen que el personal fue atento y les echó la mano durante la fiesta. Otras cuentan que faltaron meseros y que hasta sus familiares tuvieron que servir a los invitados.",
+   "answer_en": "Many customers found the team warm, attentive, and quick to help. Others said their events were understaffed, including one reviewer who reported just two servers for 300 plates.",
+   "stance": "mixto",
+   "mentions": 46,
+   "quotes": [
+    {
+     "text": "El personal fue sumamente amable y profesional, siempre dispuesto a ayudarnos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-04-05"
+    },
+    {
+     "text": "My brother ordered 300 plates and there were only 2 servers to distribute them",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-12-12"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una clienta dice que su paquete VIP pasó de $24,000 a $30,000. Otras dos reseñas mencionan haber pagado $30,000 por una quinceañera y otro cliente dice que gastó más de $40,000 en su evento.",
+   "answer_en": "One customer said their VIP package started at $24,000 and ended up costing $30,000. Two other reviews report paying $30,000 for a quinceañera, and another customer spent more than $40,000 on their event.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "El cost del paquete era 24,000 dollares y se fue a treinta mil.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2024-08-25"
+    },
+    {
+     "text": "Despite paying $30,000, my quinceañera was a disaster.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-07-31"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "slug": "chambelanes",
+ "title_es": "Chambelanes para quinceañeras en Houston",
+ "title_en": "Chambelanes for quinceañeras in Houston",
+ "n_vendors": 6,
+ "quick_answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan a tiempo a los ensayos y al evento?",
+   "q_en": "Are they on time for rehearsals and the event?",
+   "vendors_answered": 6,
+   "stance": {
+    "si": 2,
+    "no": 2,
+    "mixto": 2,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "cardenas-choreography",
+     "name": "Cardenas Choreography",
+     "answer_es": "Sí, varias familias cuentan que Josh siempre llegó a tiempo a los ensayos. Para el día de la fiesta, las reseñas mencionan que estuvo pendiente del horario, pero no dicen a qué hora llegó.",
+     "answer_en": "Families say Josh was always on time for rehearsals. They also say he kept things on schedule at the party, though they don’t mention when he arrived."
+    },
+    {
+     "slug": "houston-chambelanes",
+     "name": "Houston Chambelanes",
+     "answer_es": "Hay reseñas que dicen que Gibran llegó puntual a los ensayos y que los chambelanes también fueron puntuales. Otra familia contó que varios faltaron a las prácticas y que al ensayo final solo llegaron dos.",
+     "answer_en": "Some families describe Gibran and the dancers as punctual, with one specifically mentioning rehearsals. Another family had dancers miss practices and said only two showed up for the final rehearsal."
+    },
+    {
+     "slug": "quince-dance-academy",
+     "name": "Quince Dance Academy",
+     "answer_es": "Una familia cuenta que llegó temprano a la fiesta para preparar todo. Otra dice que faltó al primer ensayo y que llegó más de una hora tarde a una reunión por Zoom.",
+     "answer_en": "One reviewer says he got to the party early to set up. Another says the team missed their first practice and was over an hour late to a Zoom meeting."
+    }
+   ]
+  },
+  {
+   "id": "dia_evento",
+   "q_es": "¿Van el día de la fiesta?",
+   "q_en": "Do they show up on the party day?",
+   "vendors_answered": 6,
+   "stance": {
+    "si": 6,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "houston-chambelanes",
+     "name": "Houston Chambelanes",
+     "answer_es": "Sí, varias familias cuentan que Gibran o los chambelanes estuvieron el día de la quinceañera, incluso cuando los ensayos fueron por Zoom. Una quinceañera dice que los muchachos llegaron a misa, practicaron con ella ese mismo día y la acompañaron durante toda la fiesta.",
+     "answer_en": "Yes. Families say the team traveled to their quinceañeras after rehearsing online, and one parent says Gibran ran a quick practice with the kids before they performed."
+    },
+    {
+     "slug": "cardenas-choreography",
+     "name": "Cardenas Choreography",
+     "answer_es": "Sí. Varias familias cuentan que Josh estuvo el día de la quinceañera para coordinar los bailes y estar al pendiente del horario. Una familia también dice que Karen la ayudó durante la fiesta.",
+     "answer_en": "Yes. Families say Josh was there on quince day to keep things moving and handle delays. One parent also says their coordinator, Karen, stepped in when they forgot what to do."
+    },
+    {
+     "slug": "quince-dance-academy",
+     "name": "Quince Dance Academy",
+     "answer_es": "Sí, hay familias que cuentan que el equipo fue al quince para bailar con la quinceañera. En otras fiestas, Micah estuvo ahí como maestro de ceremonias o para coordinar la ceremonia.",
+     "answer_en": "Yes. Families describe the crew performing at the quince, and some had Micah there to emcee or coordinate the ceremony."
+    }
+   ]
+  },
+  {
+   "id": "vals_sorpresa",
+   "q_es": "¿Hacen el vals y el baile sorpresa?",
+   "q_en": "Do they do the waltz and the surprise dance?",
+   "vendors_answered": 5,
+   "stance": {
+    "si": 5,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "houston-chambelanes",
+     "name": "Houston Chambelanes",
+     "answer_es": "Sí, varias familias cuentan que Gibran les armó el vals y el baile sorpresa. Una familia dice que también les preparó la música para los dos bailes.",
+     "answer_en": "Yes. Families hired Gibran to choreograph both the waltz and the surprise dance, and some also had him make the music mixes."
+    },
+    {
+     "slug": "quince-dance-academy",
+     "name": "Quince Dance Academy",
+     "answer_es": "Sí, hacen el vals y el baile sorpresa. Varias familias cuentan que hicieron los dos en su fiesta.",
+     "answer_en": "Yes, they do both. Families mention having a waltz and a surprise dance at the same quince."
+    },
+    {
+     "slug": "cardenas-choreography",
+     "name": "Cardenas Choreography",
+     "answer_es": "Sí hacen el baile sorpresa. Una familia también menciona los bailes formales, pero no dice si hubo vals.",
+     "answer_en": "Families say Josh choreographed their surprise dances. One parent mentions formal dances too, without specifically naming a waltz."
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Llevan vestuario o accesorios?",
+   "q_en": "Do they bring outfits or accessories?",
+   "vendors_answered": 5,
+   "stance": {
+    "si": 2,
+    "no": 1,
+    "mixto": 0,
+    "dato": 2
+   },
+   "examples": [
+    {
+     "slug": "quince-dance-academy",
+     "name": "Quince Dance Academy",
+     "answer_es": "Una abuela cuenta que Micah puso flores y confeti en el quince de su nieta. Las reseñas no mencionan vestuario.",
+     "answer_en": "One grandmother says Micah added flowers and confetti at her granddaughter’s quince. The reviews don’t mention costumes."
+    },
+    {
+     "slug": "cardenas-choreography",
+     "name": "Cardenas Choreography",
+     "answer_es": "En una quinceañera, Josh compró rosas naturales para el baile. Las reseñas no mencionan que el equipo lleve vestuario.",
+     "answer_en": "One parent says Josh bought real roses for the dance. The reviews don’t say whether the team provides costumes."
+    },
+    {
+     "slug": "15kingz-chambelanes",
+     "name": "15Kingz Chambelanes",
+     "answer_es": "Una mamá cuenta que el grupo debía usar listones en el vals, pero no los llevó. También dice que al coreógrafo se le olvidó la pancita de embarazada para el baile de mamá e hija.",
+     "answer_en": "One mom said the group showed up without the ribbons for the waltz. The choreographer also forgot the fake baby bump for the mother-daughter dance."
+    }
+   ]
+  },
+  {
+   "id": "adaptan",
+   "q_es": "¿Adaptan la coreografía y la música a mis gustos?",
+   "q_en": "Will they adapt the choreography and music to my taste?",
+   "vendors_answered": 4,
+   "stance": {
+    "si": 4,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "houston-chambelanes",
+     "name": "Houston Chambelanes",
+     "answer_es": "Sí, las familias cuentan que Gibran arma los bailes al gusto de la quinceañera y cambia pasos si alguien de la corte se siente incómodo. También ajusta los mixes según lo que le pidas.",
+     "answer_en": "Yes. One family wanted a less traditional dance, and Gibran built a routine around that. Another asked for specific transitions, an intro, and an ending for their mix and got what they asked for."
+    },
+    {
+     "slug": "quince-dance-academy",
+     "name": "Quince Dance Academy",
+     "answer_es": "Sí, hay familias que cuentan que armaron los pasos según los gustos musicales y el nivel del grupo. Una pidió una mezcla de Mickey Mouse y otra dice que incluyeron pasos de K-pop.",
+     "answer_en": "Yes. Reviewers say the team tailored the moves to what the group liked and could do. One family got the Mickey Mouse mix they asked for, and another had K-pop choreography worked into the dance."
+    },
+    {
+     "slug": "cardenas-choreography",
+     "name": "Cardenas Choreography",
+     "answer_es": "Sí, Josh adapta los pasos al estilo de la quinceañera y hace cambios para que el grupo baile a gusto. Las reseñas no dicen si también adapta la música.",
+     "answer_en": "Parents say Josh listened to what their daughters wanted and made the dances fit their style. He also tweaked steps so the dancers felt comfortable, though the reviews don’t say whether he changes the music."
+    }
+   ]
+  },
+  {
+   "id": "sin_experiencia",
+   "q_es": "¿Sirve si mi hija o la corte no tienen experiencia?",
+   "q_en": "Does it work if my daughter or the court has no dance experience?",
+   "vendors_answered": 3,
+   "stance": {
+    "si": 3,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "quince-dance-academy",
+     "name": "Quince Dance Academy",
+     "answer_es": "Sí, les enseñan aunque nunca hayan bailado. Una familia cuenta que ninguno de los muchachos tenía experiencia y que Emmanuel los ayudó a sentirse cómodos bailando frente a la gente.",
+     "answer_en": "Yes. One reviewer says the guys had never danced before, and Emmanuel helped them get comfortable performing in public. Other families also describe good experiences with first-time dancers."
+    },
+    {
+     "slug": "houston-chambelanes",
+     "name": "Houston Chambelanes",
+     "answer_es": "Sí, Gibran ha trabajado con quinceañeras y cortes que apenas van empezando. Una mamá cuenta que les enseñó pasos que los muchachos podían hacer y que de todos modos lucían en la fiesta.",
+     "answer_en": "Yes. Parents say Gibran is patient with beginners and teaches steps the court can handle. One family also got step-by-step videos so the court could practice between lessons."
+    },
+    {
+     "slug": "cardenas-choreography",
+     "name": "Cardenas Choreography",
+     "answer_es": "Sí. Una familia cuenta que Karen y Miguel le enseñaron a toda la corte, que empezó sin experiencia y bailó muy bien en la fiesta. Otra dice que Josh le enseñó a su hijo, que tampoco había bailado antes.",
+     "answer_en": "Yes. One parent says their daughter’s entire court started with zero dance experience and performed beautifully after working with Karen and Miguel. Another says Josh taught their son, who had never danced before."
+    }
+   ]
+  },
+  {
+   "id": "aviso",
+   "q_es": "¿Con cuánto tiempo de aviso pueden trabajar?",
+   "q_en": "How much notice do they need?",
+   "vendors_answered": 3,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 3
+   },
+   "examples": [
+    {
+     "slug": "houston-chambelanes",
+     "name": "Houston Chambelanes",
+     "answer_es": "Dos familias cuentan que Gibran sacó adelante los bailes en 3 semanas, y otra dice que les consiguió chambelanes de última hora. Para la música, una familia recibió sus mixes en menos de 12 horas.",
+     "answer_en": "Families report getting choreography done in three weeks, and one reviewer says the team helped when they needed chambelanes at the last minute. For a rush music order, one customer got the waltz and surprise dance mixes in under 12 hours."
+    },
+    {
+     "slug": "cardenas-choreography",
+     "name": "Cardenas Choreography",
+     "answer_es": "Una familia contrató a Josh con solo 4 semanas de aviso. Otras lo contactaron unos 2 o 3 meses antes, y otra dice que trabajó con poco aviso sin dar una fecha exacta.",
+     "answer_en": "One family booked Josh just 4 weeks before the quince. Other families reached out about 2 or 3 months ahead, and another says he made it work on short notice without saying exactly how much time he had."
+    },
+    {
+     "slug": "quince-dance-academy",
+     "name": "Quince Dance Academy",
+     "answer_es": "Una familia dice que aceptaron con un mes de aviso y alcanzaron a preparar a la quinceañera y a su corte. Otra cuenta que también les ayudaron con poco aviso.",
+     "answer_en": "One family booked them on a month’s notice and says they got the quinceañera and her court ready in time. Another says the team made it work on short notice."
+    }
+   ]
+  },
+  {
+   "id": "padre_hija",
+   "q_es": "¿Hacen baile de padre e hija?",
+   "q_en": "Do they do a father-daughter dance?",
+   "vendors_answered": 3,
+   "stance": {
+    "si": 3,
+    "no": 0,
+    "mixto": 0,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "quince-dance-academy",
+     "name": "Quince Dance Academy",
+     "answer_es": "Sí, hacen coreografía para el baile de papá e hija. Una clienta cuenta que su papá casi nunca baila y que los dos aprendieron los pasos rápido.",
+     "answer_en": "Yes, they choreograph father-daughter dances. One reviewer says her dad doesn’t dance, but the team put together something they could both learn quickly."
+    },
+    {
+     "slug": "cardenas-choreography",
+     "name": "Cardenas Choreography",
+     "answer_es": "Sí. Una familia cuenta que Josh preparó un baile sorpresa de papá e hija para la quinceañera.",
+     "answer_en": "Yes. One parent says Josh choreographed a surprise father-daughter dance for their daughter’s quince."
+    },
+    {
+     "slug": "houston-chambelanes",
+     "name": "Houston Chambelanes",
+     "answer_es": "Sí, un cliente cuenta que Gibran escogió la música y armó la coreografía para su baile de papá e hija.",
+     "answer_en": "Yes. One reviewer had Gibran pick the music and choreograph their father-daughter dance."
+    }
+   ]
+  },
+  {
+   "id": "ensayos",
+   "q_es": "¿Cuántos ensayos hay?",
+   "q_en": "How many rehearsals are there?",
+   "vendors_answered": 2,
+   "stance": {
+    "si": 0,
+    "no": 0,
+    "mixto": 0,
+    "dato": 2
+   },
+   "examples": [
+    {
+     "slug": "cardenas-choreography",
+     "name": "Cardenas Choreography",
+     "answer_es": "Una familia tuvo ensayos sin límite y otra ensayó varias veces por semana. Otra cuenta que Josh estaba dispuesto a agregar un ensayo si hacía falta.",
+     "answer_en": "One family got unlimited rehearsals, while another group practiced several times a week. A third family says Josh was open to extra practice if they needed it."
+    },
+    {
+     "slug": "coreografia-quality-north",
+     "name": "Coreografia Quality North",
+     "answer_es": "Una familia cuenta que solo tuvo un ensayo con la corte completa.",
+     "answer_en": "One family said they got just one practice with the whole court together."
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta y hay plan de pagos?",
+   "q_en": "How much, and is there a payment plan?",
+   "vendors_answered": 2,
+   "stance": {
+    "si": 1,
+    "no": 0,
+    "mixto": 1,
+    "dato": 0
+   },
+   "examples": [
+    {
+     "slug": "houston-chambelanes",
+     "name": "Houston Chambelanes",
+     "answer_es": "Algunas familias dicen que el precio les pareció accesible, sobre todo con los ensayos por Zoom, y otra sintió que cobró demasiado para el servicio que recibió. Las reseñas no dan montos ni hablan de planes de pago.",
+     "answer_en": "Some parents found the virtual lessons affordable, while one reviewer felt the service was overpriced. The reviews don’t list a dollar amount or mention a payment plan."
+    },
+    {
+     "slug": "quince-dance-academy",
+     "name": "Quince Dance Academy",
+     "answer_es": "Una reseña dice que sí les dieron un plan de pagos para terminar de pagar antes de la fiesta. Las reseñas no dan un precio.",
+     "answer_en": "One customer says they could pay in installments and finish paying before the event. The reviews don’t give a dollar amount."
+    }
+   ]
+  }
+ ],
+ "vendors": [
+  {
+   "slug": "quince-dance-academy",
+   "hub": "chambelanes",
+   "name": "Quince Dance Academy",
+   "address": "4800 W 34th St Ste C18A, Houston, TX 77092",
+   "phone": null,
+   "rating": 4.9,
+   "reviews": 176,
+   "n_answers": 9,
+   "highlights_es": [
+    "Una familia cuenta que llegó temprano a la fiesta para preparar todo. Otra dice que faltó al primer ensayo y que llegó más de una hora tarde a una reunión por Zoom.",
+    "Sí, hay familias que cuentan que el equipo fue al quince para bailar con la quinceañera. En otras fiestas, Micah estuvo ahí como maestro de ceremonias o para coordinar la ceremonia."
+   ],
+   "highlights_en": [
+    "One reviewer says he got to the party early to set up. Another says the team missed their first practice and was over an hour late to a Zoom meeting.",
+    "Yes. Families describe the crew performing at the quince, and some had Micah there to emcee or coordinate the ceremony."
+   ]
+  },
+  {
+   "slug": "houston-chambelanes",
+   "hub": "chambelanes",
+   "name": "Houston Chambelanes",
+   "address": null,
+   "phone": "+1832-696-1884",
+   "rating": 5,
+   "reviews": 96,
+   "n_answers": 9,
+   "highlights_es": [
+    "Hay reseñas que dicen que Gibran llegó puntual a los ensayos y que los chambelanes también fueron puntuales. Otra familia contó que varios faltaron a las prácticas y que al ensayo final solo llegaron dos.",
+    "Sí, varias familias cuentan que Gibran o los chambelanes estuvieron el día de la quinceañera, incluso cuando los ensayos fueron por Zoom. Una quinceañera dice que los muchachos llegaron a misa, practicaron con ella ese mismo día y la acompañaron durante toda la fiesta."
+   ],
+   "highlights_en": [
+    "Some families describe Gibran and the dancers as punctual, with one specifically mentioning rehearsals. Another family had dancers miss practices and said only two showed up for the final rehearsal.",
+    "Yes. Families say the team traveled to their quinceañeras after rehearsing online, and one parent says Gibran ran a quick practice with the kids before they performed."
+   ]
+  },
+  {
+   "slug": "cardenas-choreography",
+   "hub": "chambelanes",
+   "name": "Cardenas Choreography",
+   "address": "16927 Carbridge Dr, Houston, TX 77084",
+   "phone": "+1832-334-2451",
+   "rating": 5,
+   "reviews": 56,
+   "n_answers": 9,
+   "highlights_es": [
+    "Sí, varias familias cuentan que Josh siempre llegó a tiempo a los ensayos. Para el día de la fiesta, las reseñas mencionan que estuvo pendiente del horario, pero no dicen a qué hora llegó.",
+    "Una familia tuvo ensayos sin límite y otra ensayó varias veces por semana. Otra cuenta que Josh estaba dispuesto a agregar un ensayo si hacía falta."
+   ],
+   "highlights_en": [
+    "Families say Josh was always on time for rehearsals. They also say he kept things on schedule at the party, though they don’t mention when he arrived.",
+    "One family got unlimited rehearsals, while another group practiced several times a week. A third family says Josh was open to extra practice if they needed it."
+   ]
+  },
+  {
+   "slug": "chambelanes-vaqueros-los-alertos",
+   "hub": "chambelanes",
+   "name": "Chambelanes Vaqueros - Los Alertos",
+   "address": "8501 Long Point Rd, Houston, TX 77055",
+   "phone": "+1832-341-9625",
+   "rating": 5,
+   "reviews": 15,
+   "n_answers": 5,
+   "highlights_es": [
+    "Una mamá cuenta que llegaron a tiempo el día de los XV y otra familia dice que fueron puntuales de principio a fin.",
+    "Sí, varias familias cuentan que los chambelanes estuvieron en la fiesta. Una mamá dice que Erick también se presentó para apoyar a los muchachos, aunque su paquete no incluía que fuera ese día."
+   ],
+   "highlights_en": [
+    "One family says the crew was on time for the quinceañera, and another describes them as punctual throughout the experience.",
+    "Families say the chambelanes came to the quince and performed. One parent says Erick stopped by to help the kids get ready even though day-of attendance wasn’t included in her package."
+   ]
+  },
+  {
+   "slug": "15kingz-chambelanes",
+   "hub": "chambelanes",
+   "name": "15Kingz Chambelanes",
+   "address": "8501 Long Point Rd, Houston, TX 77055",
+   "phone": "+1832-341-9625",
+   "rating": 4,
+   "reviews": 10,
+   "n_answers": 4,
+   "highlights_es": [
+    "Una mamá cuenta que los ensayos y los tiempos iban bien, pero el día de la fiesta el grupo quedó de llegar a las 6:30 p. m. y llegó a las 7:45 p. m.",
+    "Sí, una mamá cuenta que los chambelanes fueron a la quinceañera de su hija y bailaron en la fiesta."
+   ],
+   "highlights_en": [
+    "One mom said rehearsals and timing had been going well. On party day, the group agreed to show up at 6:30 p.m. and got there at 7:45 p.m.",
+    "Yes. One mom said the chambelanes showed up and performed at her daughter's quinceañera."
+   ]
+  },
+  {
+   "slug": "coreografia-quality-north",
+   "hub": "chambelanes",
+   "name": "Coreografia Quality North",
+   "address": "415 W Little York Rd Ste K, Houston, TX 77076",
+   "phone": "+1281-652-5305",
+   "rating": 4.6,
+   "reviews": 12,
+   "n_answers": 3,
+   "highlights_es": [
+    "Una reseña cuenta que llegaron más de 15 minutos tarde el día de la quinceañera.",
+    "Una familia cuenta que solo tuvo un ensayo con la corte completa."
+   ],
+   "highlights_en": [
+    "One customer said the crew showed up more than 15 minutes late on the day of the quince.",
+    "One family said they got just one practice with the whole court together."
+   ]
+  }
+ ]
+}

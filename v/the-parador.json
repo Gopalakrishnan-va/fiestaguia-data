@@ -1,0 +1,223 @@
+{
+ "slug": "the-parador",
+ "hub": "salones-de-fiestas",
+ "name": "The Parador",
+ "category": "Recinto para eventos",
+ "address": "2021 Binz St, Houston, TX 77004",
+ "phone": "+1713-529-3050",
+ "website": "http://www.paradorhouston.com/",
+ "rating": 4.5,
+ "reviews": 110,
+ "lat": 29.7203502,
+ "lng": -95.38000819999999,
+ "place_id": "ChIJlZ3PiZu_QIYR9XyvPIHLLVg",
+ "n_answers": 10,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que hay bastante estacionamiento gratis y otra cuenta que fue fácil llegar. En un evento con valet, un invitado tardó mucho tanto en dejar el carro como en recogerlo.",
+   "answer_en": "One reviewer found plenty of free parking, and another said it was easy to get to. A guest at a valet event reported long waits at both drop-off and pickup.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Beautiful event space with ample free parking and lovely gardens.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-01-13"
+    },
+    {
+     "text": "It took a long time to get cars valet to get in.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2019-10-26"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "En una fiesta se acabaron las toallas de papel a media noche de evento. Otra persona cuenta que le dieron un baño chiquito sin luz para arreglarse para sus fotos de novia.",
+   "answer_en": "One guest said the restroom ran out of paper towels halfway through the party. A bride was given a small bathroom with no lights to get ready for her bridal photos.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "the restroom ran out of paper towels half way through the night",
+     "lang": "en",
+     "rating": 4,
+     "date": "2021-08-01"
+    },
+    {
+     "text": "Shiela placed me in a small bathroom with NO LIGHTS to get ready.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2018-01-15"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una persona cuenta que había un guardia, pero que le rompieron una ventana del carro y le robaron sus cosas mientras el guardia veía YouTube en su celular.",
+   "answer_en": "One reviewer said a security guard was on duty when someone smashed their car window and stole their valuables. The reviewer said the guard was watching YouTube on his phone.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Our car was broken into with a smashed window, everything of value stolen , and the security sitting there with his phone on Youtube.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-11-01"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "A una pareja le ofrecieron un paquete de velitas para el área de afuera.",
+   "answer_en": "One bride said the venue offered an outdoor tea light package.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They also offered us a tea light candle package outside which was lovely.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2018-01-15"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Una pareja cuenta que pudo escoger a sus propios proveedores para la boda con pocas restricciones.",
+   "answer_en": "One couple said they were free to pick their wedding vendors with few restrictions.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "we appreciated the flexibility of being able to choose our vendors with little restrictions.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-12"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una persona cuenta que le cobraron por cada detallito, aunque no dice qué le cobraron ni cuánto.",
+   "answer_en": "One reviewer said they were charged for every little thing and didn’t list the fees or amounts.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "they charged you for every little thing, but great service!",
+     "lang": "en",
+     "rating": 4,
+     "date": "2019-10-24"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Devuelven el depósito?",
+   "q_en": "Do they return the deposit?",
+   "answer_es": "Una pareja pidió que le devolvieran los $7,000 que pagó para apartar su boda de 2020. Según cuenta, la dueña solo ofreció devolver $3,500 si lograba volver a rentar esa fecha.",
+   "answer_en": "A couple who had paid $7,000 to book a 2020 wedding said the owner declined their refund request. She offered to return $3,500 if the venue could rebook their date.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The Parador staff were unwilling to compromise; and never offered a cent as a refund.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-01-21"
+    },
+    {
+     "text": "if they could rebook our date (in the midst of Covid), she would be kind enough to refund us 1/2 of our deposit ($3,500).",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-01-21"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, tiene jardines y espacio al aire libre. Una persona dice que el jardín es amplio y otra pareja tenía pensado hacer ahí su ceremonia al aire libre.",
+   "answer_en": "There’s a garden, and one reviewer described it as spacious. One couple planned an outdoor ceremony and moved it inside when it rained.",
+   "stance": "si",
+   "mentions": 8,
+   "quotes": [
+    {
+     "text": "the garden is beautiful and very spacious.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2019-04-17"
+    },
+    {
+     "text": "We planned to have an outdoor ceremony but unfortunately it rained.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-12-20"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes cuentan que el equipo fue atento y que los coordinadores estuvieron al pendiente de lo que necesitaban. Otras personas dicen que Sheila fue grosera y poco servicial.",
+   "answer_en": "Many reviewers found the staff responsive and helpful, including on the day of their event. A few had a different experience and described Sheila as rude or unhelpful.",
+   "stance": "mixto",
+   "mentions": 26,
+   "quotes": [
+    {
+     "text": "Excelente lugar para realizar el. Evento de tus sueños gran atención",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-03-31"
+    },
+    {
+     "text": "sheila was rude, uninterested, and had poor customer service.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2018-08-03"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una pareja pagó $7,000 en total para apartar su boda de 2020. A algunas personas les pareció buen precio o les ayudaron a ajustarse a su presupuesto, y otras lo encontraron caro.",
+   "answer_en": "One couple reported paying $7,000 to reserve the venue for their 2020 wedding. Some reviewers liked the price or said staff worked with their budget, while others found it expensive.",
+   "stance": "mixto",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "We paid $7,000 in total to reserve the venue.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-01-21"
+    },
+    {
+     "text": "worked with us to find a budget and date that worked for us.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-09"
+    }
+   ]
+  }
+ ]
+}

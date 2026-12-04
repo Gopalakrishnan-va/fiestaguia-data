@@ -1,0 +1,211 @@
+{
+ "slug": "diana-s-reception-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Diana's Reception Hall",
+ "category": "Salón para eventos",
+ "address": "11509 Veterans Memorial Dr, Houston, TX 77067",
+ "phone": "+1713-822-2124",
+ "website": null,
+ "rating": 5,
+ "reviews": 32,
+ "lat": 29.9489289,
+ "lng": -95.46971649999999,
+ "place_id": "ChIJt_CKFa3JQIYRZUnHbBEc9CE",
+ "n_answers": 10,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que el estacionamiento está bien. No dice cuántos carros caben ni si es gratis.",
+   "answer_en": "One reviewer liked the parking, but didn’t say how many spaces there are or whether it’s free.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Muy buen local para eventos,muy bonito,personal atento,parqueo bueno,lo recomiendo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-22"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "En un evento, 150 personas cupieron cómodamente en el salón.",
+   "answer_en": "One reviewer said the hall comfortably held 150 people for their event.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The hall comfortably fit 150 people and everyone loved the way Diana decorated the hall.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-04-11"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Una reseña dice que los baños estaban bonitos y muy limpios. No dice cuántos hay.",
+   "answer_en": "One guest said the restrooms were nice and very clean. They didn’t mention how many there are.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "los baños bonitos y muy limpios..",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-09-08"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "En un cumpleaños hubo comida, meseras, bartender y DJ, y otra reseña menciona meseros y pastel. Las reseñas no detallan qué incluye cada paquete.",
+   "answer_en": "A birthday guest mentioned food, servers, a bartender, and a DJ. Another review mentioned waiters and a cake, but neither spelled out what came with the package.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "la comida muy rica y el servicio de meseras, bartender y Dj excelente",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-20"
+    },
+    {
+     "text": "The waiters and tables were ready; all we had to do was show up. Observations made; cake was not the right flavor",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-02-14"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una reseña cuenta que las mesas ya estaban listas cuando llegaron. No menciona sillas ni mantelería.",
+   "answer_en": "One reviewer said the tables were already set up when they arrived. They didn’t mention chairs or linens.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The waiters and tables were ready; all we had to do was show up.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-02-14"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Diana decoró el salón para un evento, y en una quinceañera la decoración combinó con el vestido. Las reseñas no dicen si viene incluida o si puedes poner la tuya.",
+   "answer_en": "One family said Diana decorated the hall for their event, and another said the décor matched the quinceañera’s dress. The reviews don’t say whether décor comes with the rental or if you can bring your own.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "la decoración estaba muy hermosa y combinada con el vestido de quinceañera",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-11-15"
+    },
+    {
+     "text": "everyone loved the way Diana decorated the hall.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-04-11"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una clienta dice que no hubo cargos ocultos y que los costos extra por detalles especiales se explican desde el principio.",
+   "answer_en": "One reviewer said there were no surprise fees and that any extra charges for special touches were explained up front.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "There are no surprises or hidden fees, and any additional costs for special details are always explained upfront.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-25"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Una reseña dice que hubo DJ en un cumpleaños y que el servicio fue excelente. No dice si el DJ o el equipo de sonido vienen incluidos.",
+   "answer_en": "One reviewer praised the DJ at their birthday party. They didn’t say whether the rental includes a DJ or a sound system.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "el servicio de meseras, bartender y Dj excelente",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-10-20"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Los clientes cuentan que el personal es atento, amable y dispuesto a ayudar. No mencionan cuántas personas atienden cada evento.",
+   "answer_en": "Guests describe the staff as friendly and helpful, and one said they made the event less stressful. The reviews don’t give a staffing count.",
+   "stance": "si",
+   "mentions": 17,
+   "quotes": [
+    {
+     "text": "Buenos ,organizados, amables y dispuestos a ayudarte",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-12-14"
+    },
+    {
+     "text": "The staff was amazing very helpful made my experience way less stressful",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-06-15"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Varios clientes dicen que los precios son accesibles y que hay paquetes que se ajustan a su presupuesto. Ninguno dice cuánto pagó.",
+   "answer_en": "Reviewers say the prices are reasonable and the packages can fit different budgets. Nobody gives a dollar amount.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Tienen buenos paquetes que se adaptan a tu presupuesto.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-09-27"
+    },
+    {
+     "text": "His packages are very affordable and reasonably priced, offering great value for everything included.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-25"
+    }
+   ]
+  }
+ ]
+}

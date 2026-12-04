@@ -1,0 +1,223 @@
+{
+ "slug": "mariachi-los-galleros",
+ "hub": "mariachis",
+ "name": "Mariachi los galleros",
+ "category": "Musician",
+ "address": "4400 Boone Rd, Houston, TX 77072",
+ "phone": "+1832-878-5532",
+ "website": null,
+ "rating": 2.9,
+ "reviews": 28,
+ "lat": 29.706613299999997,
+ "lng": -95.5756351,
+ "place_id": "ChIJbQuOMjvdQIYRW5NaGzfqRBA",
+ "n_answers": 10,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Dos clientes dicen que llegaron a tiempo. Otro cuenta que llegaron tarde aunque confirmó la hora dos veces, y otro dice que llegaron antes de tiempo.",
+   "answer_en": "Two reviewers said the group was on time. One said they showed up late after confirming the time twice, and another said they came early.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Llegaron a la hora que acordamos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-11-28"
+    },
+    {
+     "text": "we confirmed the time twice they said yes, but they still arrived late",
+     "lang": "en",
+     "rating": 2,
+     "date": "2021-11-30"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Un cliente dice que llamó varias veces y nunca le contestaron. Otro sí logró hablar con ellos después de varias llamadas.",
+   "answer_en": "One customer tried calling several times and never got an answer. Another got through after making several calls.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "After multiple attempts to contact them by phone, they never answered or provided any explanation.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-10-25"
+    },
+    {
+     "text": "After multiple calls, they claimed they were waiting for musicians and assured they'd still come.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2023-12-10"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "Hay clientes que dicen que sí llegaron a la hora acordada, pero otros cuentan que no se presentaron, que mandaron a otro mariachi o que llegaron fuera del horario previsto. En dos bodas avisaron que cancelaban: en una con dos semanas de anticipación y en la otra con dos días.",
+   "answer_en": "Some customers said the band showed up on time. Others reported no-shows, a substitute band, arrivals outside the expected time, and two wedding cancellations, one two weeks out and the other two days before the wedding.",
+   "stance": "mixto",
+   "mentions": 12,
+   "quotes": [
+    {
+     "text": "Llegaron a la hora que acordamos y estuvieron bastante bien",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-11-28"
+    },
+    {
+     "text": "They cancelled my daughter’s wedding 2 weeks before.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2018-04-28"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Sí tocaron en una boda y en la fiesta de la mamá de una clienta o un cliente. También los contrataron para otras dos bodas y para un cumpleaños, pero esas bodas se cancelaron por parte del mariachi y al cumpleaños no llegaron.",
+   "answer_en": "Reviewers say the band played at a wedding and at a party for someone’s mom. They were also booked for two other weddings and a birthday, but the band canceled those wedding bookings and missed the birthday.",
+   "stance": "dato",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "gracias por llagar a tiempo a mi boda y gracias por las canciones muy bonitas",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-10-10"
+    },
+    {
+     "text": "They cancelled my daughter’s wedding 2 weeks before.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2018-04-28"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Un cliente dice que no se sabían las canciones que les pidieron, y otro cuenta que se molestaron cuando les hicieron peticiones. En otra reseña, el grupo quiso cobrar $100 por cantar una canción más.",
+   "answer_en": "One reviewer said the musicians didn’t know the songs guests asked for, and another said they got upset when people made requests. A third customer said the band wanted $100 for one more song.",
+   "stance": "no",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "no sabian las canciones que los invitados les pedian que cantaran",
+     "lang": "es",
+     "rating": 1,
+     "date": "2022-06-17"
+    },
+    {
+     "text": "they asked them to sing one more song and they wanted to charge $100.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2021-11-30"
+    }
+   ]
+  },
+  {
+   "id": "duracion",
+   "q_es": "¿Para cuánto tiempo se contratan?",
+   "q_en": "How long can I book them for?",
+   "answer_es": "Una persona dice que los contrataron por dos horas para la boda de su hermana. El grupo canceló dos días antes.",
+   "answer_en": "One reviewer’s sister booked them for two hours at her wedding. The band canceled two days before the wedding.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "con mi hermana solo serian 2 horas",
+     "lang": "es",
+     "rating": 1,
+     "date": "2018-04-24"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Una persona los contrató para una sorpresa y les pidió que llamaran antes de llegar. Llegaron temprano y sin avisar.",
+   "answer_en": "One customer booked them for a surprise and asked for a call before they showed up. The group arrived early without calling.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "se les pidio que llamaran antes de llegar, porque era una sorpresa",
+     "lang": "es",
+     "rating": 1,
+     "date": "2016-07-08"
+    }
+   ]
+  },
+  {
+   "id": "musicos",
+   "q_es": "¿Cuántos músicos vienen?",
+   "q_en": "How many musicians come?",
+   "answer_es": "En un evento llegaron cuatro músicos, según la persona que los contrató.",
+   "answer_en": "One customer said four musicians showed up for their booking.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Only four musicians arrived and one was hiding on the side.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2021-11-30"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Qué traje o vestuario usan?",
+   "q_en": "What do they wear?",
+   "answer_es": "Varios clientes dicen que iban muy bien vestidos. Les gustó el vestuario, aunque no describen cómo era.",
+   "answer_en": "Several reviewers liked how the musicians were dressed. One praised their costumes, and none described the outfits in detail.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "estuvieron bastante bien, vestidos hermoso.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2021-11-28"
+    },
+    {
+     "text": "Very professional, costumes were top notch",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-04-14"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "A una persona le cobraron $350 por siete canciones. Cuando pidieron una más, el grupo quiso cobrar $100 extra.",
+   "answer_en": "One customer paid $350 for seven songs and was quoted another $100 when they asked for one more.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "they wanted to charge $100. For 7 songs they charged $350",
+     "lang": "en",
+     "rating": 2,
+     "date": "2021-11-30"
+    }
+   ]
+  }
+ ]
+}

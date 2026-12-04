@@ -1,0 +1,310 @@
+{
+ "slug": "mariachi-mi-mexico-en-houston",
+ "hub": "mariachis",
+ "name": "Mariachi Mi Mexico en Houston",
+ "category": "Banda de música",
+ "address": "12242 W Village Dr, Houston, TX 77039",
+ "phone": "+1832-324-5559",
+ "website": "http://www.facebook.com/mariachishouston",
+ "rating": 4.4,
+ "reviews": 62,
+ "lat": 29.903219999999997,
+ "lng": -95.306057,
+ "place_id": "ChIJz4_OE9KwQIYRfksrmd4LY-g",
+ "n_answers": 13,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí, varias personas cuentan que llegaron a tiempo. Para un cumpleaños que empezaba a las 8 p. m., llegaron justo a la hora acordada.",
+   "answer_en": "Several customers say they showed up on time, including for a surprise birthday scheduled for 8 p.m.",
+   "stance": "si",
+   "mentions": 9,
+   "quotes": [
+    {
+     "text": "Mariachi Mi Mexico muy profesional, a tiempo.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-01-18"
+    },
+    {
+     "text": "had everything planned to start at 8PM, they were there right on time.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "responden",
+   "q_es": "¿Contestan llamadas y mensajes rápido?",
+   "q_en": "Do they answer calls and texts fast?",
+   "answer_es": "Una persona dice que se comunicaron rápido para apartar la fecha. Otra cuenta que dejaron de contestarle después de un problema con su reservación.",
+   "answer_en": "One customer says they were quick to communicate when setting a date. Another says they stopped responding after a booking issue.",
+   "stance": "mixto",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "no me devolvieron depósito ya no contestaron",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-04-01"
+    },
+    {
+     "text": "they are good at communicating quickly to secure the date you want!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2018-08-02"
+    }
+   ]
+  },
+  {
+   "id": "cumplen",
+   "q_es": "¿Cumplen lo acordado o cancelan?",
+   "q_en": "Do they keep the booking or cancel?",
+   "answer_es": "A una pareja le dieron un contrato por escrito y tocaron justo cuando les tocaba. Otra clienta dice que no siguieron las indicaciones de su boda, y otra persona cuenta que el grupo ya estaba ocupado el día que lo había contratado.",
+   "answer_en": "Two wedding customers say the group came through, including one who got a written contract and says they started right on cue. Another wedding customer says they ignored her instructions, and a separate customer says the group was already booked on the date they’d hired them for.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "no siguieron las instrucciones previamente proporcionadas por mi.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2024-10-15"
+    },
+    {
+     "text": "they arrived on time and began playing right on cue.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-12-23"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Han tocado en cumpleaños, bodas y recepciones, velorios y funerales. También los contrataron para Nochebuena y el Día del Padre.",
+   "answer_en": "People have hired them for birthdays, weddings and receptions, viewings, and funeral services. They’ve also played at family gatherings on Christmas Eve and Father’s Day.",
+   "stance": "dato",
+   "mentions": 17,
+   "quotes": [
+    {
+     "text": "para el día mas especial para mi, mi boda",
+     "lang": "es",
+     "rating": 2,
+     "date": "2024-10-15"
+    },
+    {
+     "text": "during her birthday and at her funeral service on Wednesday",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-02-26"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, han tocado canciones que les piden los invitados. Una persona les mandó su lista por mensaje y tocaron todas, y en un velorio volvieron a tocar una canción a petición de la familia.",
+   "answer_en": "Customers say they take requests. One person texted a list and heard every song on it, and a family at a viewing asked them to play a favorite song again and they did.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "They played all the songs I requested (I texted them a list).",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-12-26"
+    },
+    {
+     "text": "We asked them to play it again and they graciously played them again",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "id": "deposito",
+   "q_es": "¿Piden depósito y lo devuelven si cancelo?",
+   "q_en": "Do they ask for a deposit, and is it refundable?",
+   "answer_es": "Sí han pedido depósito. Una persona lo pagó por PayPal y liquidó en efectivo, y otra dice que no se lo devolvieron cuando el grupo ya estaba ocupado para la fecha contratada.",
+   "answer_en": "Two customers mention paying a deposit. One paid it through PayPal and settled the balance in cash, while the other says they never got their deposit back after finding out the group was booked that day.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Para el día que los contrate ya estaban ocupado y no me devolvieron depósito ya no contestaron",
+     "lang": "es",
+     "rating": 1,
+     "date": "2025-04-01"
+    },
+    {
+     "text": "We paid a deposit via PayPal and the balance with cash.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-12-26"
+    }
+   ]
+  },
+  {
+   "id": "ultimo_minuto",
+   "q_es": "¿Aceptan reservas de último minuto?",
+   "q_en": "Do they take last-minute bookings?",
+   "answer_es": "Sí, dos parejas los contrataron para su boda con poco aviso. Otra persona los contactó apenas una hora antes y llegaron a tiempo para la sorpresa.",
+   "answer_en": "They’ve taken short-notice wedding bookings, including one after another mariachi canceled. One customer reached out just an hour before a surprise, and the group still made it in time.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "I connected them just an hour before and they still arrived in time for the surprise",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-01-17"
+    },
+    {
+     "text": "We booked Mariachi Mi Mexico En Houston for our wedding with very short notice and they came through for us!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-18"
+    }
+   ]
+  },
+  {
+   "id": "viajan",
+   "q_es": "¿Viajan fuera de Houston?",
+   "q_en": "Do they travel outside Houston?",
+   "answer_es": "Sí, tocaron en una boda en la península de Bolívar, a 90 minutos de Houston según la reseña.",
+   "answer_en": "Yes. One couple hired them for a wedding on the Bolivar Peninsula, about 90 minutes outside Houston.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "our wedding venue was 90 minutes outside of Houston in Bolivar Peninsula",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-12-23"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Sí, los han contratado para darle una sorpresa de cumpleaños a una mamá y para sorprender a toda la familia en Nochebuena.",
+   "answer_en": "Yes. One family brought them in to surprise their mom on her birthday, and another booked them as a Christmas Eve surprise.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "se adaptaron a nuestro schedule y nos ayudaron a dar una gran Sorpresa",
+     "lang": "es",
+     "rating": 5,
+     "date": "2019-08-28"
+    },
+    {
+     "text": "We surprised our mother with Mariachi for her birthday",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-12-15"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Qué traje o vestuario usan?",
+   "q_en": "What do they wear?",
+   "answer_es": "Se presentan con traje de mariachi. Dos personas destacaron que el vestuario se veía auténtico.",
+   "answer_en": "They wear traditional mariachi outfits. A couple of customers singled out how authentic the outfits looked.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Además cantan muy bonito y su vestimenta de mariachi auténtico.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2018-04-16"
+    },
+    {
+     "text": "Everyone at the party was amazed not only by their spot on mariachi wardrobe",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-03-06"
+    }
+   ]
+  },
+  {
+   "id": "ingles",
+   "q_es": "¿Pueden cantar en inglés o tocar música que no sea mariachi?",
+   "q_en": "Can they sing in English or play non-mariachi music?",
+   "answer_es": "Sí tocan música de otros géneros. En una boda tocaron una canción de Guns N’ Roses en versión mariachi, y otra persona dice que aceptan cantar canciones de otros estilos.",
+   "answer_en": "They’ll play songs outside the usual mariachi repertoire. One wedding crowd even got to hear their take on a Guns N’ Roses song.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Also this mariachi band played a song by Guns N Roses",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-06-17"
+    },
+    {
+     "text": "They are also willing to sing other songs that are not mariachi in order to satisfy the customer.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2018-04-18"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Llevan sonido y micrófono?",
+   "q_en": "Do they bring a sound system and mic?",
+   "answer_es": "En una reunión de Nochebuena no llevaron micrófono. En una boda, la clienta dice que no se escuchaba la música porque faltó una bocina.",
+   "answer_en": "One Christmas Eve customer says no microphone was provided. A wedding customer says guests couldn’t hear the music because there was no speaker.",
+   "stance": "no",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "No se escuchaba la música por falta de bocina.",
+     "lang": "es",
+     "rating": 2,
+     "date": "2024-10-15"
+    },
+    {
+     "text": "which made her very happy (microphone not provided, bring your own).",
+     "lang": "en",
+     "rating": 5,
+     "date": "2020-12-26"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cobran?",
+   "q_en": "How much do they charge?",
+   "answer_es": "A una pareja le pareció razonable el precio de su boda, y a otra persona se le hizo accesible para una fiesta de 60 años. Ninguna de las dos dio una cantidad.",
+   "answer_en": "One couple thought the wedding price was reasonable, and someone who booked them for a 60th birthday called them affordable. Neither shared a dollar amount.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "The price was very reasonable and they arrived on time!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-18"
+    },
+    {
+     "text": "Their prices were affordable and they are good at communicating quickly to secure the date you want!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2018-08-02"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "slug": "drew-97-31-82",
+ "hub": "salones-de-fiestas",
+ "name": "DREW. 97/31/82",
+ "category": "Recinto para eventos",
+ "address": "Eastex Fwy, Houston, TX 77039",
+ "phone": "+1281-800-1214",
+ "website": "https://www.imagenvenues.com/?utm_source=local&utm_medium=organic&utm_campaign=gmbimv",
+ "rating": 4.4,
+ "reviews": 75,
+ "lat": 29.8971061,
+ "lng": -95.3163197,
+ "place_id": "ChIJ0aIrNsO3QIYR8bdnMylmm0M",
+ "n_answers": 11,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Varias personas dicen que hay bastante estacionamiento. En una ceremonia en Escapade Houston fue gratis, pero en otros eventos cobraron $20 o $21 por carro.",
+   "answer_en": "Guests generally describe the parking lot as roomy. Parking was free for an awards ceremony at Escapade Houston, while two guests at fight events reported paying $20 and $21.",
+   "stance": "mixto",
+   "mentions": 11,
+   "quotes": [
+    {
+     "text": "The Parking lot is HUGE, and complimentary, so this venue works well for our group all around.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-08"
+    },
+    {
+     "text": "We arrived at 12:30pm and paid $21 for parking.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-11-09"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una persona hizo un evento para 800 invitados y otra reunió a 1,300 en Escapade Houston. Alguien que rentó Stampede puso en duda el cupo de 4,000 y recomendó aprovechar el área de afuera para eventos de 3,000 o más.",
+   "answer_en": "One reviewer hosted 800 guests, and another fit 1,300 at Escapade Houston. A Stampede organizer questioned the 4,000-person figure and suggested making good use of the outdoor space for crowds of 3,000 or more.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "The venue is large enough for us to host our guest count of 1300!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-08"
+    },
+    {
+     "text": "I do question the 4,000 person capacity figure, so my only suggestion to anyone doing a 3,000+ person event is to utilize the outside space",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-05-24"
+    }
+   ]
+  },
+  {
+   "id": "aire",
+   "q_es": "¿El aire acondicionado funciona bien?",
+   "q_en": "Does the AC work well?",
+   "answer_es": "Quien organizó un evento para 800 personas en Stampede recomendó el salón por tener aire acondicionado.",
+   "answer_en": "An organizer who brought 800 guests to Stampede liked having an air-conditioned venue.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "For an air-conditioned Texas experience, Stampede is the place to bring your group.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-09-01"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Dos personas encontraron los baños limpios, y una de ellas dijo que había suficientes para su evento de 1,300 personas en Escapade Houston. Otra persona dijo que encontró los baños sucios.",
+   "answer_en": "Two reviewers praised the clean restrooms, including an organizer who said there were plenty for 1,300 guests at Escapade Houston. Another visitor reported dirty restrooms.",
+   "stance": "mixto",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Restrooms are clean & plenty.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-08"
+    },
+    {
+     "text": "less than mediocre management, dirty restrooms, no covered area for Valet parking",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-01-07"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "En algunos eventos hicieron revisiones en la entrada, y en una función de lucha un cliente vio que la policía controló rápido un pleito. Otro cliente expresó preocupación por el vecindario.",
+   "answer_en": "Guests reported security checks at the door, and one fight attendee said police got an altercation under control quickly. Another visitor had concerns about the neighborhood.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Went here for a jujitsu event. When coming in, they wand you.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-08-03"
+    },
+    {
+     "text": "Ghetto neighborhood, less than mediocre management, dirty restrooms, no covered area for Valet parking, TSA style pat-down upon arrival",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-01-07"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "En eventos privados mencionan comida, bebidas, DJ, música, equipo audiovisual y personal de servicio. En uno sirvieron BBQ y atendieron las alergias y las solicitudes de comidas especiales.",
+   "answer_en": "Reviewers describe individual events with catering, drinks, DJs, audiovisual support or on-site staff. One group had catered barbecue and said the team handled allergies and special meal requests well.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "Catered BBQ was top notch, and they handled the special meal needs/allergies very well too.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-09-01"
+    },
+    {
+     "text": "The Staff, food, AV, Music, etc. were perfect.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-11-08"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "En algunos eventos el estacionamiento se cobró aparte. Dos personas reportaron pagos de $20 y $21.",
+   "answer_en": "Parking was a separate expense for some attendees. Two fight-event visitors reported paying $20 and $21 to park.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "Paid $20 for parking. Not sure what the reason was paying to park",
+     "lang": "en",
+     "rating": 3,
+     "date": "2023-08-27"
+    },
+    {
+     "text": "We arrived at 12:30pm and paid $21 for parking.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2025-11-09"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "En varios eventos hubo DJ, y una persona dijo que el sonido del salón se escuchó muy bien cuando llevaron una banda.",
+   "answer_en": "Several groups had a DJ, and one organizer said the house sound worked great for a live band.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "This was our first time having a band in the venue, and it was excellent (the house sounds is great).",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-02"
+    },
+    {
+     "text": "The DJ, line dance instructor or karaoke host were all great and kept the energy UP!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-05-24"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, hay espacio al aire libre. Lo han usado para festivales y actividades de eventos grandes.",
+   "answer_en": "Yes, there’s outdoor event space. Reviewers describe attending outdoor festivals and using the outdoor area for activities at a large private event.",
+   "stance": "si",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "The space itself is so roomy (indoors and outdoors) and parking is plentiful.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-29"
+    },
+    {
+     "text": "Last Sunday was my second time assisting to an outdoor festival at Imagen venues",
+     "lang": "en",
+     "rating": 5,
+     "date": "2021-09-14"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "La mayoría cuenta que el personal es amable, organizado y atento, desde la planeación hasta el día del evento. Algunos visitantes reportaron trato grosero o problemas con el personal de la entrada.",
+   "answer_en": "Most reviewers found the staff responsive and helpful, both during planning and on the day of the event. A few guests reported rude service or trouble with staff at the door.",
+   "stance": "mixto",
+   "mentions": 39,
+   "quotes": [
+    {
+     "text": "The staff at Imagen Venues is so easy to work with, very organized and incredibly helpful.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-10-29"
+    },
+    {
+     "text": "Inside, the staff was very cold and rude.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2024-08-03"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Los precios que mencionan son de bebidas: $9 por una Bud Light y $1,000 por una botella de Don Julio 1942.",
+   "answer_en": "The reviews give two drink prices. One guest reported $9 for a Bud Light, and another quoted $1,000 for a bottle of Don Julio 1942.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Bud light is $9 and half of the pour is foam.",
+     "lang": "en",
+     "rating": 3,
+     "date": "2023-08-20"
+    },
+    {
+     "text": "they are charging $1000.00 a bottle for Don Julio 1942.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2022-01-07"
+    }
+   ]
+  }
+ ]
+}

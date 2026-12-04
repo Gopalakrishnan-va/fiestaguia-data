@@ -1,0 +1,281 @@
+{
+ "slug": "the-juliana",
+ "hub": "salones-de-fiestas",
+ "name": "The Juliana",
+ "category": "Recinto para eventos",
+ "address": "1001 W 18th St, Houston, TX 77008",
+ "phone": null,
+ "website": "http://thejulianahouston.com/",
+ "rating": 4.5,
+ "reviews": 55,
+ "lat": 29.8022441,
+ "lng": -95.4171829,
+ "place_id": "ChIJweRK69PHQIYRRqZ9FOr-UKQ",
+ "n_answers": 12,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que batallaron con el estacionamiento para invitados y para las entregas de proveedores. Otra cuenta que el valet era obligatorio para su boda y les costó $880.",
+   "answer_en": "One reviewer said parking was a downside for both guests and vendor drop-offs. A couple said they had to use valet for their wedding and paid $880 for it.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "the parking for vendor drop offs and parking for any guests attending an event",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-02-27"
+    },
+    {
+     "text": "valet which we knew about but thought they were included bc they are REQUIRED ($880)",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-12-07"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una persona celebró su cumpleaños ahí con 200 invitados. Un proveedor recomienda el lugar para eventos de 100 personas o menos.",
+   "answer_en": "One reviewer hosted 200 guests for a birthday party. A vendor recommended the space for weddings and other events of 100 people or fewer.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "All 200 of our guests were wowed as they walked in.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-03"
+    },
+    {
+     "text": "for a wedding or event of 100 people or less",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-04-02"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "En una boda, un inodoro se tapó y nadie del salón fue a arreglarlo. Había otro baño adentro, pero unas mesas bloqueaban la entrada y se juntó la gente en el que quedaba.",
+   "answer_en": "A wedding guest said a toilet clogged early and the venue didn’t send anyone to fix it. Tables blocked access to another restroom, so the remaining one got crowded.",
+   "stance": "no",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "One of the main toilets was clogged early on, and despite the venue being notified, no one came to fix it.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2026-04-21"
+    },
+    {
+     "text": "This caused unnecessary inconvenience and crowding in the remaining restroom.",
+     "lang": "en",
+     "rating": 2,
+     "date": "2026-04-21"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una pareja cuenta que tuvo que pagar $300 por personal de seguridad adicional porque su boda iba a durar más de lo previsto.",
+   "answer_en": "One couple said they were charged $300 for extra security officers because their wedding was scheduled to run longer than expected.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "more security officers ($300) bc our event time was longer than expected",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-12-07"
+    }
+   ]
+  },
+  {
+   "id": "mesas",
+   "q_es": "¿Incluye mesas, sillas y mantelería?",
+   "q_en": "Are tables, chairs and linens included?",
+   "answer_es": "Una persona que hizo un baby shower dice que el salón ofrece asientos como opción. Otra cuenta que rentó por su cuenta más de 50 sillas para su boda.",
+   "answer_en": "A baby shower host said seating was available as an option. One wedding host rented more than 50 chairs separately.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "the fact that seating is an option reduces one less vendor while planning an event.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-09-09"
+    },
+    {
+     "text": "if we could leave the chairs I personally rented at the venue",
+     "lang": "en",
+     "rating": 3,
+     "date": "2025-07-27"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Sí, puedes decorar el espacio a tu gusto. Un fotógrafo comenta que hasta la camioneta antigua del lugar se puede adornar para que combine con el estilo de la boda.",
+   "answer_en": "Reviewers say you can make the space your own. A photographer pointed out that couples can even decorate the vintage truck to fit their wedding style.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "Beautiful canvas to do literally anything you can imagine as far a setup and decor.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-03"
+    },
+    {
+     "text": "There’s also a retro-style truck that always sits in this space, which can be decorated to fit the couple’s aesthetic.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-27"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, una persona que hizo un baby shower dice que la cocina está muy bien para el servicio de comida.",
+   "answer_en": "Yes. A baby shower host said the kitchen setup worked great for catering.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The kitchen amenities are amazing for food catering",
+     "lang": "en",
+     "rating": 5,
+     "date": "2022-09-09"
+    }
+   ]
+  },
+  {
+   "id": "comida_fuera",
+   "q_es": "¿Puedo traer mi propia comida, bebida o proveedores?",
+   "q_en": "Can I bring my own food, drinks or vendors?",
+   "answer_es": "Sí, hay eventos donde han llevado proveedores de fuera, incluso food trucks. Una reseña cuenta que el salón dejó de aprobar al proveedor de bar que la pareja ya había contratado y tuvieron que buscar otro.",
+   "answer_en": "Outside vendors have worked events here, and one couple brought in food trucks. A wedding guest said the venue stopped approving the couple’s original bar vendor, so they had to find a replacement.",
+   "stance": "si",
+   "mentions": 10,
+   "quotes": [
+    {
+     "text": "one brought in food trucks to give guests a variety of dining options in a relaxed, festival-style setup.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-27"
+    },
+    {
+     "text": "They had originally booked a bar vendor in advance, but the venue apparently stopped approving that vendor",
+     "lang": "en",
+     "rating": 2,
+     "date": "2026-04-21"
+    }
+   ]
+  },
+  {
+   "id": "cargos_extra",
+   "q_es": "¿Hay cargos extra o tarifas ocultas?",
+   "q_en": "Are there extra or hidden fees?",
+   "answer_es": "Una pareja cuenta que, a 30 días de su boda, les avisaron de $1,880 en gastos adicionales. Eran $300 por más personal de seguridad, $880 por valet obligatorio y $700 por seis horas más de coordinación.",
+   "answer_en": "One couple said they learned about $1,880 in additional costs a month before their wedding. That covered $300 for extra security, $880 for required valet, and $700 for six more hours with their coordinator.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "So 30 days before our big day we had to come up with $1,880.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-12-07"
+    },
+    {
+     "text": "& an additional 6 hours for my day of coordinator ($700) bc she’s REQUIRED to be there the entire day from start to finish.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-12-07"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, tiene espacios al aire libre, entre ellos un área techada tipo invernadero para ceremonias, una terraza techada y un jardín donde han servido cenas.",
+   "answer_en": "Yes. Reviewers describe a covered, open-air ceremony space, a covered reception terrace, and a yard where guests have had dinner.",
+   "stance": "si",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "I’ve captured ceremonies in the open-air “greenhouse” space — it’s technically outdoors but covered",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-27"
+    },
+    {
+     "text": "the yard space was perfect for all the guests for dinner.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2023-05-19"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Muchos clientes y proveedores dicen que el equipo fue atento, contestó rápido y ayudó a resolver imprevistos. También hay reseñas que reportan malos tratos o falta de respuesta cuando surgieron problemas.",
+   "answer_en": "Many hosts and vendors said the team was friendly, responsive, and quick to help when plans changed. Others reported rude treatment or said they couldn’t get help with a problem during the event.",
+   "stance": "mixto",
+   "mentions": 27,
+   "quotes": [
+    {
+     "text": "Any questions I had were answered in a timely manner.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-04-02"
+    },
+    {
+     "text": "absolutely worst staff, very rude, some dish boy tried to fight some of the wedding guest",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-01-16"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una pareja dice que ya llevaba más de $4,000 pagados cuando pensó en cancelar su boda. Más adelante, reportó otros $1,880 en gastos de seguridad, valet y coordinación.",
+   "answer_en": "One couple said they’d already put more than $4,000 toward their wedding when they considered canceling. They later reported another $1,880 in security, valet, and coordinator costs.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "we’ve already invested $4,000+ into it",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-12-07"
+    },
+    {
+     "text": "So 30 days before our big day we had to come up with $1,880.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-12-07"
+    }
+   ]
+  }
+ ]
+}

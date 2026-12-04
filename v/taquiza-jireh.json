@@ -1,0 +1,120 @@
+{
+ "slug": "taquiza-jireh",
+ "hub": "taquizas",
+ "name": "Taquiza Jireh",
+ "category": "Restaurante mexicano",
+ "address": "5706 Root Rd, Spring, TX 77389",
+ "phone": "+1337-549-9540",
+ "website": null,
+ "rating": 4.8,
+ "reviews": 26,
+ "lat": 30.0973674,
+ "lng": -95.5070829,
+ "place_id": "ChIJwUEIOAAzR4YRBNnPqkBgki4",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "taquiza",
+   "q_es": "¿Hacen taquizas para fiestas o eventos?",
+   "q_en": "Do they cater taquizas for parties?",
+   "answer_es": "Sí, un cliente cuenta que Taquiza Jireh fue a su evento y que todos quedaron contentos con la comida.",
+   "answer_en": "Yes. One reviewer says Taquiza Jireh came to their event, and everyone was happy with the food.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Muchísimas gracias por venir a nuestro evento.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "id": "carnes",
+   "q_es": "¿Qué carnes ofrecen?",
+   "q_en": "What meats do they offer?",
+   "answer_es": "Los clientes mencionan fajita de res, pollo, al pastor y birria.",
+   "answer_en": "Reviewers mention beef fajita, chicken, and al pastor tacos, plus birria in tacos and pupusas.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "Las pupusas de birria muy de lisiosas",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-05-13"
+    },
+    {
+     "text": "Fajita Taxos (excellent beef and veggies over corn tortillas), Taco Pollo (equally flavorful, although the Chicken was a bit dry), Tacos Al Pastor",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-16"
+    }
+   ]
+  },
+  {
+   "id": "tortillas",
+   "q_es": "¿Las tortillas son caseras? ¿Maíz o harina?",
+   "q_en": "Are the tortillas homemade? Corn or flour?",
+   "answer_es": "Un cliente dice que los tacos de fajita de res llevan tortillas de maíz.",
+   "answer_en": "One customer had the beef fajita tacos on corn tortillas.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Fajita Taxos (excellent beef and veggies over corn tortillas)",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-16"
+    }
+   ]
+  },
+  {
+   "id": "porciones",
+   "q_es": "¿Las porciones alcanzan para todos?",
+   "q_en": "Is there enough food for everyone?",
+   "answer_es": "Dos clientes dicen que sirven buenas porciones. Uno destaca que las pupusas estaban bien grandes.",
+   "answer_en": "Two reviewers say the servings were generous, and one singles out the pupusas for how big they were.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Quesabirria Tacos (again a flavorful set, good portions)",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-16"
+    },
+    {
+     "text": "We tried the pupusas and they were so big!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-20"
+    }
+   ]
+  },
+  {
+   "id": "limpio",
+   "q_es": "¿El lugar es limpio e higiénico?",
+   "q_en": "Is the place clean?",
+   "answer_es": "Sí, cuatro clientes comentan que el lugar está limpio.",
+   "answer_en": "Yes. Four reviewers describe the place as clean.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Me parece un lugar muy limpio",
+     "lang": "es",
+     "rating": 4,
+     "date": "2026-07-31"
+    },
+    {
+     "text": "the place is really clean.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-03"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "slug": "houston-chambelanes",
+ "hub": "chambelanes",
+ "name": "Houston Chambelanes",
+ "category": "Compañía de danza",
+ "address": null,
+ "phone": "+1832-696-1884",
+ "website": "http://www.houstonchambelanes.com/",
+ "rating": 5,
+ "reviews": 96,
+ "lat": 31.1689103,
+ "lng": -100.0768425,
+ "place_id": "ChIJI3TWvmnXV44R0fPag9lirIc",
+ "n_answers": 9,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan a tiempo a los ensayos y al evento?",
+   "q_en": "Are they on time for rehearsals and the event?",
+   "answer_es": "Hay reseñas que dicen que Gibran llegó puntual a los ensayos y que los chambelanes también fueron puntuales. Otra familia contó que varios faltaron a las prácticas y que al ensayo final solo llegaron dos.",
+   "answer_en": "Some families describe Gibran and the dancers as punctual, with one specifically mentioning rehearsals. Another family had dancers miss practices and said only two showed up for the final rehearsal.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Fue puntual al los ensallos, profesional",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-23"
+    },
+    {
+     "text": "The chambelanes were punctual, respectful, and knew how to hype up the crowd.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-09"
+    }
+   ]
+  },
+  {
+   "id": "dia_evento",
+   "q_es": "¿Van el día de la fiesta?",
+   "q_en": "Do they show up on the party day?",
+   "answer_es": "Sí, varias familias cuentan que Gibran o los chambelanes estuvieron el día de la quinceañera, incluso cuando los ensayos fueron por Zoom. Una quinceañera dice que los muchachos llegaron a misa, practicaron con ella ese mismo día y la acompañaron durante toda la fiesta.",
+   "answer_en": "Yes. Families say the team traveled to their quinceañeras after rehearsing online, and one parent says Gibran ran a quick practice with the kids before they performed.",
+   "stance": "si",
+   "mentions": 19,
+   "quotes": [
+    {
+     "text": "El día del evento viajaron hasta donde estábamos y todo salió perfecto.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-03-24"
+    },
+    {
+     "text": "On our big day Gibran made sure to give the kids a quick practice before show time",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-12-10"
+    }
+   ]
+  },
+  {
+   "id": "vals_sorpresa",
+   "q_es": "¿Hacen el vals y el baile sorpresa?",
+   "q_en": "Do they do the waltz and the surprise dance?",
+   "answer_es": "Sí, varias familias cuentan que Gibran les armó el vals y el baile sorpresa. Una familia dice que también les preparó la música para los dos bailes.",
+   "answer_en": "Yes. Families hired Gibran to choreograph both the waltz and the surprise dance, and some also had him make the music mixes.",
+   "stance": "si",
+   "mentions": 16,
+   "quotes": [
+    {
+     "text": "los muchachos junto a mi niña se lucieron en el baile sorpresa y el vals!",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-01-25"
+    },
+    {
+     "text": "Gibran choreographed a stunning waltz and a high-energy baile sorpresa that had our guests cheering and recording every moment.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-09"
+    }
+   ]
+  },
+  {
+   "id": "adaptan",
+   "q_es": "¿Adaptan la coreografía y la música a mis gustos?",
+   "q_en": "Will they adapt the choreography and music to my taste?",
+   "answer_es": "Sí, las familias cuentan que Gibran arma los bailes al gusto de la quinceañera y cambia pasos si alguien de la corte se siente incómodo. También ajusta los mixes según lo que le pidas.",
+   "answer_en": "Yes. One family wanted a less traditional dance, and Gibran built a routine around that. Another asked for specific transitions, an intro, and an ending for their mix and got what they asked for.",
+   "stance": "si",
+   "mentions": 25,
+   "quotes": [
+    {
+     "text": "supo ver la vison de lo que mijia queria obtener para sus bailes",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-23"
+    },
+    {
+     "text": "I told Gibran exactly what i wanted the mix to be like from the transitions to the introduction and finale!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-20"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta y hay plan de pagos?",
+   "q_en": "How much, and is there a payment plan?",
+   "answer_es": "Algunas familias dicen que el precio les pareció accesible, sobre todo con los ensayos por Zoom, y otra sintió que cobró demasiado para el servicio que recibió. Las reseñas no dan montos ni hablan de planes de pago.",
+   "answer_en": "Some parents found the virtual lessons affordable, while one reviewer felt the service was overpriced. The reviews don’t list a dollar amount or mention a payment plan.",
+   "stance": "mixto",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "El precio es excesivo para el servicio que ofrecen.",
+     "lang": "es",
+     "rating": 1,
+     "date": "2024-09-14"
+    },
+    {
+     "text": "Gibran, being in TX, was a very affordable option by providing the service via Zoom.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-04-25"
+    }
+   ]
+  },
+  {
+   "id": "sin_experiencia",
+   "q_es": "¿Sirve si mi hija o la corte no tienen experiencia?",
+   "q_en": "Does it work if my daughter or the court has no dance experience?",
+   "answer_es": "Sí, Gibran ha trabajado con quinceañeras y cortes que apenas van empezando. Una mamá cuenta que les enseñó pasos que los muchachos podían hacer y que de todos modos lucían en la fiesta.",
+   "answer_en": "Yes. Parents say Gibran is patient with beginners and teaches steps the court can handle. One family also got step-by-step videos so the court could practice between lessons.",
+   "stance": "si",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "Our girl are not experienced at dancing but Gilbran and the chambelanes did amazing at putting together a great presentation.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-09-08"
+    },
+    {
+     "text": "teach the kids dance coordinations that wouldn't be extremely hard for them but also be able to put on a good show",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-12-10"
+    }
+   ]
+  },
+  {
+   "id": "aviso",
+   "q_es": "¿Con cuánto tiempo de aviso pueden trabajar?",
+   "q_en": "How much notice do they need?",
+   "answer_es": "Dos familias cuentan que Gibran sacó adelante los bailes en 3 semanas, y otra dice que les consiguió chambelanes de última hora. Para la música, una familia recibió sus mixes en menos de 12 horas.",
+   "answer_en": "Families report getting choreography done in three weeks, and one reviewer says the team helped when they needed chambelanes at the last minute. For a rush music order, one customer got the waltz and surprise dance mixes in under 12 hours.",
+   "stance": "dato",
+   "mentions": 8,
+   "quotes": [
+    {
+     "text": "en la última hora antes de mi evento estuve buscando servicio de chambelanes y Gibran me saco de apuros",
+     "lang": "es",
+     "rating": 5,
+     "date": "2023-12-05"
+    },
+    {
+     "text": "We hired them with 3 weeks left for our event",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-03-09"
+    }
+   ]
+  },
+  {
+   "id": "padre_hija",
+   "q_es": "¿Hacen baile de padre e hija?",
+   "q_en": "Do they do a father-daughter dance?",
+   "answer_es": "Sí, un cliente cuenta que Gibran escogió la música y armó la coreografía para su baile de papá e hija.",
+   "answer_en": "Yes. One reviewer had Gibran pick the music and choreograph their father-daughter dance.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "His attention to detail, music selection, and choreography for our father-daughter dance were impeccable.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2024-02-14"
+    }
+   ]
+  },
+  {
+   "id": "vestuario",
+   "q_es": "¿Llevan vestuario o accesorios?",
+   "q_en": "Do they bring outfits or accessories?",
+   "answer_es": "Una familia cuenta que los chambelanes llegaron con camisas o sacos distintos y con moños del color del vestido de la quinceañera, aunque había pedido otro color.",
+   "answer_en": "One reviewer says the dancers showed up in mismatched shirts or jackets and wore bow ties that matched the quinceañera’s dress, despite being asked to wear a different color.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "todos con camisa o saco diferente incluso uno de ellos tenía camisa vaquera con traje",
+     "lang": "es",
+     "rating": 1,
+     "date": "2024-09-14"
+    },
+    {
+     "text": "aparecieron con moño del color del vestido",
+     "lang": "es",
+     "rating": 1,
+     "date": "2024-09-14"
+    }
+   ]
+  }
+ ]
+}

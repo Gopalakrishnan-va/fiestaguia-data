@@ -1,0 +1,149 @@
+{
+ "slug": "tulip-event-venue",
+ "hub": "salones-de-fiestas",
+ "name": "Tulip Event Venue",
+ "category": "Recinto para eventos",
+ "address": "7601 W Sam Houston Pkwy S Ste 700, Houston, TX 77072",
+ "phone": "+1281-846-8744",
+ "website": "https://www.instagram.com/tulipeventvenue/",
+ "rating": 4.8,
+ "reviews": 26,
+ "lat": 29.6944409,
+ "lng": -95.5558643,
+ "place_id": "ChIJ8e0km3LDQIYRNRyt5BnHlfA",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Varias personas dicen que hay bastante estacionamiento. Las reseñas no dicen si es gratis.",
+   "answer_en": "Guests say there’s plenty of room to park. The reviews don’t say whether parking is free.",
+   "stance": "si",
+   "mentions": 5,
+   "quotes": [
+    {
+     "text": "There is plenty of parking and it’s pretty easy to find.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-24"
+    },
+    {
+     "text": "The location has plenty of parking and the interior is very bright and vibrant!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-11"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una familia hizo un baby shower con 150 invitados y dice que estuvieron a gusto, sin sentirse apretados. Otra reseña recomienda el salón para hasta 120 personas, y a un grupo de 100 le quedó perfecto.",
+   "answer_en": "One group hosted a baby shower for 150 and said it didn’t feel crowded. Another reviewer recommends the space for up to 120, and a birthday party with 100 guests found it just right.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "We had our babyshower here with 150 guests and we didnt feel crowded at all.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-08-11"
+    },
+    {
+     "text": "Perfect for events with gathering upto 120 guests!!!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "Dos reseñas dicen que los baños estaban limpios, y una comenta que estaban bien cuidados. No dicen si hay suficientes baños para un evento grande.",
+   "answer_en": "Two reviewers said the restrooms were clean, and one also called them well maintained. Neither said how many restrooms there are or whether they were enough for their group.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "The parking was big, restrooms were clean and we had plenty of space for everyone on the main floor!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-11-11"
+    },
+    {
+     "text": "The bathrooms were also very clean and well maintained",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-11"
+    }
+   ]
+  },
+  {
+   "id": "cocina",
+   "q_es": "¿Tiene cocina?",
+   "q_en": "Is there a kitchen?",
+   "answer_es": "Sí, hay un área de cocina. Una persona dice que estaba amplia y limpia, y que les facilitó preparar todo y servir la comida.",
+   "answer_en": "Yes, there’s a kitchen area. One guest said it was clean, roomy, and handy for setting up and serving food.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "The kitchen area was spacious and clean, which made setup and serving food so convenient.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-11"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varios clientes dicen que Vira y la gente del salón fueron atentos y fáciles de contactar. Una persona cuenta que Vira le habló de forma grosera y cortante, y las reseñas no dicen si hay suficiente personal para atender un evento.",
+   "answer_en": "Several guests found the owners helpful and easy to reach, though one prospective customer described Vira’s communication as rude and dismissive. The reviews don’t say how many staff are available during events.",
+   "stance": "mixto",
+   "mentions": 13,
+   "quotes": [
+    {
+     "text": "Vira was especially helpful, kind, and attentive throughout the whole process.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-25"
+    },
+    {
+     "text": "On top of that, the communication I received from Vira was rude and dismissive.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-12"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Una persona cuenta que a su empleado le cotizaron $1,000 para un domingo y que a ella le dieron otro precio para el mismo salón, la misma fecha y el mismo número de invitados. Varias reseñas más dicen que la renta les pareció accesible.",
+   "answer_en": "One reviewer says their employee was quoted $1,000 for a Sunday and that they got a different quote for the same space, date, and head count. Several other reviewers found the venue affordable.",
+   "stance": "dato",
+   "mentions": 6,
+   "quotes": [
+    {
+     "text": "my employee was told $1000 for Sundays.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2026-09-12"
+    },
+    {
+     "text": "The pricing was very reasonable and affordable compared to many other venues we looked at.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-11"
+    }
+   ]
+  }
+ ]
+}

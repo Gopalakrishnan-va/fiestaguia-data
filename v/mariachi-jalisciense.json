@@ -1,0 +1,120 @@
+{
+ "slug": "mariachi-jalisciense",
+ "hub": "mariachis",
+ "name": "Mariachi Jalisciense",
+ "category": "Musician",
+ "address": "7444 Harrisburg Blvd Suite 101, Houston, TX 77011",
+ "phone": "+1281-272-1546",
+ "website": "http://www.mariachicalmecac.com/",
+ "rating": 5,
+ "reviews": 308,
+ "lat": 29.7322678,
+ "lng": -95.2924633,
+ "place_id": "ChIJAauC-TS8QIYRRF6FiBf2Qv4",
+ "n_answers": 5,
+ "answers": [
+  {
+   "id": "puntual",
+   "q_es": "¿Llegan puntuales?",
+   "q_en": "Do they show up on time?",
+   "answer_es": "Sí, dos clientes comentan que el mariachi llegó a tiempo.",
+   "answer_en": "Yes, two reviewers say the group showed up on time.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Toca muy bonito el mariachi y muy puntuales.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-06-08"
+    },
+    {
+     "text": "Amazing, on time, great singing",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-22"
+    }
+   ]
+  },
+  {
+   "id": "eventos",
+   "q_es": "¿En qué eventos tocan (cumpleaños, bodas, quinceañeras, funerales, iglesia, empresas)?",
+   "q_en": "What events do they play (birthdays, weddings, quinceañeras, funerals, church, corporate)?",
+   "answer_es": "Han tocado en cumpleaños, quinceañeras y fiestas sorpresa. Una familia los contrató para festejar juntos el cumpleaños de sus papás y el Día del Padre.",
+   "answer_en": "Reviewers booked them for birthday parties, quinceañeras, and a surprise party. One family had them play at a joint birthday and Father’s Day celebration.",
+   "stance": "dato",
+   "mentions": 8,
+   "quotes": [
+    {
+     "text": "Gracias por cantarle hoy en su cumpleaños",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-18"
+    },
+    {
+     "text": "Perfect entertainment for the quince",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-11"
+    }
+   ]
+  },
+  {
+   "id": "canciones",
+   "q_es": "¿Tocan las canciones que les pido?",
+   "q_en": "Will they play the songs I request?",
+   "answer_es": "Sí, dos clientes dicen que el mariachi se sabía todas las canciones que le pidieron.",
+   "answer_en": "Yes, two reviewers said the band knew every song they asked for.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "Very professional and knew all songs requested!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-13"
+    },
+    {
+     "text": "Great Mariachi they new all the songs we asked for!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-06-13"
+    }
+   ]
+  },
+  {
+   "id": "viajan",
+   "q_es": "¿Viajan fuera de Houston?",
+   "q_en": "Do they travel outside Houston?",
+   "answer_es": "Sí, un cliente cuenta que fueron de Houston a Livingston para tocar en el cumpleaños de su suegra.",
+   "answer_en": "Yes, one reviewer had them come out from Houston to Livingston for a birthday party.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "They traveled from Houston to Livingston for my Mother-in-law's birthday party",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-07-18"
+    }
+   ]
+  },
+  {
+   "id": "serenata",
+   "q_es": "¿Hacen serenatas sorpresa?",
+   "q_en": "Do they do surprise serenades?",
+   "answer_es": "Sí, un cliente cuenta que le cantaron de sorpresa a su suegra por su cumpleaños.",
+   "answer_en": "Yes, one reviewer says the group surprised their mother-in-law by singing to her on her birthday.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "Bonita sorpresa a mi suegra , Gracias por cantarle hoy en su cumpleaños",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-09-18"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "slug": "le-grand-lieu-event-hall",
+ "hub": "salones-de-fiestas",
+ "name": "Le Grand Lieu Event Hall",
+ "category": "Recinto para eventos",
+ "address": "408 Engel St, Houston, TX 77011",
+ "phone": "+1832-881-0534",
+ "website": "http://legrandlieueventhall.com/",
+ "rating": 4.8,
+ "reviews": 42,
+ "lat": 29.749003199999997,
+ "lng": -95.3199965,
+ "place_id": "ChIJP6OlIXC_QIYRhIqosPOKMtg",
+ "n_answers": 6,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Hay opiniones encontradas: una persona dijo que había suficiente estacionamiento y otra dijo que no había. Dos reseñas mencionan servicio de valet, y en una de esas fiestas fue gratis.",
+   "answer_en": "One reviewer found enough parking, while another said there was none. Two guests mentioned valet service, and one said it was free at the birthday party they attended.",
+   "stance": "mixto",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "The cons-there is NO parking",
+     "lang": "en",
+     "rating": 4,
+     "date": "2025-09-26"
+    },
+    {
+     "text": "it's based decor and complimentary valet!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-01-24"
+    }
+   ]
+  },
+  {
+   "id": "capacidad",
+   "q_es": "¿Cuántos invitados caben?",
+   "q_en": "How many guests fit?",
+   "answer_es": "Una persona contó que sus 200 invitados se movían a gusto entre el salón y el patio. En otro evento había unos cientos de invitados y el lugar no se sentía lleno.",
+   "answer_en": "One host had 200 guests with room to move around indoors and out. Another reviewer said the venue never felt crowded at an event with a few hundred people.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "It is so spacious and my 200 guests could easily move around both inside and outside.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-04-12"
+    },
+    {
+     "text": "With a few hundred guests, it never seemed crowded.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-12"
+    }
+   ]
+  },
+  {
+   "id": "banos",
+   "q_es": "¿Los baños están limpios y son suficientes?",
+   "q_en": "Are the restrooms clean and enough?",
+   "answer_es": "A una persona le sorprendió que hubiera un solo inodoro.",
+   "answer_en": "One reviewer was surprised to find only one toilet.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "I was surprised that it had just one toilet.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-04-03"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "La dueña ofrece la opción de hacer la decoración con su equipo. Varias personas cuentan que la adaptaron a lo que tenían en mente para su fiesta.",
+   "answer_en": "You can opt to have the venue handle decorating. Several hosts said the team brought their ideas to life.",
+   "stance": "dato",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "The owner of the venue who also gives you the option of doing decor with them was freaking phenomenal!",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-05-04"
+    },
+    {
+     "text": "Decor is customized to your vision and will not disappoint.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-05-18"
+    }
+   ]
+  },
+  {
+   "id": "exterior",
+   "q_es": "¿Tiene patio o área al aire libre?",
+   "q_en": "Is there a patio or outdoor area?",
+   "answer_es": "Sí, tiene un patio privado y amplio. En una fiesta lo usaron para los cocteles y el entretenimiento.",
+   "answer_en": "Yes, there’s a large private courtyard. One group used the outdoor space for cocktails and entertainment.",
+   "stance": "si",
+   "mentions": 7,
+   "quotes": [
+    {
+     "text": "Indoors is spacious, with floor to ceiling windows looking onto the private courtyard.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-07-12"
+    },
+    {
+     "text": "We took advantage of the huge outdoor space and created a stunning cocktail/ entertainment experience.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-10-02"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Varias personas dicen que el equipo estuvo al pendiente y les ayudó con lo que necesitaban. Una persona contó que la representante llegó tarde a la primera cita para conocer el salón y no se presentó a la segunda.",
+   "answer_en": "Several guests and hosts praised how attentive and helpful the team was. One prospective customer reported that the representative arrived late for the first tour and missed the rescheduled visit.",
+   "stance": "mixto",
+   "mentions": 17,
+   "quotes": [
+    {
+     "text": "The staff was very attentive and met all of our needs.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2026-04-20"
+    },
+    {
+     "text": "When we confirmed a rescheduled time multiple times, she failed to appear altogether.",
+     "lang": "en",
+     "rating": 1,
+     "date": "2025-09-17"
+    }
+   ]
+  }
+ ]
+}

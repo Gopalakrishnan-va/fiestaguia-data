@@ -1,0 +1,189 @@
+{
+ "slug": "david-alexander-events",
+ "hub": "salones-de-fiestas",
+ "name": "DAVID ALEXANDER EVENTS",
+ "category": "Recinto para eventos",
+ "address": "4343 Telephone Rd, Houston, TX 77087",
+ "phone": "+1713-320-0535",
+ "website": "https://davidalexanderevents.com/",
+ "rating": 5,
+ "reviews": 83,
+ "lat": 29.7017633,
+ "lng": -95.3030284,
+ "place_id": "ChIJHRE0quW9QIYRfP7PNn_9Dss",
+ "n_answers": 8,
+ "answers": [
+  {
+   "id": "estacionamiento",
+   "q_es": "¿Hay estacionamiento suficiente? ¿Es gratis?",
+   "q_en": "Is there enough parking? Is it free?",
+   "answer_es": "Una reseña dice que hay amplio estacionamiento y otra menciona servicio de valet. No dicen si alguno es gratis.",
+   "answer_en": "One reviewer says there’s plenty of parking, and another mentions valet service. Neither says whether parking or valet is free.",
+   "stance": "si",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "el personal amable y amplio estacionamiento",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-12-26"
+    },
+    {
+     "text": "Además, cuenta con valetparking lo cual hace que la experiencia sea aún más cómoda.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-12-26"
+    }
+   ]
+  },
+  {
+   "id": "seguridad",
+   "q_es": "¿Hay seguridad? ¿Es segura la zona?",
+   "q_en": "Is there security? Is the area safe?",
+   "answer_es": "Una familia contó que hubo personal de seguridad en su quinceañera. Las reseñas no dicen qué tan segura es la zona.",
+   "answer_en": "One family mentioned having security staff at their quinceañera. The reviews don’t say anything about safety in the neighborhood.",
+   "stance": "si",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "David y todo su equipo (DJ,meceros, bartender, cordinadora, chef, y seguridad)",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-14"
+    }
+   ]
+  },
+  {
+   "id": "paquete",
+   "q_es": "¿Qué incluye el paquete (comida, DJ, meseros, pastel)?",
+   "q_en": "What does the package include (food, DJ, servers, cake)?",
+   "answer_es": "Hay varios paquetes. Una reseña menciona uno que incluye comida y pastel, y otra habla de un paquete con suite para arreglarse.",
+   "answer_en": "Reviewers mention several package options. One describes a package with food and cake, and another mentions a getting-ready suite with their package.",
+   "stance": "dato",
+   "mentions": 3,
+   "quotes": [
+    {
+     "text": "paquetes para que no te preocupes de comida ni de pastel ni de nada ahi tienen un paquete que incluye todo.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2024-12-29"
+    },
+    {
+     "text": "el paquete que te incluye todo esta perfecto la suit donde maquillaron a mi Cami hermosa",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-06-15"
+    }
+   ]
+  },
+  {
+   "id": "decoracion",
+   "q_es": "¿La decoración va incluida o puedo poner la mía?",
+   "q_en": "Is decor included, or can I bring my own?",
+   "answer_es": "Un cliente le agradeció al equipo por encargarse de la decoración y otra reseña destaca el trabajo de David en ese detalle. No dicen si va incluida en el paquete ni si puedes llevar la tuya.",
+   "answer_en": "One reviewer thanked David’s team for making sure their party had great decorations, and another praised David’s decorating work. Neither spells out whether décor comes with the package or whether you can bring your own.",
+   "stance": "dato",
+   "mentions": 2,
+   "quotes": [
+    {
+     "text": "admiro mucho su trabajo y su gran talento para la decoración.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-07"
+    },
+    {
+     "text": "we thank you so much for making sure we had amazing food, amazing decorations, and ultimately making great memories.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-06-08"
+    }
+   ]
+  },
+  {
+   "id": "horario",
+   "q_es": "¿A qué hora puedo entrar a preparar y hasta qué hora puedo quedarme?",
+   "q_en": "When can I get in to set up, and how late can I stay?",
+   "answer_es": "Una familia contó que David les dio una hora más de fiesta. Las reseñas no dan una hora fija para entrar a preparar ni para terminar.",
+   "answer_en": "One family said David let their party go an extra hour. The reviews don’t give a set time for setup or for when the party has to end.",
+   "stance": "dato",
+   "mentions": 1,
+   "quotes": [
+    {
+     "text": "ya hablé con David, nos anexó 1 hora más",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-07-16"
+    }
+   ]
+  },
+  {
+   "id": "sonido",
+   "q_es": "¿Incluye DJ o sistema de sonido?",
+   "q_en": "Is a DJ or sound system included?",
+   "answer_es": "Hay clientes que mencionan al DJ en su fiesta y una familia destacó el sonido del salón. No aclaran si el DJ o el equipo de sonido vienen incluidos en la renta.",
+   "answer_en": "A few reviewers mention a DJ at their event, and one singled out the sound as a highlight. They don’t say whether a DJ or sound system comes with the rental.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "La música y el DJ estuvieron espectaculares",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-08-12"
+    },
+    {
+     "text": "la decoración, iluminación y sonido hicieron de nuestra celebración algo inolvidable.",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-08"
+    }
+   ]
+  },
+  {
+   "id": "personal",
+   "q_es": "¿El personal es atento y suficiente?",
+   "q_en": "Is the staff helpful and enough?",
+   "answer_es": "Los clientes cuentan que David y su equipo son amables, están al pendiente y contestan rápido. También destacan que los meseros estuvieron atentos durante la fiesta.",
+   "answer_en": "Guests say David and his team are easy to reach and take good care of people throughout the event. Several families also praised how attentive the servers were.",
+   "stance": "si",
+   "mentions": 59,
+   "quotes": [
+    {
+     "text": "todos muy amables muy atentos siempre pendientes de todo",
+     "lang": "es",
+     "rating": 5,
+     "date": "2026-11-09"
+    },
+    {
+     "text": "the team made sure my guest were taken care of and catered to every need we had.",
+     "lang": "en",
+     "rating": 5,
+     "date": "2025-06-08"
+    }
+   ]
+  },
+  {
+   "id": "precio",
+   "q_es": "¿Cuánto cuesta?",
+   "q_en": "How much does it cost?",
+   "answer_es": "Los clientes dicen que hay opciones de varios precios y que les parecieron accesibles. Ninguna reseña da una cantidad en dólares.",
+   "answer_en": "Reviewers describe the prices as affordable and say there are options at different price points. Nobody gives a dollar amount.",
+   "stance": "dato",
+   "mentions": 4,
+   "quotes": [
+    {
+     "text": "los precios son asequibles , hay variedad de precios",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-04-26"
+    },
+    {
+     "text": "en comparación con otros salones, sus precios son de los más competitivos",
+     "lang": "es",
+     "rating": 5,
+     "date": "2025-09-07"
+    }
+   ]
+  }
+ ]
+}
